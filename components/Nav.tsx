@@ -72,9 +72,9 @@ export default function Nav() {
                     fontWeight: 700,
                     textTransform: 'uppercase',
                     letterSpacing: '0.1em',
-                    color: isActive(href) ? '#EF0707' : 'rgba(255,255,255,0.75)',
+                    color: isActive(href) ? '#BF0707' : 'rgba(255,255,255,0.75)',
                     paddingBottom: '4px',
-                    borderBottom: isActive(href) ? '2px solid #EF0707' : '2px solid transparent',
+                    borderBottom: isActive(href) ? '2px solid #BF0707' : '2px solid transparent',
                     transition: 'color 150ms ease, border-color 150ms ease',
                   }}
                 >
@@ -152,7 +152,7 @@ export default function Nav() {
           left: 0,
           right: 0,
           background: '#000',
-          borderBottom: '2px solid #EF0707',
+          borderBottom: '2px solid #BF0707',
           transform: open ? 'translateY(0)' : 'translateY(-110%)',
           transition: 'transform 300ms ease',
           zIndex: 999,
@@ -170,7 +170,7 @@ export default function Nav() {
                   fontWeight: 700,
                   textTransform: 'uppercase',
                   letterSpacing: '0.06em',
-                  color: isActive(href) ? '#EF0707' : '#fff',
+                  color: isActive(href) ? '#BF0707' : '#fff',
                 }}
               >
                 {t(i[key])}

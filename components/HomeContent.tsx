@@ -10,9 +10,9 @@ import type { Speaker } from '@/lib/types';
 const speakers = data.speakers as unknown as Speaker[];
 
 const DAY_THEMES = [
-  { day: 1, date: '10 Jun', theme: { pt: 'Web Dev · DevOps', en: 'Web Dev · DevOps' }, color: '#EF0707' },
-  { day: 2, date: '11 Jun', theme: { pt: 'IA · Cibersegurança', en: 'AI · Cybersecurity' }, color: '#EF0707' },
-  { day: 3, date: '12 Jun', theme: { pt: 'Mobile · Open Source', en: 'Mobile · Open Source' }, color: '#EF0707' },
+  { day: 1, date: '10 Jun', theme: { pt: 'Web Dev · DevOps', en: 'Web Dev · DevOps' }, color: '#BF0707' },
+  { day: 2, date: '11 Jun', theme: { pt: 'IA · Cibersegurança', en: 'AI · Cybersecurity' }, color: '#BF0707' },
+  { day: 3, date: '12 Jun', theme: { pt: 'Mobile · Open Source', en: 'Mobile · Open Source' }, color: '#BF0707' },
 ];
 
 function initials(name: string) {
@@ -54,7 +54,7 @@ export default function HomeContent() {
                         display: 'block',
                         fontSize: 'clamp(3rem, 7vw, 5rem)',
                         fontWeight: 700,
-                        color: '#EF0707',
+                        color: '#BF0707',
                         lineHeight: 1,
                         marginBottom: '0.5rem',
                         letterSpacing: '-0.03em',
@@ -75,7 +75,7 @@ export default function HomeContent() {
                     <p
                       style={{
                         fontSize: '0.78rem',
-                        color: '#EF0707',
+                        color: '#BF0707',
                         textTransform: 'uppercase',
                         letterSpacing: '0.08em',
                         marginBottom: '1.25rem',
@@ -120,12 +120,12 @@ export default function HomeContent() {
         <div className="nei-section">
           <Reveal>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', flexWrap: 'wrap', gap: '1rem', marginBottom: '3rem' }}>
-              <h2 style={{ fontSize: 'clamp(1.5rem, 4vw, 2.25rem)', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.04em', borderBottom: '2px solid #EF0707', paddingBottom: '1rem' }}>
+              <h2 style={{ fontSize: 'clamp(1.5rem, 4vw, 2.25rem)', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.04em', borderBottom: '2px solid #BF0707', paddingBottom: '1rem' }}>
                 {t(i.speakers_section.title)}
               </h2>
               <Link
                 href="/speakers"
-                style={{ fontSize: '0.78rem', fontWeight: 700, color: '#EF0707', textTransform: 'uppercase', letterSpacing: '0.1em', whiteSpace: 'nowrap' }}
+                style={{ fontSize: '0.78rem', fontWeight: 700, color: '#BF0707', textTransform: 'uppercase', letterSpacing: '0.1em', whiteSpace: 'nowrap' }}
               >
                 {t(i.speakers_section.cta)}
               </Link>
@@ -143,7 +143,7 @@ export default function HomeContent() {
                     </div>
                     <h3 style={{ fontSize: '1rem', marginBottom: '0.3rem' }}>{s.name}</h3>
                     <p style={{ fontSize: '0.78rem', color: 'rgba(255,255,255,0.5)', marginBottom: '0.2rem' }}>{t(s.title)}</p>
-                    <p style={{ fontSize: '0.78rem', color: '#EF0707', fontWeight: 600 }}>{s.company}</p>
+                    <p style={{ fontSize: '0.78rem', color: '#BF0707', fontWeight: 600 }}>{s.company}</p>
                     <p style={{ fontSize: '0.75rem', color: 'rgba(255,255,255,0.4)', marginTop: '0.75rem', lineHeight: 1.4 }}>
                       {t(s.talk.title)}
                     </p>
@@ -158,7 +158,7 @@ export default function HomeContent() {
       {/* ── CTA Band ── */}
       <section
         style={{
-          background: '#EF0707',
+          background: '#BF0707',
           padding: '5rem 1.5rem',
           textAlign: 'center',
           position: 'relative',
@@ -210,7 +210,7 @@ export default function HomeContent() {
               }}
               onMouseEnter={(e) => {
                 (e.currentTarget as HTMLElement).style.background = '#fff';
-                (e.currentTarget as HTMLElement).style.color = '#EF0707';
+                (e.currentTarget as HTMLElement).style.color = '#BF0707';
               }}
               onMouseLeave={(e) => {
                 (e.currentTarget as HTMLElement).style.background = '#000';

@@ -81,7 +81,7 @@ export default function SpeakersClient() {
                     <p style={{ fontSize: '0.78rem', color: 'rgba(255,255,255,0.5)', marginBottom: '0.2rem' }}>
                       {t(s.title)}
                     </p>
-                    <p style={{ fontSize: '0.78rem', color: '#EF0707', fontWeight: 600, marginBottom: '1rem' }}>
+                    <p style={{ fontSize: '0.78rem', color: '#BF0707', fontWeight: 600, marginBottom: '1rem' }}>
                       {s.company}
                     </p>
                     <p style={{ fontSize: '0.75rem', color: 'rgba(255,255,255,0.4)', lineHeight: 1.5 }}>
@@ -92,7 +92,7 @@ export default function SpeakersClient() {
                         marginTop: '1.25rem',
                         fontSize: '0.7rem',
                         fontWeight: 700,
-                        color: '#EF0707',
+                        color: '#BF0707',
                         textTransform: 'uppercase',
                         letterSpacing: '0.1em',
                       }}

@@ -125,7 +125,7 @@ export default function SpeakerDetailClient({ speaker }: { speaker: Speaker }) {
               >
                 {speaker.name}
               </h1>
-              <p style={{ fontSize: '0.95rem', color: '#EF0707', fontWeight: 600, marginBottom: '0.2rem' }}>
+              <p style={{ fontSize: '0.95rem', color: '#BF0707', fontWeight: 600, marginBottom: '0.2rem' }}>
                 {t(speaker.title)}
               </p>
               <p style={{ fontSize: '0.9rem', color: 'rgba(255,255,255,0.5)', marginBottom: '2rem', textTransform: 'uppercase', letterSpacing: '0.06em' }}>
@@ -139,7 +139,7 @@ export default function SpeakerDetailClient({ speaker }: { speaker: Speaker }) {
             {/* Talk card */}
             <Reveal delay={0.2}>
               <div className="nei-card" style={{ marginTop: '2.5rem' }}>
-                <p style={{ fontSize: '0.65rem', fontWeight: 700, color: '#EF0707', textTransform: 'uppercase', letterSpacing: '0.14em', marginBottom: '0.75rem' }}>
+                <p style={{ fontSize: '0.65rem', fontWeight: 700, color: '#BF0707', textTransform: 'uppercase', letterSpacing: '0.14em', marginBottom: '0.75rem' }}>
                   {t(i.speaker_detail.talk)}
                 </p>
                 <h2 style={{ fontSize: '1.1rem', marginBottom: '0.6rem' }}>{t(speaker.talk.title)}</h2>

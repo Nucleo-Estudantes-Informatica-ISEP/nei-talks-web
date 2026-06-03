@@ -61,7 +61,7 @@ export default function Hero() {
             fontWeight: 700,
             textTransform: 'uppercase',
             letterSpacing: '0.22em',
-            color: '#EF0707',
+            color: '#BF0707',
             marginBottom: '1.25rem',
           }}
         >
@@ -73,7 +73,7 @@ export default function Hero() {
           initial={{ scaleX: 0, originX: 0 }}
           animate={{ scaleX: 1 }}
           transition={{ duration: 0.5, delay: 0.2, ease }}
-          style={{ width: '72px', height: '3px', background: '#EF0707', marginBottom: '1.5rem' }}
+          style={{ width: '72px', height: '3px', background: '#BF0707', marginBottom: '1.5rem' }}
         />
 
         {/* Main title */}
@@ -89,9 +89,9 @@ export default function Hero() {
               fontWeight: 700,
             }}
           >
-            <span style={{ display: 'block', color: '#EF0707' }}>NEI</span>
+            <span style={{ display: 'block', color: '#BF0707' }}>NEI</span>
             <span style={{ display: 'block', color: '#fff' }}>TALKS</span>
-            <span style={{ display: 'block', color: '#EF0707' }}>2026</span>
+            <span style={{ display: 'block', color: '#BF0707' }}>2026</span>
           </motion.h1>
         </div>
 
@@ -139,7 +139,7 @@ export default function Hero() {
           left: 0,
           right: 0,
           height: '2px',
-          background: 'linear-gradient(90deg, #EF0707, rgba(239,7,7,0.1))',
+          background: 'linear-gradient(90deg, #BF0707, rgba(239,7,7,0.1))',
         }}
       />
 
@@ -164,7 +164,7 @@ export default function Hero() {
           style={{
             width: '1px',
             height: '40px',
-            background: 'linear-gradient(to bottom, transparent, #EF0707)',
+            background: 'linear-gradient(to bottom, transparent, #BF0707)',
           }}
         />
         <span style={{ fontSize: '0.6rem', letterSpacing: '0.2em', color: 'rgba(255,255,255,0.3)', textTransform: 'uppercase', writingMode: 'vertical-rl' }}>

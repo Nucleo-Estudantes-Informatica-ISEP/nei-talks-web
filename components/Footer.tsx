@@ -60,7 +60,7 @@ export default function Footer() {
                       color: 'rgba(255,255,255,0.45)',
                       transition: 'color 150ms ease',
                     }}
-                    onMouseEnter={(e) => ((e.target as HTMLElement).style.color = '#EF0707')}
+                    onMouseEnter={(e) => ((e.target as HTMLElement).style.color = '#BF0707')}
                     onMouseLeave={(e) => ((e.target as HTMLElement).style.color = 'rgba(255,255,255,0.45)')}
                   >
                     {t((data.i18n.nav as Record<string, { pt: string; en: string }>)[key])}
@@ -90,7 +90,7 @@ export default function Footer() {
             style={{
               fontSize: '0.68rem',
               fontWeight: 700,
-              color: '#EF0707',
+              color: '#BF0707',
               textTransform: 'uppercase',
               letterSpacing: '0.12em',
             }}

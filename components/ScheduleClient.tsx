@@ -135,7 +135,7 @@ export default function ScheduleClient() {
                                 {' '}·{' '}
                                 <Link
                                   href={`/speakers/${speaker.id}`}
-                                  style={{ color: '#EF0707', textDecoration: 'underline', textUnderlineOffset: '3px' }}
+                                  style={{ color: '#BF0707', textDecoration: 'underline', textUnderlineOffset: '3px' }}
                                 >
                                   {speaker.name}
                                 </Link>

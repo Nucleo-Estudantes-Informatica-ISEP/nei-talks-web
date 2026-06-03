@@ -142,7 +142,7 @@ export default function ResourcesClient() {
                         {speaker && (
                           <Link
                             href={`/speakers/${speaker.id}`}
-                            style={{ fontSize: '0.82rem', fontWeight: 700, color: '#EF0707', textDecoration: 'underline', textUnderlineOffset: '3px' }}
+                            style={{ fontSize: '0.82rem', fontWeight: 700, color: '#BF0707', textDecoration: 'underline', textUnderlineOffset: '3px' }}
                           >
                             {speaker.name}
                           </Link>

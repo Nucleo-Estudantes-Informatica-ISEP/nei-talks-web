@@ -40,7 +40,7 @@ export default function Countdown() {
 
   if (!timeLeft) {
     return (
-      <p style={{ fontSize: '1.5rem', fontWeight: 700, color: '#EF0707', textTransform: 'uppercase', letterSpacing: '0.08em' }}>
+      <p style={{ fontSize: '1.5rem', fontWeight: 700, color: '#BF0707', textTransform: 'uppercase', letterSpacing: '0.08em' }}>
         {t(i.live)}
       </p>
     );

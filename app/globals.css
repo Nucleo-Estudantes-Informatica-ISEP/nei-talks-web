@@ -2,7 +2,7 @@
 
 /* ─── Brand Theme ───────────────────────────────────── */
 @theme {
-  --color-primary:     #EF0707;
+  --color-primary:     #BF0707;
   --color-primary-dim: rgba(239, 7, 7, 0.12);
   --color-ink:         #000000;
   --color-paper:       #FFFFFF;
@@ -68,7 +68,7 @@ img, svg {
 .nei-card {
   background: #000;
   border: 1px solid rgba(255, 255, 255, 0.08);
-  border-left: 3px solid #EF0707;
+  border-left: 3px solid #BF0707;
   padding: 1.5rem;
   transition: transform 150ms ease, border-top-color 150ms ease, border-top-width 150ms ease;
   cursor: default;
@@ -77,7 +77,7 @@ img, svg {
 
 .nei-card:hover {
   transform: translateY(-4px);
-  border-top: 3px solid #EF0707;
+  border-top: 3px solid #BF0707;
 }
 
 .nei-card-link {
@@ -90,13 +90,13 @@ img, svg {
 .nei-btn {
   display: inline-block;
   padding: 0.8rem 1.75rem;
-  background: #EF0707;
+  background: #BF0707;
   color: #fff;
   font-weight: 700;
   font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 0.12em;
-  border: 1px solid #EF0707;
+  border: 1px solid #BF0707;
   cursor: pointer;
   transition: background 150ms ease, color 150ms ease, border-color 150ms ease;
   white-space: nowrap;
@@ -144,7 +144,7 @@ img, svg {
 
 .nei-section-title {
   font-size: clamp(1.5rem, 4vw, 2.25rem);
-  border-bottom: 2px solid #EF0707;
+  border-bottom: 2px solid #BF0707;
   padding-bottom: 1rem;
   margin-bottom: 3rem;
 }
@@ -162,23 +162,23 @@ img, svg {
   line-height: 1;
 }
 
-.nei-badge-keynote  { border-color: #EF0707; color: #EF0707; }
+.nei-badge-keynote  { border-color: #BF0707; color: #BF0707; }
 .nei-badge-workshop { border-color: #fff;    color: #fff;    }
 .nei-badge-talk     { border-color: rgba(255,255,255,0.25); color: rgba(255,255,255,0.55); }
-.nei-badge-day      { border-color: #EF0707; color: #EF0707; }
+.nei-badge-day      { border-color: #BF0707; color: #BF0707; }
 
 /* Speaker avatar placeholder */
 .nei-avatar {
   width: 80px;
   height: 80px;
   background: rgba(239, 7, 7, 0.08);
-  border: 1px solid #EF0707;
+  border: 1px solid #BF0707;
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 1.4rem;
   font-weight: 700;
-  color: #EF0707;
+  color: #BF0707;
   letter-spacing: 0.05em;
   margin-bottom: 1rem;
   flex-shrink: 0;
@@ -206,7 +206,7 @@ img, svg {
   display: block;
   font-size: clamp(2.5rem, 8vw, 5rem);
   font-weight: 700;
-  color: #EF0707;
+  color: #BF0707;
   font-variant-numeric: tabular-nums;
   letter-spacing: -0.03em;
   line-height: 1;
@@ -244,7 +244,7 @@ img, svg {
 }
 
 .nei-lang-btn.active {
-  background: #EF0707;
+  background: #BF0707;
   color: #fff;
 }
 
@@ -272,8 +272,8 @@ img, svg {
 
 .nei-filter-btn.active,
 .nei-filter-btn:hover {
-  background: #EF0707;
-  border-color: #EF0707;
+  background: #BF0707;
+  border-color: #BF0707;
   color: #fff;
 }
 
@@ -315,7 +315,7 @@ img, svg {
   transition: background 150ms ease;
 }
 
-.nei-tab.active::after { background: #EF0707; }
+.nei-tab.active::after { background: #BF0707; }
 
 /* Timeline */
 .nei-timeline {
@@ -329,7 +329,7 @@ img, svg {
   left: 56px;
   top: 0; bottom: 0;
   width: 2px;
-  background: linear-gradient(to bottom, #EF0707, rgba(239,7,7,0.1));
+  background: linear-gradient(to bottom, #BF0707, rgba(239,7,7,0.1));
 }
 
 .nei-timeline-item {
@@ -343,7 +343,7 @@ img, svg {
   top: 1.1rem;
   font-size: 0.72rem;
   font-weight: 700;
-  color: #EF0707;
+  color: #BF0707;
   letter-spacing: 0.05em;
   width: 80px;
   text-align: right;
@@ -355,7 +355,7 @@ img, svg {
   top: 1.35rem;
   width: 10px;
   height: 10px;
-  background: #EF0707;
+  background: #BF0707;
   outline: 3px solid #000;
 }
 
@@ -384,7 +384,7 @@ img, svg {
 }
 
 .nei-resource-links a {
-  color: #EF0707;
+  color: #BF0707;
   font-size: 0.85rem;
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -400,7 +400,7 @@ img, svg {
   bottom: 0;
   left: 8%;
   width: 1px;
-  background: linear-gradient(to bottom, transparent, #EF0707 20%, #EF0707 80%, transparent);
+  background: linear-gradient(to bottom, transparent, #BF0707 20%, #BF0707 80%, transparent);
   opacity: 0.25;
   pointer-events: none;
 }
@@ -433,7 +433,7 @@ img, svg {
 }
 
 .nei-select:focus {
-  outline: 1px solid #EF0707;
+  outline: 1px solid #BF0707;
 }
 
 /* Video placeholder */
