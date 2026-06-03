@@ -9,8 +9,13 @@ export function generateStaticParams() {
   return speakers.map((s) => ({ id: s.id }));
 }
 
-export function generateMetadata({ params }: { params: { id: string } }) {
-  const speaker = speakers.find((s) => s.id === params.id);
+type SpeakerPageProps = {
+  params: Promise<{ id: string }>;
+};
+
+export async function generateMetadata({ params }: SpeakerPageProps) {
+  const { id } = await params;
+  const speaker = speakers.find((s) => s.id === id);
   if (!speaker) return {};
   return {
     title: `${speaker.name} — NEI Talks 2026`,
@@ -18,8 +23,9 @@ export function generateMetadata({ params }: { params: { id: string } }) {
   };
 }
 
-export default function SpeakerPage({ params }: { params: { id: string } }) {
-  const speaker = speakers.find((s) => s.id === params.id);
+export default async function SpeakerPage({ params }: SpeakerPageProps) {
+  const { id } = await params;
+  const speaker = speakers.find((s) => s.id === id);
   if (!speaker) notFound();
   return <SpeakerDetailClient speaker={speaker} />;
 }
