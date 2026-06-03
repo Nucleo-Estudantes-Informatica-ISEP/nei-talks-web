@@ -20,7 +20,7 @@ export function LangProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     const stored = localStorage.getItem('nei-lang') as Lang | null;
-    if (stored === 'pt' || stored === 'en') setLangState(stored);
+    if (stored === 'pt' || stored === 'en') queueMicrotask(() => setLangState(stored));
   }, []);
 
   function setLang(l: Lang) {

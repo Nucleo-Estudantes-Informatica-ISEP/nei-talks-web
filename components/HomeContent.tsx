@@ -10,9 +10,8 @@ import type { Speaker } from '@/lib/types';
 const speakers = data.speakers as unknown as Speaker[];
 
 const DAY_THEMES = [
-  { day: 1, date: '10 Jun', theme: { pt: 'Web Dev · DevOps', en: 'Web Dev · DevOps' }, color: '#BF0707' },
-  { day: 2, date: '11 Jun', theme: { pt: 'IA · Cibersegurança', en: 'AI · Cybersecurity' }, color: '#BF0707' },
-  { day: 3, date: '12 Jun', theme: { pt: 'Mobile · Open Source', en: 'Mobile · Open Source' }, color: '#BF0707' },
+  { day: 1, date: '16 Jun', theme: { pt: 'IA', en: 'AI' }, color: '#BF0707' },
+  { day: 2, date: '17 Jun', theme: { pt: 'BDAD · Redes · Project Management · Game Development', en: 'Databases · Networks · Project Management · Game Development' }, color: '#BF0707' },
 ];
 
 function initials(name: string) {

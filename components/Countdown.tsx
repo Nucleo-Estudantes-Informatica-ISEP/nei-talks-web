@@ -29,14 +29,16 @@ function pad(n: number, len = 2) {
 export default function Countdown() {
   const { t } = useLang();
   const i = data.i18n.countdown as Record<string, { pt: string; en: string }>;
-  const target = new Date(data.conference.targetDate);
+  const targetTime = new Date(data.conference.targetDate).getTime();
+  const target = new Date(targetTime);
 
   const [timeLeft, setTimeLeft] = useState<TimeLeft | null>(() => calc(target));
 
   useEffect(() => {
+    const target = new Date(targetTime);
     const id = setInterval(() => setTimeLeft(calc(target)), 1_000);
     return () => clearInterval(id);
-  }, []);
+  }, [targetTime]);
 
   if (!timeLeft) {
     return (

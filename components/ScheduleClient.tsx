@@ -15,10 +15,11 @@ const speakerMap = Object.fromEntries(
 );
 
 const DAYS: { key: DayKey; label: { pt: string; en: string }; date: string }[] = [
-  { key: 'day1', label: { pt: 'Dia 1 — 10 Jun', en: 'Day 1 — Jun 10' }, date: '10 Jun' },
-  { key: 'day2', label: { pt: 'Dia 2 — 11 Jun', en: 'Day 2 — Jun 11' }, date: '11 Jun' },
-  { key: 'day3', label: { pt: 'Dia 3 — 12 Jun', en: 'Day 3 — Jun 12' }, date: '12 Jun' },
+  { key: 'day1', label: { pt: 'Dia 1 — 16 Jun', en: 'Day 1 — Jun 16' }, date: '16 Jun' },
+  { key: 'day2', label: { pt: 'Dia 2 — 17 Jun', en: 'Day 2 — Jun 17' }, date: '17 Jun' },
 ];
+
+const VALID_DAYS: DayKey[] = ['day1', 'day2'];
 
 function badgeClass(type: string) {
   if (type === 'keynote')  return 'nei-badge nei-badge-keynote';
@@ -41,7 +42,7 @@ export default function ScheduleClient() {
   useEffect(() => {
     if (typeof window === 'undefined') return;
     const hash = window.location.hash.replace('#', '') as DayKey;
-    if (['day1', 'day2', 'day3'].includes(hash)) setActiveDay(hash);
+    if (VALID_DAYS.includes(hash)) queueMicrotask(() => setActiveDay(hash));
   }, []);
 
   function switchDay(key: DayKey) {
