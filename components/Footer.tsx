@@ -9,6 +9,7 @@ export default function Footer() {
   const { t } = useLang();
   const i = data.i18n;
   const year = new Date().getFullYear();
+  const instagramUrl = 'https://www.instagram.com/nei_isep/';
 
   return (
     <footer
@@ -43,6 +44,22 @@ export default function Footer() {
             <p style={{ fontSize: '0.75rem', color: 'rgba(255,255,255,0.4)', letterSpacing: '0.06em', textTransform: 'uppercase' }}>
               ISEP, Porto · 2026
             </p>
+            <a
+              href={instagramUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{
+                display: 'inline-block',
+                marginTop: '0.75rem',
+                fontSize: '0.72rem',
+                fontWeight: 700,
+                color: '#BF0707',
+                letterSpacing: '0.1em',
+                textTransform: 'uppercase',
+              }}
+            >
+              Instagram @nei_isep
+            </a>
           </div>
 
           {/* Nav links */}

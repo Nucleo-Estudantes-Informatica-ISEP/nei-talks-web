@@ -8,9 +8,11 @@ import data from '@/data/conference.json';
 const ease = [0.22, 0.03, 0.26, 1] as const;
 
 export default function Hero() {
-  const { t } = useLang();
+  const { lang, t } = useLang();
   const i = data.i18n;
   const c = data.conference;
+  const dayCount = 3;
+  const speakerCount = data.speakers.length;
 
   return (
     <section
@@ -109,7 +111,8 @@ export default function Hero() {
             marginBottom: '2.5rem',
           }}
         >
-          {t(c.edition)} &nbsp;·&nbsp; 3 dias &nbsp;·&nbsp; 6 oradores &nbsp;·&nbsp; ISEP Porto
+          {t(c.edition)} &nbsp;·&nbsp; {dayCount} {lang === 'pt' ? 'dias' : 'days'} &nbsp;·&nbsp; {speakerCount}{' '}
+          {lang === 'pt' ? 'oradores' : 'speakers'} &nbsp;·&nbsp; ISEP Porto
         </motion.p>
 
         {/* CTA buttons */}

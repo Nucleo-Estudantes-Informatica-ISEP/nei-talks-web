@@ -6,11 +6,11 @@
       "en": "1st Edition"
     },
     "dates": {
-      "pt": "16–17 de Junho, 2026",
-      "en": "June 16–17, 2026"
+      "pt": "16–18 de Junho, 2026",
+      "en": "June 16–18, 2026"
     },
     "location": "ISEP, Porto",
-    "targetDate": "2026-06-16T12:10:00",
+    "targetDate": "2026-06-16T10:00:00",
     "inscriptionUrl": "https://www.eventbrite.com/e/nei-talks-2026-tickets-1991185096224?aff=oddtdtcreator"
   },
   "i18n": {
@@ -74,8 +74,8 @@
     },
     "days_section": {
       "title": {
-        "pt": "2 Dias de Talks",
-        "en": "2 Days of Talks"
+        "pt": "3 Dias de Talks",
+        "en": "3 Days of Talks"
       },
       "view": {
         "pt": "Ver Dia →",
@@ -228,7 +228,7 @@
         "en": "Professor · AI"
       },
       "company": "ISEP",
-      "day": 1,
+      "day": 2,
       "photo": "",
       "social": {
         "linkedin": "",
@@ -236,21 +236,21 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Luiz Faria está confirmado para a Semana NEI 2026 na área de Inteligência Artificial.",
-        "en": "Luiz Faria is confirmed for Semana NEI 2026 in Artificial Intelligence."
+        "pt": "Luiz Faria participa na Semana do NEI 2026.",
+        "en": "Luiz Faria is part of Semana do NEI 2026."
       },
       "talk": {
         "title": {
-          "pt": "Inteligência Artificial",
-          "en": "Artificial Intelligence"
+          "pt": "Career Path: IA",
+          "en": "Career Path: AI"
         },
         "description": {
-          "pt": "Sessão confirmada de Inteligência Artificial.",
-          "en": "Confirmed Artificial Intelligence session."
+          "pt": "Career Path: IA na Semana do NEI 2026.",
+          "en": "Career Path: AI at Semana do NEI 2026."
         },
         "type": "talk",
-        "time": "12:10",
-        "room": "A definir"
+        "time": "11:10 - 11:40",
+        "room": "ISEP"
       },
       "resources": {
         "slides": "",
@@ -266,7 +266,7 @@
         "en": "Professor · AI"
       },
       "company": "ISEP",
-      "day": 1,
+      "day": 2,
       "photo": "",
       "social": {
         "linkedin": "",
@@ -274,21 +274,21 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Constantino Martins está confirmado para a Semana NEI 2026 na área de Inteligência Artificial. Nota: irá confirmar horário até amanhã (02/06) à tarde.",
-        "en": "Constantino Martins is confirmed for Semana NEI 2026 in Artificial Intelligence. Note: time confirmation pending until tomorrow afternoon (02/06)."
+        "pt": "Constantino Martins participa na Semana do NEI 2026.",
+        "en": "Constantino Martins is part of Semana do NEI 2026."
       },
       "talk": {
         "title": {
-          "pt": "Inteligência Artificial",
-          "en": "Artificial Intelligence"
+          "pt": "Career Path: IA",
+          "en": "Career Path: AI"
         },
         "description": {
-          "pt": "Sessão confirmada de Inteligência Artificial. Horário final por confirmar.",
-          "en": "Confirmed Artificial Intelligence session. Final time pending."
+          "pt": "Career Path: IA na Semana do NEI 2026.",
+          "en": "Career Path: AI at Semana do NEI 2026."
         },
         "type": "talk",
-        "time": "12:10",
-        "room": "A definir"
+        "time": "11:10 - 11:40",
+        "room": "ISEP"
       },
       "resources": {
         "slides": "",
@@ -300,8 +300,8 @@
       "id": "rosa-reis",
       "name": "Rosa Reis",
       "title": {
-        "pt": "Professora · BDAD",
-        "en": "Professor · Databases"
+        "pt": "Professora · Data",
+        "en": "Professor · Data"
       },
       "company": "ISEP",
       "day": 2,
@@ -312,97 +312,21 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Rosa Reis está confirmada para a Semana NEI 2026 na área de Bases de Dados.",
-        "en": "Rosa Reis is confirmed for Semana NEI 2026 in Databases."
+        "pt": "Rosa Reis participa na Semana do NEI 2026.",
+        "en": "Rosa Reis is part of Semana do NEI 2026."
       },
       "talk": {
         "title": {
-          "pt": "Bases de Dados",
-          "en": "Databases"
+          "pt": "Career Path: Data",
+          "en": "Career Path: Data"
         },
         "description": {
-          "pt": "Sessão confirmada de Bases de Dados.",
-          "en": "Confirmed Databases session."
+          "pt": "Career Path: Data na Semana do NEI 2026.",
+          "en": "Career Path: Data at Semana do NEI 2026."
         },
         "type": "talk",
-        "time": "11:40",
-        "room": "A definir"
-      },
-      "resources": {
-        "slides": "",
-        "video": "",
-        "links": []
-      }
-    },
-    {
-      "id": "bruno-academy",
-      "name": "Bruno",
-      "title": {
-        "pt": "Orador · Redes",
-        "en": "Speaker · Networks"
-      },
-      "company": "Academy",
-      "day": 2,
-      "photo": "",
-      "social": {
-        "linkedin": "",
-        "github": "",
-        "twitter": ""
-      },
-      "bio": {
-        "pt": "Bruno está confirmado para a Semana NEI 2026 na área de Redes. Nota: traz Prof. Agostinho.",
-        "en": "Bruno is confirmed for Semana NEI 2026 in Networks. Note: brings Prof. Agostinho."
-      },
-      "talk": {
-        "title": {
-          "pt": "Redes",
-          "en": "Networks"
-        },
-        "description": {
-          "pt": "Sessão confirmada de Redes, com Prof. Agostinho.",
-          "en": "Confirmed Networks session, with Prof. Agostinho."
-        },
-        "type": "talk",
-        "time": "A definir",
-        "room": "A definir"
-      },
-      "resources": {
-        "slides": "",
-        "video": "",
-        "links": []
-      }
-    },
-    {
-      "id": "margarida-afonso",
-      "name": "Margarida Afonso",
-      "title": {
-        "pt": "Professora · Project Management",
-        "en": "Professor · Project Management"
-      },
-      "company": "ISEP",
-      "day": 2,
-      "photo": "",
-      "social": {
-        "linkedin": "",
-        "github": "",
-        "twitter": ""
-      },
-      "bio": {
-        "pt": "Margarida Afonso está confirmada para a Semana NEI 2026 na área de Project Management.",
-        "en": "Margarida Afonso is confirmed for Semana NEI 2026 in Project Management."
-      },
-      "talk": {
-        "title": {
-          "pt": "Project Management",
-          "en": "Project Management"
-        },
-        "description": {
-          "pt": "Sessão confirmada de Project Management.",
-          "en": "Confirmed Project Management session."
-        },
-        "type": "talk",
-        "time": "A definir",
-        "room": "A definir"
+        "time": "12:10 - 12:40",
+        "room": "ISEP"
       },
       "resources": {
         "slides": "",
@@ -426,21 +350,173 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Vaz de Carvalho está confirmado para a Semana NEI 2026 na área de Game Development. Nota: traz alguém da indústria de jogos.",
-        "en": "Vaz de Carvalho is confirmed for Semana NEI 2026 in Game Development. Note: brings someone from the games industry."
+        "pt": "Vaz de Carvalho participa na Semana do NEI 2026.",
+        "en": "Vaz de Carvalho is part of Semana do NEI 2026."
       },
       "talk": {
         "title": {
-          "pt": "Game Development",
-          "en": "Game Development"
+          "pt": "Career Path: Game Development",
+          "en": "Career Path: Game Development"
         },
         "description": {
-          "pt": "Sessão confirmada de Game Development com convidado da indústria de jogos.",
-          "en": "Confirmed Game Development session with a guest from the games industry."
+          "pt": "Career Path: Game Development na Semana do NEI 2026.",
+          "en": "Career Path: Game Development at Semana do NEI 2026."
         },
         "type": "talk",
-        "time": "14:00",
-        "room": "A definir"
+        "time": "14:00 - 14:30",
+        "room": "ISEP"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
+    },
+    {
+      "id": "margarida-afonso",
+      "name": "Margarida Afonso",
+      "title": {
+        "pt": "Professora · Project Management",
+        "en": "Professor · Project Management"
+      },
+      "company": "ISEP",
+      "day": 2,
+      "photo": "",
+      "social": {
+        "linkedin": "",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Margarida Afonso participa na Semana do NEI 2026.",
+        "en": "Margarida Afonso is part of Semana do NEI 2026."
+      },
+      "talk": {
+        "title": {
+          "pt": "Career Path: Project Management",
+          "en": "Career Path: Project Management"
+        },
+        "description": {
+          "pt": "Career Path: Project Management na Semana do NEI 2026.",
+          "en": "Career Path: Project Management at Semana do NEI 2026."
+        },
+        "type": "talk",
+        "time": "14:30 - 15:00",
+        "room": "ISEP"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
+    },
+    {
+      "id": "pedro-pinto",
+      "name": "Pedro Pinto",
+      "title": {
+        "pt": "Professor · Ciber",
+        "en": "Professor · Cybersecurity"
+      },
+      "company": "ISEP",
+      "day": 2,
+      "photo": "",
+      "social": {
+        "linkedin": "",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Pedro Pinto participa na Semana do NEI 2026.",
+        "en": "Pedro Pinto is part of Semana do NEI 2026."
+      },
+      "talk": {
+        "title": {
+          "pt": "Career Path: Ciber",
+          "en": "Career Path: Cybersecurity"
+        },
+        "description": {
+          "pt": "Career Path: Ciber na Semana do NEI 2026.",
+          "en": "Career Path: Cybersecurity at Semana do NEI 2026."
+        },
+        "type": "talk",
+        "time": "15:00 - 15:30",
+        "room": "ISEP"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
+    },
+    {
+      "id": "gil-pinto",
+      "name": "Gil Pinto",
+      "title": {
+        "pt": "Alumni",
+        "en": "Alumni"
+      },
+      "company": "ISEP",
+      "day": 1,
+      "photo": "",
+      "social": {
+        "linkedin": "",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Gil Pinto participa na Semana do NEI 2026.",
+        "en": "Gil Pinto is part of Semana do NEI 2026."
+      },
+      "talk": {
+        "title": {
+          "pt": "Alumnis",
+          "en": "Alumni"
+        },
+        "description": {
+          "pt": "Alumnis na Semana do NEI 2026.",
+          "en": "Alumni at Semana do NEI 2026."
+        },
+        "type": "talk",
+        "time": "17:10 - 17:40",
+        "room": "ISEP"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
+    },
+    {
+      "id": "tomas-lopes",
+      "name": "Tomás Lopes",
+      "title": {
+        "pt": "Alumni",
+        "en": "Alumni"
+      },
+      "company": "ISEP",
+      "day": 1,
+      "photo": "",
+      "social": {
+        "linkedin": "",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Tomás Lopes participa na Semana do NEI 2026.",
+        "en": "Tomás Lopes is part of Semana do NEI 2026."
+      },
+      "talk": {
+        "title": {
+          "pt": "Alumnis",
+          "en": "Alumni"
+        },
+        "description": {
+          "pt": "Alumnis na Semana do NEI 2026.",
+          "en": "Alumni at Semana do NEI 2026."
+        },
+        "type": "talk",
+        "time": "17:10 - 17:40",
+        "room": "ISEP"
       },
       "resources": {
         "slides": "",
@@ -452,77 +528,348 @@
   "schedule": {
     "day1": [
       {
-        "time": "12:10",
+        "time": "10:00 - 10:30",
         "title": {
-          "pt": "Inteligência Artificial",
-          "en": "Artificial Intelligence"
+          "pt": "Sessão de Abertura",
+          "en": "Opening Session"
         },
         "type": "talk",
-        "room": "A definir",
-        "speakerId": "luiz-faria"
+        "room": "ISEP",
+        "speakerId": null
       },
       {
-        "time": "12:10",
+        "time": "11:00 - 11:10",
         "title": {
-          "pt": "Inteligência Artificial",
-          "en": "Artificial Intelligence"
+          "pt": "Coffee Break",
+          "en": "Coffee Break"
+        },
+        "type": "break",
+        "room": "Pausa",
+        "speakerId": null
+      },
+      {
+        "time": "12:40 - 14:00",
+        "title": {
+          "pt": "Almoço",
+          "en": "Lunch"
+        },
+        "type": "break",
+        "room": "Pausa",
+        "speakerId": null
+      },
+      {
+        "time": "14:30 - 15:00",
+        "title": {
+          "pt": "Workshop online Kafka",
+          "en": "Online Kafka Workshop"
+        },
+        "type": "workshop",
+        "room": "ISEP",
+        "speakerId": null
+      },
+      {
+        "time": "16:00 - 16:10",
+        "title": {
+          "pt": "Coffee Break",
+          "en": "Coffee Break"
+        },
+        "type": "break",
+        "room": "Pausa",
+        "speakerId": null
+      },
+      {
+        "time": "16:10 - 16:40",
+        "title": {
+          "pt": "Workshop online soft skills para QA",
+          "en": "Online soft skills workshop for QA"
+        },
+        "type": "workshop",
+        "room": "ISEP",
+        "speakerId": null
+      },
+      {
+        "time": "17:10 - 17:40",
+        "title": {
+          "pt": "Alumnis: Gil, Tomás",
+          "en": "Alumni: Gil, Tomás"
         },
         "type": "talk",
-        "room": "A definir",
-        "speakerId": "constantino-martins"
+        "room": "ISEP",
+        "speakerId": null
       }
     ],
     "day2": [
       {
-        "time": "11:40",
+        "time": "10:30 - 11:00",
         "title": {
-          "pt": "Bases de Dados",
-          "en": "Databases"
+          "pt": "Career Path: Software Development (Prof)",
+          "en": "Career Path: Software Development (Prof)"
         },
         "type": "talk",
-        "room": "A definir",
+        "room": "ISEP",
+        "speakerId": null
+      },
+      {
+        "time": "11:00 - 11:10",
+        "title": {
+          "pt": "Coffee Break",
+          "en": "Coffee Break"
+        },
+        "type": "break",
+        "room": "Pausa",
+        "speakerId": null
+      },
+      {
+        "time": "11:10 - 11:40",
+        "title": {
+          "pt": "Career Path: IA (Prof Luiz Faria e Prof Constantino Martins)",
+          "en": "Career Path: AI (Prof Luiz Faria and Prof Constantino Martins)"
+        },
+        "type": "talk",
+        "room": "ISEP",
+        "speakerId": null
+      },
+      {
+        "time": "11:30 - 12:00",
+        "title": {
+          "pt": "Career Path: Redes",
+          "en": "Career Path: Networks"
+        },
+        "type": "talk",
+        "room": "ISEP",
+        "speakerId": null
+      },
+      {
+        "time": "12:10 - 12:40",
+        "title": {
+          "pt": "Career Path: Data (Prof Rosa Reis)",
+          "en": "Career Path: Data (Prof Rosa Reis)"
+        },
+        "type": "talk",
+        "room": "ISEP",
         "speakerId": "rosa-reis"
       },
       {
-        "time": "A definir",
+        "time": "12:40 - 14:00",
         "title": {
-          "pt": "Redes",
-          "en": "Networks"
+          "pt": "Almoço",
+          "en": "Lunch"
         },
-        "type": "talk",
-        "room": "A definir",
-        "speakerId": "bruno-academy"
+        "type": "break",
+        "room": "Pausa",
+        "speakerId": null
       },
       {
-        "time": "A definir",
+        "time": "14:00 - 14:30",
         "title": {
-          "pt": "Project Management",
-          "en": "Project Management"
+          "pt": "Career Path: Game Development (Prof Vaz de Carvalho)",
+          "en": "Career Path: Game Development (Prof Vaz de Carvalho)"
         },
         "type": "talk",
-        "room": "A definir",
+        "room": "ISEP",
+        "speakerId": "vaz-de-carvalho"
+      },
+      {
+        "time": "14:30 - 15:00",
+        "title": {
+          "pt": "Career Path: Project Management (Prof Margarida Afonso)",
+          "en": "Career Path: Project Management (Prof Margarida Afonso)"
+        },
+        "type": "talk",
+        "room": "ISEP",
         "speakerId": "margarida-afonso"
       },
       {
-        "time": "14:00",
+        "time": "15:00 - 15:30",
         "title": {
-          "pt": "Game Development",
-          "en": "Game Development"
+          "pt": "Career Path: Ciber (Prof Pedro Pinto)",
+          "en": "Career Path: Cybersecurity (Prof Pedro Pinto)"
         },
         "type": "talk",
-        "room": "A definir",
-        "speakerId": "vaz-de-carvalho"
+        "room": "ISEP",
+        "speakerId": "pedro-pinto"
+      },
+      {
+        "time": "16:00 - 16:10",
+        "title": {
+          "pt": "Coffee Break",
+          "en": "Coffee Break"
+        },
+        "type": "break",
+        "room": "Pausa",
+        "speakerId": null
+      },
+      {
+        "time": "17:10 - 17:40",
+        "title": {
+          "pt": "Churrasco do NEI? 16h - 00h",
+          "en": "NEI barbecue? 16h - 00h"
+        },
+        "type": "break",
+        "room": "Convívio",
+        "speakerId": null
       }
     ],
-    "day3": []
+    "day3": [
+      {
+        "time": "10:00 - 10:30",
+        "title": {
+          "pt": "Dia AWS",
+          "en": "AWS Day"
+        },
+        "type": "talk",
+        "room": "ISEP",
+        "speakerId": null
+      },
+      {
+        "time": "10:30 - 11:00",
+        "title": {
+          "pt": "Dia AWS",
+          "en": "AWS Day"
+        },
+        "type": "talk",
+        "room": "ISEP",
+        "speakerId": null
+      },
+      {
+        "time": "11:00 - 11:10",
+        "title": {
+          "pt": "Coffee Break",
+          "en": "Coffee Break"
+        },
+        "type": "break",
+        "room": "Pausa",
+        "speakerId": null
+      },
+      {
+        "time": "11:10 - 11:40",
+        "title": {
+          "pt": "Dia AWS",
+          "en": "AWS Day"
+        },
+        "type": "talk",
+        "room": "ISEP",
+        "speakerId": null
+      },
+      {
+        "time": "11:30 - 12:00",
+        "title": {
+          "pt": "Dia AWS",
+          "en": "AWS Day"
+        },
+        "type": "talk",
+        "room": "ISEP",
+        "speakerId": null
+      },
+      {
+        "time": "12:10 - 12:40",
+        "title": {
+          "pt": "Dia AWS",
+          "en": "AWS Day"
+        },
+        "type": "talk",
+        "room": "ISEP",
+        "speakerId": null
+      },
+      {
+        "time": "12:40 - 14:00",
+        "title": {
+          "pt": "Almoço",
+          "en": "Lunch"
+        },
+        "type": "break",
+        "room": "Pausa",
+        "speakerId": null
+      },
+      {
+        "time": "14:00 - 14:30",
+        "title": {
+          "pt": "Dia AWS",
+          "en": "AWS Day"
+        },
+        "type": "talk",
+        "room": "ISEP",
+        "speakerId": null
+      },
+      {
+        "time": "14:30 - 15:00",
+        "title": {
+          "pt": "Dia AWS",
+          "en": "AWS Day"
+        },
+        "type": "talk",
+        "room": "ISEP",
+        "speakerId": null
+      },
+      {
+        "time": "15:00 - 15:30",
+        "title": {
+          "pt": "Dia AWS",
+          "en": "AWS Day"
+        },
+        "type": "talk",
+        "room": "ISEP",
+        "speakerId": null
+      },
+      {
+        "time": "15:30 - 16:00",
+        "title": {
+          "pt": "Dia AWS",
+          "en": "AWS Day"
+        },
+        "type": "talk",
+        "room": "ISEP",
+        "speakerId": null
+      },
+      {
+        "time": "16:00 - 16:10",
+        "title": {
+          "pt": "Coffee Break",
+          "en": "Coffee Break"
+        },
+        "type": "break",
+        "room": "Pausa",
+        "speakerId": null
+      },
+      {
+        "time": "16:10 - 16:40",
+        "title": {
+          "pt": "Dia AWS",
+          "en": "AWS Day"
+        },
+        "type": "talk",
+        "room": "ISEP",
+        "speakerId": null
+      },
+      {
+        "time": "16:40 - 17:10",
+        "title": {
+          "pt": "Dia AWS",
+          "en": "AWS Day"
+        },
+        "type": "talk",
+        "room": "ISEP",
+        "speakerId": null
+      },
+      {
+        "time": "17:10 - 17:40",
+        "title": {
+          "pt": "Encerramento",
+          "en": "Closing Session"
+        },
+        "type": "talk",
+        "room": "ISEP",
+        "speakerId": null
+      }
+    ]
   },
   "resources": [
     {
       "speakerId": "luiz-faria",
-      "day": 1,
+      "day": 2,
       "title": {
-        "pt": "Inteligência Artificial",
-        "en": "Artificial Intelligence"
+        "pt": "Career Path: IA",
+        "en": "Career Path: AI"
       },
       "slides": "",
       "video": "",
@@ -530,10 +877,10 @@
     },
     {
       "speakerId": "constantino-martins",
-      "day": 1,
+      "day": 2,
       "title": {
-        "pt": "Inteligência Artificial",
-        "en": "Artificial Intelligence"
+        "pt": "Career Path: IA",
+        "en": "Career Path: AI"
       },
       "slides": "",
       "video": "",
@@ -543,30 +890,8 @@
       "speakerId": "rosa-reis",
       "day": 2,
       "title": {
-        "pt": "Bases de Dados",
-        "en": "Databases"
-      },
-      "slides": "",
-      "video": "",
-      "links": []
-    },
-    {
-      "speakerId": "bruno-academy",
-      "day": 2,
-      "title": {
-        "pt": "Redes",
-        "en": "Networks"
-      },
-      "slides": "",
-      "video": "",
-      "links": []
-    },
-    {
-      "speakerId": "margarida-afonso",
-      "day": 2,
-      "title": {
-        "pt": "Project Management",
-        "en": "Project Management"
+        "pt": "Career Path: Data",
+        "en": "Career Path: Data"
       },
       "slides": "",
       "video": "",
@@ -576,8 +901,52 @@
       "speakerId": "vaz-de-carvalho",
       "day": 2,
       "title": {
-        "pt": "Game Development",
-        "en": "Game Development"
+        "pt": "Career Path: Game Development",
+        "en": "Career Path: Game Development"
+      },
+      "slides": "",
+      "video": "",
+      "links": []
+    },
+    {
+      "speakerId": "margarida-afonso",
+      "day": 2,
+      "title": {
+        "pt": "Career Path: Project Management",
+        "en": "Career Path: Project Management"
+      },
+      "slides": "",
+      "video": "",
+      "links": []
+    },
+    {
+      "speakerId": "pedro-pinto",
+      "day": 2,
+      "title": {
+        "pt": "Career Path: Ciber",
+        "en": "Career Path: Cybersecurity"
+      },
+      "slides": "",
+      "video": "",
+      "links": []
+    },
+    {
+      "speakerId": "gil-pinto",
+      "day": 1,
+      "title": {
+        "pt": "Alumnis",
+        "en": "Alumni"
+      },
+      "slides": "",
+      "video": "",
+      "links": []
+    },
+    {
+      "speakerId": "tomas-lopes",
+      "day": 1,
+      "title": {
+        "pt": "Alumnis",
+        "en": "Alumni"
       },
       "slides": "",
       "video": "",

@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     'Conferência de tecnologia organizada pelo NEI-ISEP. 3 dias de talks, workshops e networking em Porto, Portugal.',
   openGraph: {
     title: 'NEI Talks 2026',
-    description: '10–12 de Junho, 2026 · ISEP, Porto',
+    description: '16–18 de Junho, 2026 · ISEP, Porto',
     type: 'website',
   },
 };

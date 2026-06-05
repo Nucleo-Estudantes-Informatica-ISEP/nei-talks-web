@@ -17,9 +17,10 @@ const speakerMap = Object.fromEntries(
 const DAYS: { key: DayKey; label: { pt: string; en: string }; date: string }[] = [
   { key: 'day1', label: { pt: 'Dia 1 — 16 Jun', en: 'Day 1 — Jun 16' }, date: '16 Jun' },
   { key: 'day2', label: { pt: 'Dia 2 — 17 Jun', en: 'Day 2 — Jun 17' }, date: '17 Jun' },
+  { key: 'day3', label: { pt: 'Dia 3 — 18 Jun', en: 'Day 3 — Jun 18' }, date: '18 Jun' },
 ];
 
-const VALID_DAYS: DayKey[] = ['day1', 'day2'];
+const VALID_DAYS: DayKey[] = ['day1', 'day2', 'day3'];
 
 function badgeClass(type: string) {
   if (type === 'keynote')  return 'nei-badge nei-badge-keynote';

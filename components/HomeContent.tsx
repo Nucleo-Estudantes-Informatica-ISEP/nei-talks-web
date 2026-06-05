@@ -5,13 +5,15 @@ import { useLang } from '@/lib/i18n';
 import data from '@/data/conference.json';
 import Countdown from './Countdown';
 import Reveal from './Reveal';
-import type { Speaker } from '@/lib/types';
+import type { ScheduleSlot, Speaker } from '@/lib/types';
 
 const speakers = data.speakers as unknown as Speaker[];
+type DayKey = 'day1' | 'day2' | 'day3';
 
 const DAY_THEMES = [
-  { day: 1, date: '16 Jun', theme: { pt: 'IA', en: 'AI' }, color: '#BF0707' },
-  { day: 2, date: '17 Jun', theme: { pt: 'BDAD · Redes · Project Management · Game Development', en: 'Databases · Networks · Project Management · Game Development' }, color: '#BF0707' },
+  { day: 1, date: '16 Jun', theme: { pt: 'Abertura · Workshops · Alumnis', en: 'Opening · Workshops · Alumni' }, color: '#BF0707' },
+  { day: 2, date: '17 Jun', theme: { pt: 'Career Paths · Churrasco', en: 'Career Paths · Barbecue' }, color: '#BF0707' },
+  { day: 3, date: '18 Jun', theme: { pt: 'Dia AWS · Encerramento', en: 'AWS Day · Closing' }, color: '#BF0707' },
 ];
 
 function initials(name: string) {
@@ -44,7 +46,10 @@ export default function HomeContent() {
           </Reveal>
           <div className="nei-days-grid">
             {DAY_THEMES.map(({ day, date, theme }, idx) => {
-              const daySpeakers = speakers.filter((s) => s.day === day);
+              const daySlots = (data.schedule as Record<DayKey, ScheduleSlot[]>)[`day${day}` as DayKey]
+                .filter((slot) => slot.type !== 'break')
+                .filter((slot, slotIdx, slots) => slots.findIndex((s) => t(s.title) === t(slot.title)) === slotIdx)
+                .slice(0, 5);
               return (
                 <Reveal key={day} delay={0.1 * idx}>
                   <div className="nei-card" style={{ height: '100%' }}>
@@ -91,14 +96,20 @@ export default function HomeContent() {
                         marginBottom: '1.5rem',
                       }}
                     >
-                      {daySpeakers.map((s) => (
-                        <p key={s.id} style={{ fontSize: '0.82rem', color: 'rgba(255,255,255,0.65)' }}>
-                          {s.name}
-                          <span style={{ color: 'rgba(255,255,255,0.3)', marginLeft: '0.4rem', fontSize: '0.72rem' }}>
-                            · {t(s.talk.title)}
-                          </span>
+                      {daySlots.length > 0 ? (
+                        daySlots.map((slot) => (
+                          <p key={`${day}-${slot.time}-${t(slot.title)}`} style={{ fontSize: '0.82rem', color: 'rgba(255,255,255,0.65)' }}>
+                            {t(slot.title)}
+                            <span style={{ color: 'rgba(255,255,255,0.3)', marginLeft: '0.4rem', fontSize: '0.72rem' }}>
+                              · {slot.time}
+                            </span>
+                          </p>
+                        ))
+                      ) : (
+                        <p style={{ fontSize: '0.82rem', color: 'rgba(255,255,255,0.45)' }}>
+                          {t({ pt: 'Programa a anunciar', en: 'Program to be announced' })}
                         </p>
-                      ))}
+                      )}
                     </div>
                     <Link
                       href={`/schedule#day${day}`}
