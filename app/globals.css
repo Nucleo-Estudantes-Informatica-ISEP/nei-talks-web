@@ -319,14 +319,17 @@ img, svg {
 
 /* Timeline */
 .nei-timeline {
+  --nei-timeline-time-width: clamp(104px, 24vw, 140px);
+  --nei-timeline-marker-width: 24px;
+  --nei-timeline-gap: 1rem;
   position: relative;
-  padding-left: 100px;
+  padding-left: 0;
 }
 
 .nei-timeline::before {
   content: '';
   position: absolute;
-  left: 56px;
+  left: calc(var(--nei-timeline-time-width) + var(--nei-timeline-gap) + (var(--nei-timeline-marker-width) / 2));
   top: 0; bottom: 0;
   width: 2px;
   background: linear-gradient(to bottom, #BF0707, rgba(239,7,7,0.1));
@@ -334,25 +337,28 @@ img, svg {
 
 .nei-timeline-item {
   position: relative;
+  display: grid;
+  grid-template-columns: var(--nei-timeline-time-width) var(--nei-timeline-marker-width) minmax(0, 1fr);
+  column-gap: var(--nei-timeline-gap);
+  align-items: start;
   margin-bottom: 1.5rem;
 }
 
 .nei-timeline-time {
-  position: absolute;
-  left: -100px;
-  top: 1.1rem;
+  position: static;
+  justify-self: end;
+  padding-top: 1.05rem;
   font-size: 0.72rem;
   font-weight: 700;
   color: #BF0707;
   letter-spacing: 0.05em;
-  width: 80px;
   text-align: right;
+  white-space: nowrap;
 }
 
 .nei-timeline-dot {
-  position: absolute;
-  left: -44px;
-  top: 1.35rem;
+  justify-self: center;
+  margin-top: 1.35rem;
   width: 10px;
   height: 10px;
   background: #BF0707;
@@ -361,6 +367,7 @@ img, svg {
 
 .nei-timeline-card {
   padding: 1rem 1.25rem;
+  min-width: 0;
 }
 
 .nei-timeline-break {
@@ -466,21 +473,15 @@ img, svg {
     padding: 3.5rem 1.25rem;
   }
 
-  .nei-timeline {
-    padding-left: 72px;
-  }
-
   .nei-timeline::before {
-    left: 40px;
+    left: calc(var(--nei-timeline-time-width) + var(--nei-timeline-gap) + (var(--nei-timeline-marker-width) / 2));
   }
 
   .nei-timeline-time {
-    left: -72px;
-    width: 56px;
     font-size: 0.65rem;
   }
 
   .nei-timeline-dot {
-    left: -30px;
+    margin-top: 1.25rem;
   }
 }

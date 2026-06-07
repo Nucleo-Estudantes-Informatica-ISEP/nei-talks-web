@@ -221,82 +221,6 @@
   },
   "speakers": [
     {
-      "id": "luiz-faria",
-      "name": "Luiz Faria",
-      "title": {
-        "pt": "Professor · IA",
-        "en": "Professor · AI"
-      },
-      "company": "ISEP",
-      "day": 2,
-      "photo": "",
-      "social": {
-        "linkedin": "",
-        "github": "",
-        "twitter": ""
-      },
-      "bio": {
-        "pt": "Luiz Faria participa na Semana do NEI 2026.",
-        "en": "Luiz Faria is part of Semana do NEI 2026."
-      },
-      "talk": {
-        "title": {
-          "pt": "Career Path: IA",
-          "en": "Career Path: AI"
-        },
-        "description": {
-          "pt": "Career Path: IA na Semana do NEI 2026.",
-          "en": "Career Path: AI at Semana do NEI 2026."
-        },
-        "type": "talk",
-        "time": "11:10 - 11:40",
-        "room": "ISEP"
-      },
-      "resources": {
-        "slides": "",
-        "video": "",
-        "links": []
-      }
-    },
-    {
-      "id": "constantino-martins",
-      "name": "Constantino Martins",
-      "title": {
-        "pt": "Professor · IA",
-        "en": "Professor · AI"
-      },
-      "company": "ISEP",
-      "day": 2,
-      "photo": "",
-      "social": {
-        "linkedin": "",
-        "github": "",
-        "twitter": ""
-      },
-      "bio": {
-        "pt": "Constantino Martins participa na Semana do NEI 2026.",
-        "en": "Constantino Martins is part of Semana do NEI 2026."
-      },
-      "talk": {
-        "title": {
-          "pt": "Career Path: IA",
-          "en": "Career Path: AI"
-        },
-        "description": {
-          "pt": "Career Path: IA na Semana do NEI 2026.",
-          "en": "Career Path: AI at Semana do NEI 2026."
-        },
-        "type": "talk",
-        "time": "11:10 - 11:40",
-        "room": "ISEP"
-      },
-      "resources": {
-        "slides": "",
-        "video": "",
-        "links": []
-      }
-    },
-    {
       "id": "rosa-reis",
       "name": "Rosa Reis",
       "title": {
@@ -447,82 +371,6 @@
         "video": "",
         "links": []
       }
-    },
-    {
-      "id": "gil-pinto",
-      "name": "Gil Pinto",
-      "title": {
-        "pt": "Alumni",
-        "en": "Alumni"
-      },
-      "company": "ISEP",
-      "day": 1,
-      "photo": "",
-      "social": {
-        "linkedin": "",
-        "github": "",
-        "twitter": ""
-      },
-      "bio": {
-        "pt": "Gil Pinto participa na Semana do NEI 2026.",
-        "en": "Gil Pinto is part of Semana do NEI 2026."
-      },
-      "talk": {
-        "title": {
-          "pt": "Alumnis",
-          "en": "Alumni"
-        },
-        "description": {
-          "pt": "Alumnis na Semana do NEI 2026.",
-          "en": "Alumni at Semana do NEI 2026."
-        },
-        "type": "talk",
-        "time": "17:10 - 17:40",
-        "room": "ISEP"
-      },
-      "resources": {
-        "slides": "",
-        "video": "",
-        "links": []
-      }
-    },
-    {
-      "id": "tomas-lopes",
-      "name": "Tomás Lopes",
-      "title": {
-        "pt": "Alumni",
-        "en": "Alumni"
-      },
-      "company": "ISEP",
-      "day": 1,
-      "photo": "",
-      "social": {
-        "linkedin": "",
-        "github": "",
-        "twitter": ""
-      },
-      "bio": {
-        "pt": "Tomás Lopes participa na Semana do NEI 2026.",
-        "en": "Tomás Lopes is part of Semana do NEI 2026."
-      },
-      "talk": {
-        "title": {
-          "pt": "Alumnis",
-          "en": "Alumni"
-        },
-        "description": {
-          "pt": "Alumnis na Semana do NEI 2026.",
-          "en": "Alumni at Semana do NEI 2026."
-        },
-        "type": "talk",
-        "time": "17:10 - 17:40",
-        "room": "ISEP"
-      },
-      "resources": {
-        "slides": "",
-        "video": "",
-        "links": []
-      }
     }
   ],
   "schedule": {
@@ -586,29 +434,9 @@
         "type": "workshop",
         "room": "ISEP",
         "speakerId": null
-      },
-      {
-        "time": "17:10 - 17:40",
-        "title": {
-          "pt": "Alumnis: Gil, Tomás",
-          "en": "Alumni: Gil, Tomás"
-        },
-        "type": "talk",
-        "room": "ISEP",
-        "speakerId": null
       }
     ],
     "day2": [
-      {
-        "time": "10:30 - 11:00",
-        "title": {
-          "pt": "Career Path: Software Development (Prof)",
-          "en": "Career Path: Software Development (Prof)"
-        },
-        "type": "talk",
-        "room": "ISEP",
-        "speakerId": null
-      },
       {
         "time": "11:00 - 11:10",
         "title": {
@@ -617,16 +445,6 @@
         },
         "type": "break",
         "room": "Pausa",
-        "speakerId": null
-      },
-      {
-        "time": "11:10 - 11:40",
-        "title": {
-          "pt": "Career Path: IA (Prof Luiz Faria e Prof Constantino Martins)",
-          "en": "Career Path: AI (Prof Luiz Faria and Prof Constantino Martins)"
-        },
-        "type": "talk",
-        "room": "ISEP",
         "speakerId": null
       },
       {
@@ -662,8 +480,8 @@
       {
         "time": "14:00 - 14:30",
         "title": {
-          "pt": "Career Path: Game Development (Prof Vaz de Carvalho)",
-          "en": "Career Path: Game Development (Prof Vaz de Carvalho)"
+          "pt": "Career Path: Game Development (Prof Vaz de Carvalho + convidado Indústria)",
+          "en": "Career Path: Game Development (Prof Vaz de Carvalho + Industry guest)"
         },
         "type": "talk",
         "room": "ISEP",
@@ -672,8 +490,8 @@
       {
         "time": "14:30 - 15:00",
         "title": {
-          "pt": "Career Path: Project Management (Prof Margarida Afonso)",
-          "en": "Career Path: Project Management (Prof Margarida Afonso)"
+          "pt": "Career Path: Project Management (Prof Margarida)",
+          "en": "Career Path: Project Management (Prof Margarida)"
         },
         "type": "talk",
         "room": "ISEP",
@@ -698,34 +516,14 @@
         "type": "break",
         "room": "Pausa",
         "speakerId": null
-      },
-      {
-        "time": "17:10 - 17:40",
-        "title": {
-          "pt": "Churrasco do NEI? 16h - 00h",
-          "en": "NEI barbecue? 16h - 00h"
-        },
-        "type": "break",
-        "room": "Convívio",
-        "speakerId": null
       }
     ],
     "day3": [
       {
-        "time": "10:00 - 10:30",
+        "time": "10:00 - 11:00",
         "title": {
-          "pt": "Dia AWS",
-          "en": "AWS Day"
-        },
-        "type": "talk",
-        "room": "ISEP",
-        "speakerId": null
-      },
-      {
-        "time": "10:30 - 11:00",
-        "title": {
-          "pt": "Dia AWS",
-          "en": "AWS Day"
+          "pt": "Manhã AWS",
+          "en": "AWS Morning"
         },
         "type": "talk",
         "room": "ISEP",
@@ -742,30 +540,10 @@
         "speakerId": null
       },
       {
-        "time": "11:10 - 11:40",
+        "time": "11:10 - 12:40",
         "title": {
-          "pt": "Dia AWS",
-          "en": "AWS Day"
-        },
-        "type": "talk",
-        "room": "ISEP",
-        "speakerId": null
-      },
-      {
-        "time": "11:30 - 12:00",
-        "title": {
-          "pt": "Dia AWS",
-          "en": "AWS Day"
-        },
-        "type": "talk",
-        "room": "ISEP",
-        "speakerId": null
-      },
-      {
-        "time": "12:10 - 12:40",
-        "title": {
-          "pt": "Dia AWS",
-          "en": "AWS Day"
+          "pt": "Manhã AWS",
+          "en": "AWS Morning"
         },
         "type": "talk",
         "room": "ISEP",
@@ -782,40 +560,10 @@
         "speakerId": null
       },
       {
-        "time": "14:00 - 14:30",
+        "time": "14:00 - 16:00",
         "title": {
-          "pt": "Dia AWS",
-          "en": "AWS Day"
-        },
-        "type": "talk",
-        "room": "ISEP",
-        "speakerId": null
-      },
-      {
-        "time": "14:30 - 15:00",
-        "title": {
-          "pt": "Dia AWS",
-          "en": "AWS Day"
-        },
-        "type": "talk",
-        "room": "ISEP",
-        "speakerId": null
-      },
-      {
-        "time": "15:00 - 15:30",
-        "title": {
-          "pt": "Dia AWS",
-          "en": "AWS Day"
-        },
-        "type": "talk",
-        "room": "ISEP",
-        "speakerId": null
-      },
-      {
-        "time": "15:30 - 16:00",
-        "title": {
-          "pt": "Dia AWS",
-          "en": "AWS Day"
+          "pt": "Tarde AWS",
+          "en": "AWS Afternoon"
         },
         "type": "talk",
         "room": "ISEP",
@@ -832,20 +580,10 @@
         "speakerId": null
       },
       {
-        "time": "16:10 - 16:40",
+        "time": "16:10 - 17:10",
         "title": {
-          "pt": "Dia AWS",
-          "en": "AWS Day"
-        },
-        "type": "talk",
-        "room": "ISEP",
-        "speakerId": null
-      },
-      {
-        "time": "16:40 - 17:10",
-        "title": {
-          "pt": "Dia AWS",
-          "en": "AWS Day"
+          "pt": "Tarde AWS",
+          "en": "AWS Afternoon"
         },
         "type": "talk",
         "room": "ISEP",
@@ -854,7 +592,7 @@
       {
         "time": "17:10 - 17:40",
         "title": {
-          "pt": "Encerramento",
+          "pt": "Sessão de Encerramento",
           "en": "Closing Session"
         },
         "type": "talk",
@@ -864,28 +602,6 @@
     ]
   },
   "resources": [
-    {
-      "speakerId": "luiz-faria",
-      "day": 2,
-      "title": {
-        "pt": "Career Path: IA",
-        "en": "Career Path: AI"
-      },
-      "slides": "",
-      "video": "",
-      "links": []
-    },
-    {
-      "speakerId": "constantino-martins",
-      "day": 2,
-      "title": {
-        "pt": "Career Path: IA",
-        "en": "Career Path: AI"
-      },
-      "slides": "",
-      "video": "",
-      "links": []
-    },
     {
       "speakerId": "rosa-reis",
       "day": 2,
@@ -925,28 +641,6 @@
       "title": {
         "pt": "Career Path: Ciber",
         "en": "Career Path: Cybersecurity"
-      },
-      "slides": "",
-      "video": "",
-      "links": []
-    },
-    {
-      "speakerId": "gil-pinto",
-      "day": 1,
-      "title": {
-        "pt": "Alumnis",
-        "en": "Alumni"
-      },
-      "slides": "",
-      "video": "",
-      "links": []
-    },
-    {
-      "speakerId": "tomas-lopes",
-      "day": 1,
-      "title": {
-        "pt": "Alumnis",
-        "en": "Alumni"
       },
       "slides": "",
       "video": "",
