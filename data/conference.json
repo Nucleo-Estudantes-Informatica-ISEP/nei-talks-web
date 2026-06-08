@@ -561,6 +561,44 @@
         "video": "",
         "links": []
       }
+    },
+    {
+      "id": "alumni-gil-tomas",
+      "name": "Gil Pinto & Tomás Lopes",
+      "title": {
+        "pt": "Alumni ISEP",
+        "en": "ISEP Alumni"
+      },
+      "company": "NEI-ISEP Alumni",
+      "day": 1,
+      "photo": "",
+      "social": {
+        "linkedin": "",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Gil Pinto e Tomás Lopes são alumni do ISEP que partilham a sua experiência na transição do percurso académico para carreiras de sucesso na indústria tecnológica.",
+        "en": "Gil Pinto and Tomás Lopes are ISEP alumni sharing their experience transitioning from academic paths to successful careers in the tech industry."
+      },
+      "talk": {
+        "title": {
+          "pt": "Alumni Talk: Do Percurso Académico à Carreira",
+          "en": "Alumni Talk: From Academic Path to Career"
+        },
+        "description": {
+          "pt": "Descubra como os nossos Alumni transformaram o seu percurso académico em carreiras de sucesso e inspire-se para os próximos passos da sua jornada.",
+          "en": "Discover how our Alumni transformed their academic journey into successful careers and get inspired for the next steps in your journey."
+        },
+        "type": "talk",
+        "time": "17:10 - 17:40",
+        "room": "ISEP"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
     }
   ],
   "schedule": {
@@ -624,6 +662,16 @@
         "type": "workshop",
         "room": "ISEP",
         "speakerId": null
+      },
+      {
+        "time": "17:10 - 17:40",
+        "title": {
+          "pt": "Alumni Talk — Gil Pinto e Tomás Lopes: Do Percurso Académico à Carreira",
+          "en": "Alumni Talk — Gil Pinto & Tomás Lopes: From Academic Path to Career"
+        },
+        "type": "talk",
+        "room": "ISEP",
+        "speakerId": "alumni-gil-tomas"
       }
     ],
     "day2": [
