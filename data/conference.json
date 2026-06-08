@@ -563,8 +563,8 @@
       }
     },
     {
-      "id": "alumni-gil-tomas",
-      "name": "Gil Pinto & Tomás Lopes",
+      "id": "alumni-gil-tomas-diogo",
+      "name": "Gil Pinto, Tomás Lopes & Diogo Teixeira",
       "title": {
         "pt": "Alumni ISEP",
         "en": "ISEP Alumni"
@@ -573,13 +573,13 @@
       "day": 1,
       "photo": "",
       "social": {
-        "linkedin": "",
+        "linkedin": "https://www.linkedin.com/in/diogoteixeira7",
         "github": "",
         "twitter": ""
       },
       "bio": {
-        "pt": "Gil Pinto e Tomás Lopes são alumni do ISEP que partilham a sua experiência na transição do percurso académico para carreiras de sucesso na indústria tecnológica.",
-        "en": "Gil Pinto and Tomás Lopes are ISEP alumni sharing their experience transitioning from academic paths to successful careers in the tech industry."
+        "pt": "Gil Pinto, Tomás Lopes e Diogo Teixeira são alumni do ISEP que partilham a sua experiência na transição do percurso académico para carreiras de sucesso na indústria tecnológica.",
+        "en": "Gil Pinto, Tomás Lopes and Diogo Teixeira are ISEP alumni sharing their experience transitioning from academic paths to successful careers in the tech industry."
       },
       "talk": {
         "title": {
@@ -671,7 +671,7 @@
         },
         "type": "talk",
         "room": "ISEP",
-        "speakerId": "alumni-gil-tomas"
+        "speakerId": "alumni-gil-tomas-diogo"
       }
     ],
     "day2": [
