@@ -409,6 +409,158 @@
         "video": "",
         "links": []
       }
+    },
+    {
+      "id": "daniel-valente",
+      "name": "Daniel Valente",
+      "title": {
+        "pt": "Technical Account Manager",
+        "en": "Technical Account Manager"
+      },
+      "company": "AWS",
+      "day": 3,
+      "photo": "",
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/djvalente",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Daniel Valente é Technical Account Manager na AWS. Apresenta as sessões de abertura do AWS Student Immersion Day: Getting Started with AWS e AWS Cloud Fundamentals.",
+        "en": "Daniel Valente is a Technical Account Manager at AWS. He presents the opening sessions of the AWS Student Immersion Day: Getting Started with AWS and AWS Cloud Fundamentals."
+      },
+      "talk": {
+        "title": {
+          "pt": "Getting Started with AWS / AWS Cloud Fundamentals",
+          "en": "Getting Started with AWS / AWS Cloud Fundamentals"
+        },
+        "description": {
+          "pt": "Abertura do AWS Student Immersion Day: ecossistema Amazon, cloud computing, carreira na AWS, Leadership Principles e método STAR.",
+          "en": "Opening of AWS Student Immersion Day: Amazon ecosystem, cloud computing, AWS careers, Leadership Principles and STAR method."
+        },
+        "type": "talk",
+        "time": "09:30 - 11:00",
+        "room": "ISEP"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
+    },
+    {
+      "id": "vasco-costa",
+      "name": "Vasco Costa",
+      "title": {
+        "pt": "Solutions Architect",
+        "en": "Solutions Architect"
+      },
+      "company": "AWS",
+      "day": 3,
+      "photo": "",
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/vascus/",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Vasco Costa é Solutions Architect na AWS. Apresenta a sessão sobre The Rise of Agentic AI e conduz o workshop AWS General Immersion Day (advanced).",
+        "en": "Vasco Costa is a Solutions Architect at AWS. He presents the session on The Rise of Agentic AI and leads the AWS General Immersion Day (advanced) workshop."
+      },
+      "talk": {
+        "title": {
+          "pt": "The Rise of Agentic AI / AWS General Immersion Day (advanced)",
+          "en": "The Rise of Agentic AI / AWS General Immersion Day (advanced)"
+        },
+        "description": {
+          "pt": "Evolução da IA: ML tradicional → Generative AI → Agentic AI. Workshop prático de serviços AWS, segurança e arquitetura.",
+          "en": "AI evolution: traditional ML → Generative AI → Agentic AI. Hands-on workshop on AWS services, security, and architecture."
+        },
+        "type": "talk",
+        "time": "11:30 - 17:10",
+        "room": "ISEP"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
+    },
+    {
+      "id": "miguel-silva",
+      "name": "Miguel Silva",
+      "title": {
+        "pt": "Solutions Architect",
+        "en": "Solutions Architect"
+      },
+      "company": "AWS",
+      "day": 3,
+      "photo": "",
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/oliveirasilvamiguel/",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Miguel Silva é Solutions Architect na AWS. Apresenta Deploying AI Agents on AWS e conduz o workshop Build a Weather AI Agent com Amazon Bedrock AgentCore.",
+        "en": "Miguel Silva is a Solutions Architect at AWS. He presents Deploying AI Agents on AWS and leads the Build a Weather AI Agent with Amazon Bedrock AgentCore workshop."
+      },
+      "talk": {
+        "title": {
+          "pt": "Deploying AI Agents on AWS / Build a Weather AI Agent",
+          "en": "Deploying AI Agents on AWS / Build a Weather AI Agent"
+        },
+        "description": {
+          "pt": "Serviços, frameworks e best practices para deploy de agentes de IA na AWS. Workshop prático com Amazon Bedrock AgentCore.",
+          "en": "Services, frameworks and best practices for deploying AI agents on AWS. Hands-on workshop with Amazon Bedrock AgentCore."
+        },
+        "type": "talk",
+        "time": "12:15 - 17:10",
+        "room": "ISEP"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
+    },
+    {
+      "id": "rodrigo-brigham",
+      "name": "Rodrigo Brigham",
+      "title": {
+        "pt": "Solutions Architect",
+        "en": "Solutions Architect"
+      },
+      "company": "AWS",
+      "day": 3,
+      "photo": "",
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/rodrigo-brigham/",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Rodrigo Brigham é Solutions Architect na AWS. Conduz o workshop AI-Driven Development Lifecycle Platform (AI-DLC Platform).",
+        "en": "Rodrigo Brigham is a Solutions Architect at AWS. He leads the AI-Driven Development Lifecycle Platform (AI-DLC Platform) workshop."
+      },
+      "talk": {
+        "title": {
+          "pt": "AI-Driven Development Lifecycle Platform (AI-DLC Platform)",
+          "en": "AI-Driven Development Lifecycle Platform (AI-DLC Platform)"
+        },
+        "description": {
+          "pt": "Como a Agentic AI revoluciona arquitetura e desenvolvimento de software. GenAI para design de cloud, compliance e documentação automatizada.",
+          "en": "How Agentic AI revolutionizes software architecture and development. GenAI for cloud design, compliance, and automated documentation."
+        },
+        "type": "workshop",
+        "time": "15:00 - 17:10",
+        "room": "ISEP"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
     }
   ],
   "schedule": {
@@ -565,7 +717,7 @@
         },
         "type": "talk",
         "room": "ISEP",
-        "speakerId": "aws-amazon-web-services"
+        "speakerId": "daniel-valente"
       },
       {
         "time": "10:15 - 11:00",
@@ -575,7 +727,7 @@
         },
         "type": "talk",
         "room": "ISEP",
-        "speakerId": "aws-amazon-web-services"
+        "speakerId": "daniel-valente"
       },
       {
         "time": "11:00 - 11:30",
@@ -595,7 +747,7 @@
         },
         "type": "talk",
         "room": "ISEP",
-        "speakerId": "aws-amazon-web-services"
+        "speakerId": "vasco-costa"
       },
       {
         "time": "12:15 - 13:00",
@@ -605,7 +757,7 @@
         },
         "type": "talk",
         "room": "ISEP",
-        "speakerId": "aws-amazon-web-services"
+        "speakerId": "miguel-silva"
       },
       {
         "time": "13:00 - 15:00",
@@ -625,7 +777,7 @@
         },
         "type": "workshop",
         "room": "ISEP",
-        "speakerId": "aws-amazon-web-services"
+        "speakerId": "vasco-costa"
       },
       {
         "time": "15:00 - 17:10",
@@ -635,7 +787,7 @@
         },
         "type": "workshop",
         "room": "ISEP",
-        "speakerId": "aws-amazon-web-services"
+        "speakerId": "miguel-silva"
       },
       {
         "time": "15:00 - 17:10",
@@ -645,7 +797,17 @@
         },
         "type": "workshop",
         "room": "ISEP",
-        "speakerId": "aws-amazon-web-services"
+        "speakerId": "rodrigo-brigham"
+      },
+      {
+        "time": "17:10 - 17:40",
+        "title": {
+          "pt": "Sessão de Encerramento",
+          "en": "Closing Session"
+        },
+        "type": "talk",
+        "room": "ISEP",
+        "speakerId": null
       }
     ]
   },
