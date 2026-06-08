@@ -520,30 +520,50 @@
     ],
     "day3": [
       {
-        "time": "10:00 - 11:00",
+        "time": "09:30 - 10:15",
         "title": {
-          "pt": "Manhã AWS",
-          "en": "AWS Morning"
+          "pt": "Manhã AWS - Getting Started with AWS: From the Amazon Ecosystem to the AWS Cloud",
+          "en": "AWS Morning - Getting Started with AWS: From the Amazon Ecosystem to the AWS Cloud"
         },
         "type": "talk",
         "room": "ISEP",
         "speakerId": null
       },
       {
-        "time": "11:00 - 11:10",
+        "time": "10:15 - 11:00",
         "title": {
-          "pt": "Coffee Break",
-          "en": "Coffee Break"
+          "pt": "Manhã AWS - AWS Cloud Fundamentals: Infrastructure Services & Modern Architectures",
+          "en": "AWS Morning - AWS Cloud Fundamentals: Infrastructure Services & Modern Architectures"
+        },
+        "type": "talk",
+        "room": "ISEP",
+        "speakerId": null
+      },
+      {
+        "time": "11:00 - 11:30",
+        "title": {
+          "pt": "Pausa - Networking com Profissionais AWS",
+          "en": "Break - Networking with AWS Professionals"
         },
         "type": "break",
         "room": "Pausa",
         "speakerId": null
       },
       {
-        "time": "11:10 - 12:40",
+        "time": "11:30 - 12:15",
         "title": {
-          "pt": "Manhã AWS",
-          "en": "AWS Morning"
+          "pt": "Manhã AWS - The Rise of Agentic AI: From Machine Learning to Autonomous Agents",
+          "en": "AWS Morning - The Rise of Agentic AI: From Machine Learning to Autonomous Agents"
+        },
+        "type": "talk",
+        "room": "ISEP",
+        "speakerId": null
+      },
+      {
+        "time": "12:15 - 12:40",
+        "title": {
+          "pt": "Manhã AWS - Deploying AI Agents on AWS: Services, Frameworks & Best Practices",
+          "en": "AWS Morning - Deploying AI Agents on AWS: Services, Frameworks & Best Practices"
         },
         "type": "talk",
         "room": "ISEP",
@@ -560,12 +580,32 @@
         "speakerId": null
       },
       {
-        "time": "14:00 - 16:00",
+        "time": "15:00 - 17:10",
         "title": {
-          "pt": "Tarde AWS",
-          "en": "AWS Afternoon"
+          "pt": "Tarde AWS - AWS General Immersion Day (advanced)",
+          "en": "AWS Afternoon - AWS General Immersion Day (advanced)"
         },
-        "type": "talk",
+        "type": "workshop",
+        "room": "ISEP",
+        "speakerId": null
+      },
+      {
+        "time": "15:00 - 17:10",
+        "title": {
+          "pt": "Tarde AWS - Build a Weather AI Agent with Amazon Bedrock AgentCore",
+          "en": "AWS Afternoon - Build a Weather AI Agent with Amazon Bedrock AgentCore"
+        },
+        "type": "workshop",
+        "room": "ISEP",
+        "speakerId": null
+      },
+      {
+        "time": "15:00 - 17:10",
+        "title": {
+          "pt": "Tarde AWS - AI-Driven Development Lifecycle Platform (AI-DLC Platform)",
+          "en": "AWS Afternoon - AI-Driven Development Lifecycle Platform (AI-DLC Platform)"
+        },
+        "type": "workshop",
         "room": "ISEP",
         "speakerId": null
       },
@@ -577,16 +617,6 @@
         },
         "type": "break",
         "room": "Pausa",
-        "speakerId": null
-      },
-      {
-        "time": "16:10 - 17:10",
-        "title": {
-          "pt": "Tarde AWS",
-          "en": "AWS Afternoon"
-        },
-        "type": "talk",
-        "room": "ISEP",
         "speakerId": null
       },
       {
