@@ -388,17 +388,17 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "AWS - Amazon Web Services apresenta 4 talks de manhã e 3 workshops de tarde na Semana do NEI 2026.",
-        "en": "AWS - Amazon Web Services presents 4 morning talks and 3 afternoon workshops at Semana do NEI 2026."
+        "pt": "AWS - Amazon Web Services apresenta o AWS Student Immersion Day: um dia completo de sessões hands-on sobre cloud computing e IA. Inclui 4 talks de manhã sobre AWS Cloud, Agentic AI e deploy de agentes, almoço e 3 workshops práticos de tarde em paralelo.",
+        "en": "AWS - Amazon Web Services presents the AWS Student Immersion Day: a full-day hands-on event on cloud computing and AI. Includes 4 morning talks on AWS Cloud, Agentic AI, and agent deployment, lunch, and 3 parallel hands-on afternoon workshops."
       },
       "talk": {
         "title": {
-          "pt": "Programa AWS",
-          "en": "AWS Program"
+          "pt": "AWS Student Immersion Day",
+          "en": "AWS Student Immersion Day"
         },
         "description": {
-          "pt": "9h30 Getting Started with AWS: From the Amazon Ecosystem to the AWS Cloud · 10h15 AWS Cloud Fundamentals: Infrastructure Services & Modern Architectures · 11h00 Break - Networking with AWS Professionals · 11h30 The Rise of Agentic AI: From Machine Learning to Autonomous Agents · 12h15 Deploying AI Agents on AWS: Services, Frameworks & Best Practices · 15h00 AWS General Immersion Day (advanced) · 15h00 Build a Weather AI Agent with Amazon Bedrock AgentCore · 15h00 AI-Driven Development Lifecycle Platform (AI-DLC Platform)",
-          "en": "9:30 Getting Started with AWS: From the Amazon Ecosystem to the AWS Cloud · 10:15 AWS Cloud Fundamentals: Infrastructure Services & Modern Architectures · 11:00 Break - Networking with AWS Professionals · 11:30 The Rise of Agentic AI: From Machine Learning to Autonomous Agents · 12:15 Deploying AI Agents on AWS: Services, Frameworks & Best Practices · 15:00 AWS General Immersion Day (advanced) · 15:00 Build a Weather AI Agent with Amazon Bedrock AgentCore · 15:00 AI-Driven Development Lifecycle Platform (AI-DLC Platform)"
+          "pt": "9h30 Getting Started with AWS: From the Amazon Ecosystem to the AWS Cloud · 10h15 AWS Cloud Fundamentals: Infrastructure Services & Modern Architectures · 11h00 Break - Networking with AWS Professionals · 11h30 The Rise of Agentic AI: From Machine Learning to Autonomous Agents · 12h15 Deploying AI Agents on AWS: Services, Frameworks & Best Practices · 13h Almoço · 15h AWS Hands-On Labs: Build, Deploy & Experiment (3 workshops paralelos: AWS General Immersion Day advanced, Build a Weather AI Agent with Amazon Bedrock AgentCore, AI-Driven Development Lifecycle Platform)",
+          "en": "9:30 Getting Started with AWS: From the Amazon Ecosystem to the AWS Cloud · 10:15 AWS Cloud Fundamentals: Infrastructure Services & Modern Architectures · 11:00 Break - Networking with AWS Professionals · 11:30 The Rise of Agentic AI: From Machine Learning to Autonomous Agents · 12:15 Deploying AI Agents on AWS: Services, Frameworks & Best Practices · 13:00 Lunch · 15:00 AWS Hands-On Labs: Build, Deploy & Experiment (3 parallel workshops: AWS General Immersion Day advanced, Build a Weather AI Agent with Amazon Bedrock AgentCore, AI-Driven Development Lifecycle Platform)"
         },
         "type": "workshop",
         "time": "15:00 - 17:10",
@@ -560,8 +560,8 @@
       {
         "time": "09:30 - 10:15",
         "title": {
-          "pt": "Manhã AWS - Getting Started with AWS: From the Amazon Ecosystem to the AWS Cloud",
-          "en": "AWS Morning - Getting Started with AWS: From the Amazon Ecosystem to the AWS Cloud"
+          "pt": "Getting Started with AWS: From the Amazon Ecosystem to the AWS Cloud",
+          "en": "Getting Started with AWS: From the Amazon Ecosystem to the AWS Cloud"
         },
         "type": "talk",
         "room": "ISEP",
@@ -570,8 +570,8 @@
       {
         "time": "10:15 - 11:00",
         "title": {
-          "pt": "Manhã AWS - AWS Cloud Fundamentals: Infrastructure Services & Modern Architectures",
-          "en": "AWS Morning - AWS Cloud Fundamentals: Infrastructure Services & Modern Architectures"
+          "pt": "AWS Cloud Fundamentals: Infrastructure Services & Modern Architectures",
+          "en": "AWS Cloud Fundamentals: Infrastructure Services & Modern Architectures"
         },
         "type": "talk",
         "room": "ISEP",
@@ -580,7 +580,7 @@
       {
         "time": "11:00 - 11:30",
         "title": {
-          "pt": "Pausa - Networking com Profissionais AWS",
+          "pt": "Break - Networking with AWS Professionals",
           "en": "Break - Networking with AWS Professionals"
         },
         "type": "break",
@@ -590,25 +590,25 @@
       {
         "time": "11:30 - 12:15",
         "title": {
-          "pt": "Manhã AWS - The Rise of Agentic AI: From Machine Learning to Autonomous Agents",
-          "en": "AWS Morning - The Rise of Agentic AI: From Machine Learning to Autonomous Agents"
+          "pt": "The Rise of Agentic AI: From Machine Learning to Autonomous Agents",
+          "en": "The Rise of Agentic AI: From Machine Learning to Autonomous Agents"
         },
         "type": "talk",
         "room": "ISEP",
         "speakerId": "aws-amazon-web-services"
       },
       {
-        "time": "12:15 - 12:40",
+        "time": "12:15 - 13:00",
         "title": {
-          "pt": "Manhã AWS - Deploying AI Agents on AWS: Services, Frameworks & Best Practices",
-          "en": "AWS Morning - Deploying AI Agents on AWS: Services, Frameworks & Best Practices"
+          "pt": "Deploying AI Agents on AWS: Services, Frameworks & Best Practices",
+          "en": "Deploying AI Agents on AWS: Services, Frameworks & Best Practices"
         },
         "type": "talk",
         "room": "ISEP",
         "speakerId": "aws-amazon-web-services"
       },
       {
-        "time": "12:40 - 14:00",
+        "time": "13:00 - 15:00",
         "title": {
           "pt": "Almoço",
           "en": "Lunch"
@@ -620,8 +620,8 @@
       {
         "time": "15:00 - 17:10",
         "title": {
-          "pt": "Tarde AWS - AWS General Immersion Day (advanced)",
-          "en": "AWS Afternoon - AWS General Immersion Day (advanced)"
+          "pt": "AWS Hands-On Labs: Build, Deploy & Experiment — AWS General Immersion Day (advanced)",
+          "en": "AWS Hands-On Labs: Build, Deploy & Experiment — AWS General Immersion Day (advanced)"
         },
         "type": "workshop",
         "room": "ISEP",
@@ -630,8 +630,8 @@
       {
         "time": "15:00 - 17:10",
         "title": {
-          "pt": "Tarde AWS - Build a Weather AI Agent with Amazon Bedrock AgentCore",
-          "en": "AWS Afternoon - Build a Weather AI Agent with Amazon Bedrock AgentCore"
+          "pt": "AWS Hands-On Labs: Build, Deploy & Experiment — Build a Weather AI Agent with Amazon Bedrock AgentCore",
+          "en": "AWS Hands-On Labs: Build, Deploy & Experiment — Build a Weather AI Agent with Amazon Bedrock AgentCore"
         },
         "type": "workshop",
         "room": "ISEP",
@@ -640,32 +640,12 @@
       {
         "time": "15:00 - 17:10",
         "title": {
-          "pt": "Tarde AWS - AI-Driven Development Lifecycle Platform (AI-DLC Platform)",
-          "en": "AWS Afternoon - AI-Driven Development Lifecycle Platform (AI-DLC Platform)"
+          "pt": "AWS Hands-On Labs: Build, Deploy & Experiment — AI-Driven Development Lifecycle Platform (AI-DLC Platform)",
+          "en": "AWS Hands-On Labs: Build, Deploy & Experiment — AI-Driven Development Lifecycle Platform (AI-DLC Platform)"
         },
         "type": "workshop",
         "room": "ISEP",
         "speakerId": "aws-amazon-web-services"
-      },
-      {
-        "time": "16:00 - 16:10",
-        "title": {
-          "pt": "Coffee Break",
-          "en": "Coffee Break"
-        },
-        "type": "break",
-        "room": "Pausa",
-        "speakerId": null
-      },
-      {
-        "time": "17:10 - 17:40",
-        "title": {
-          "pt": "Sessão de Encerramento",
-          "en": "Closing Session"
-        },
-        "type": "talk",
-        "room": "ISEP",
-        "speakerId": null
       }
     ]
   },
