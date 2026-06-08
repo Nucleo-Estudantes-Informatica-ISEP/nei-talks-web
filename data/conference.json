@@ -371,6 +371,44 @@
         "video": "",
         "links": []
       }
+    },
+    {
+      "id": "aws-amazon-web-services",
+      "name": "AWS - Amazon Web Services",
+      "title": {
+        "pt": "Plataforma · Cloud",
+        "en": "Platform · Cloud"
+      },
+      "company": "AWS",
+      "day": 3,
+      "photo": "",
+      "social": {
+        "linkedin": "",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "AWS - Amazon Web Services apresenta 4 talks de manhã e 3 workshops de tarde na Semana do NEI 2026.",
+        "en": "AWS - Amazon Web Services presents 4 morning talks and 3 afternoon workshops at Semana do NEI 2026."
+      },
+      "talk": {
+        "title": {
+          "pt": "Programa AWS",
+          "en": "AWS Program"
+        },
+        "description": {
+          "pt": "9h30 Getting Started with AWS: From the Amazon Ecosystem to the AWS Cloud · 10h15 AWS Cloud Fundamentals: Infrastructure Services & Modern Architectures · 11h00 Break - Networking with AWS Professionals · 11h30 The Rise of Agentic AI: From Machine Learning to Autonomous Agents · 12h15 Deploying AI Agents on AWS: Services, Frameworks & Best Practices · 15h00 AWS General Immersion Day (advanced) · 15h00 Build a Weather AI Agent with Amazon Bedrock AgentCore · 15h00 AI-Driven Development Lifecycle Platform (AI-DLC Platform)",
+          "en": "9:30 Getting Started with AWS: From the Amazon Ecosystem to the AWS Cloud · 10:15 AWS Cloud Fundamentals: Infrastructure Services & Modern Architectures · 11:00 Break - Networking with AWS Professionals · 11:30 The Rise of Agentic AI: From Machine Learning to Autonomous Agents · 12:15 Deploying AI Agents on AWS: Services, Frameworks & Best Practices · 15:00 AWS General Immersion Day (advanced) · 15:00 Build a Weather AI Agent with Amazon Bedrock AgentCore · 15:00 AI-Driven Development Lifecycle Platform (AI-DLC Platform)"
+        },
+        "type": "workshop",
+        "time": "15:00 - 17:10",
+        "room": "ISEP"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
     }
   ],
   "schedule": {
@@ -527,7 +565,7 @@
         },
         "type": "talk",
         "room": "ISEP",
-        "speakerId": null
+        "speakerId": "aws-amazon-web-services"
       },
       {
         "time": "10:15 - 11:00",
@@ -537,7 +575,7 @@
         },
         "type": "talk",
         "room": "ISEP",
-        "speakerId": null
+        "speakerId": "aws-amazon-web-services"
       },
       {
         "time": "11:00 - 11:30",
@@ -557,7 +595,7 @@
         },
         "type": "talk",
         "room": "ISEP",
-        "speakerId": null
+        "speakerId": "aws-amazon-web-services"
       },
       {
         "time": "12:15 - 12:40",
@@ -567,7 +605,7 @@
         },
         "type": "talk",
         "room": "ISEP",
-        "speakerId": null
+        "speakerId": "aws-amazon-web-services"
       },
       {
         "time": "12:40 - 14:00",
@@ -587,7 +625,7 @@
         },
         "type": "workshop",
         "room": "ISEP",
-        "speakerId": null
+        "speakerId": "aws-amazon-web-services"
       },
       {
         "time": "15:00 - 17:10",
@@ -597,7 +635,7 @@
         },
         "type": "workshop",
         "room": "ISEP",
-        "speakerId": null
+        "speakerId": "aws-amazon-web-services"
       },
       {
         "time": "15:00 - 17:10",
@@ -607,7 +645,7 @@
         },
         "type": "workshop",
         "room": "ISEP",
-        "speakerId": null
+        "speakerId": "aws-amazon-web-services"
       },
       {
         "time": "16:00 - 16:10",
