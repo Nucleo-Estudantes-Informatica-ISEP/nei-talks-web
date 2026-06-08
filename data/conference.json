@@ -634,7 +634,7 @@
         "speakerId": null
       },
       {
-        "time": "14:30 - 15:00",
+        "time": "14:30 - 15:30",
         "title": {
           "pt": "Workshop online Kafka",
           "en": "Online Kafka Workshop"
@@ -656,10 +656,10 @@
       {
         "time": "16:10 - 16:40",
         "title": {
-          "pt": "Workshop online soft skills para QA",
-          "en": "Online soft skills workshop for QA"
+          "pt": "Talk online soft skills para QA",
+          "en": "Online soft skills talk for QA"
         },
-        "type": "workshop",
+        "type": "talk",
         "room": "Teams",
         "speakerId": null
       },
