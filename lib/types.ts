@@ -53,6 +53,7 @@ export interface ScheduleSlot {
   type: SlotType;
   room: string;
   speakerId: string | null;
+  speakerIds?: string[];
 }
 
 export interface Resource {

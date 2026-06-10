@@ -53,6 +53,11 @@ export default function ScheduleClient() {
 
   const slots = (data.schedule as Record<DayKey, ScheduleSlot[]>)[activeDay];
 
+  function getSpeakers(slot: ScheduleSlot): Speaker[] {
+    const ids = slot.speakerIds ?? (slot.speakerId ? [slot.speakerId] : []);
+    return ids.map((id) => speakerMap[id]).filter(Boolean);
+  }
+
   return (
     <div style={{ background: '#000', minHeight: '100vh' }}>
       <div className="nei-section">
@@ -132,15 +137,18 @@ export default function ScheduleClient() {
                           </h3>
                           <p style={{ fontSize: '0.72rem', color: 'rgba(255,255,255,0.4)', letterSpacing: '0.05em' }}>
                             {slot.room}
-                            {speaker && (
+                            {getSpeakers(slot).length > 0 && (
                               <>
                                 {' '}·{' '}
-                                <Link
-                                  href={`/speakers/${speaker.id}`}
-                                  style={{ color: '#BF0707', textDecoration: 'underline', textUnderlineOffset: '3px' }}
-                                >
-                                  {speaker.name}
-                                </Link>
+                                {getSpeakers(slot).map((sp, i) => (
+                                  <Link
+                                    key={sp.id}
+                                    href={`/speakers/${sp.id}`}
+                                    style={{ color: '#BF0707', textDecoration: 'underline', textUnderlineOffset: '3px' }}
+                                  >
+                                    {i > 0 && ', '}{sp.name}
+                                  </Link>
+                                ))}
                               </>
                             )}
                           </p>
@@ -153,7 +161,7 @@ export default function ScheduleClient() {
                       </div>
 
                       {/* Speaker bio teaser */}
-                      {speaker && (
+                      {getSpeakers(slot).length > 0 && (
                         <p
                           style={{
                             fontSize: '0.75rem',
@@ -162,7 +170,7 @@ export default function ScheduleClient() {
                             lineHeight: 1.5,
                           }}
                         >
-                          {t(speaker.talk.description).substring(0, 120)}…
+                          {getSpeakers(slot)[0].talk.description && t(getSpeakers(slot)[0].talk.description).substring(0, 120)}…
                         </p>
                       )}
                     </div>

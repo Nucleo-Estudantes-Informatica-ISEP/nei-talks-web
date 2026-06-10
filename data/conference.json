@@ -742,32 +742,12 @@
       {
         "time": "17:10 - 17:40",
         "title": {
-          "pt": "Alumni Talk — Gil Pinto: Do Percurso Académico à Carreira",
-          "en": "Alumni Talk — Gil Pinto: From Academic Path to Career"
+          "pt": "Alumni Talk — Gil Pinto, Tomás Lopes & Diogo Teixeira: Do Percurso Académico à Carreira",
+          "en": "Alumni Talk — Gil Pinto, Tomás Lopes & Diogo Teixeira: From Academic Path to Career"
         },
         "type": "talk",
         "room": "ISEP",
-        "speakerId": "gil-pinto"
-      },
-      {
-        "time": "17:10 - 17:40",
-        "title": {
-          "pt": "Alumni Talk — Tomás Lopes: Do Percurso Académico à Carreira",
-          "en": "Alumni Talk — Tomás Lopes: From Academic Path to Career"
-        },
-        "type": "talk",
-        "room": "ISEP",
-        "speakerId": "tomas-lopes"
-      },
-      {
-        "time": "17:10 - 17:40",
-        "title": {
-          "pt": "Alumni Talk — Diogo Teixeira: Do Percurso Académico à Carreira",
-          "en": "Alumni Talk — Diogo Teixeira: From Academic Path to Career"
-        },
-        "type": "talk",
-        "room": "ISEP",
-        "speakerId": "diogo-teixeira"
+        "speakerIds": ["gil-pinto", "tomas-lopes", "diogo-teixeira"]
       }
     ],
     "day2": [

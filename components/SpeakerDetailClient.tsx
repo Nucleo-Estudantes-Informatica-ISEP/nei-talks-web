@@ -57,7 +57,15 @@ export default function SpeakerDetailClient({ speaker }: { speaker: Speaker }) {
             transition={{ duration: 0.55, delay: 0.1, ease }}
           >
             <div className="nei-avatar nei-avatar-lg" style={{ marginBottom: '1.5rem' }}>
-              {initials(speaker.name)}
+              {speaker.photo ? (
+                <img
+                  src={speaker.photo}
+                  alt={speaker.name}
+                  style={{ width: '100%', height: '100%', objectFit: 'cover', borderRadius: '50%' }}
+                />
+              ) : (
+                initials(speaker.name)
+              )}
             </div>
 
             {/* Day + type badges */}
