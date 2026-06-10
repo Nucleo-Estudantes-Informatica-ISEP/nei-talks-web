@@ -373,44 +373,6 @@
       }
     },
     {
-      "id": "aws-amazon-web-services",
-      "name": "AWS - Amazon Web Services",
-      "title": {
-        "pt": "Plataforma · Cloud",
-        "en": "Platform · Cloud"
-      },
-      "company": "AWS",
-      "day": 3,
-      "photo": "",
-      "social": {
-        "linkedin": "",
-        "github": "",
-        "twitter": ""
-      },
-      "bio": {
-        "pt": "AWS - Amazon Web Services apresenta o AWS Student Immersion Day: um dia completo de sessões hands-on sobre cloud computing e IA. Inclui 4 talks de manhã sobre AWS Cloud, Agentic AI e deploy de agentes, almoço e 3 workshops práticos de tarde em paralelo.",
-        "en": "AWS - Amazon Web Services presents the AWS Student Immersion Day: a full-day hands-on event on cloud computing and AI. Includes 4 morning talks on AWS Cloud, Agentic AI, and agent deployment, lunch, and 3 parallel hands-on afternoon workshops."
-      },
-      "talk": {
-        "title": {
-          "pt": "AWS Student Immersion Day",
-          "en": "AWS Student Immersion Day"
-        },
-        "description": {
-          "pt": "9h30 Getting Started with AWS: From the Amazon Ecosystem to the AWS Cloud · 10h15 AWS Cloud Fundamentals: Infrastructure Services & Modern Architectures · 11h00 Break - Networking with AWS Professionals · 11h30 The Rise of Agentic AI: From Machine Learning to Autonomous Agents · 12h15 Deploying AI Agents on AWS: Services, Frameworks & Best Practices · 13h Almoço · 15h AWS Hands-On Labs: Build, Deploy & Experiment (3 workshops paralelos: AWS General Immersion Day advanced, Build a Weather AI Agent with Amazon Bedrock AgentCore, AI-Driven Development Lifecycle Platform)",
-          "en": "9:30 Getting Started with AWS: From the Amazon Ecosystem to the AWS Cloud · 10:15 AWS Cloud Fundamentals: Infrastructure Services & Modern Architectures · 11:00 Break - Networking with AWS Professionals · 11:30 The Rise of Agentic AI: From Machine Learning to Autonomous Agents · 12:15 Deploying AI Agents on AWS: Services, Frameworks & Best Practices · 13:00 Lunch · 15:00 AWS Hands-On Labs: Build, Deploy & Experiment (3 parallel workshops: AWS General Immersion Day advanced, Build a Weather AI Agent with Amazon Bedrock AgentCore, AI-Driven Development Lifecycle Platform)"
-        },
-        "type": "workshop",
-        "time": "15:00 - 17:10",
-        "room": "ISEP"
-      },
-      "resources": {
-        "slides": "",
-        "video": "",
-        "links": []
-      }
-    },
-    {
       "id": "daniel-valente",
       "name": "Daniel Valente",
       "title": {
