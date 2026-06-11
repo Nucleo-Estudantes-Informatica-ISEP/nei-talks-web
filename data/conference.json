@@ -637,6 +637,82 @@
         "video": "",
         "links": []
       }
+    },
+    {
+      "id": "bruno-silva",
+      "name": "Bruno Silva",
+      "title": {
+        "pt": "Professor e Coordenador do ISEP Academy",
+        "en": "Professor and ISEP Academy Coordinator"
+      },
+      "company": "ISEP",
+      "day": 2,
+      "photo": "/images/speakers/bruno-silva.png",
+      "social": {
+        "linkedin": "",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Bruno Silva participa na Semana do NEI 2026 como Professor e Coordenador do ISEP Academy.",
+        "en": "Bruno Silva is part of Semana do NEI 2026 as Professor and ISEP Academy Coordinator."
+      },
+      "talk": {
+        "title": {
+          "pt": "Career Path: Redes",
+          "en": "Career Path: Networks"
+        },
+        "description": {
+          "pt": "Career Path: Redes na Semana do NEI 2026.",
+          "en": "Career Path: Networks at Semana do NEI 2026."
+        },
+        "type": "talk",
+        "time": "11:30 - 12:00",
+        "room": "ISEP"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
+    },
+    {
+      "id": "agostinho-maia",
+      "name": "Agostinho Maia",
+      "title": {
+        "pt": "Professor",
+        "en": "Professor"
+      },
+      "company": "ISEP",
+      "day": 2,
+      "photo": "/images/speakers/agostinho-maia.jpeg",
+      "social": {
+        "linkedin": "",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Agostinho Maia participa na Semana do NEI 2026.",
+        "en": "Agostinho Maia is part of Semana do NEI 2026."
+      },
+      "talk": {
+        "title": {
+          "pt": "Career Path: Redes",
+          "en": "Career Path: Networks"
+        },
+        "description": {
+          "pt": "Career Path: Redes na Semana do NEI 2026.",
+          "en": "Career Path: Networks at Semana do NEI 2026."
+        },
+        "type": "talk",
+        "time": "11:30 - 12:00",
+        "room": "ISEP"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
     }
   ],
   "schedule": {
@@ -731,7 +807,7 @@
         },
         "type": "talk",
         "room": "ISEP",
-        "speakerId": null
+        "speakerIds": ["bruno-silva", "agostinho-maia"]
       },
       {
         "time": "12:10 - 12:40",
@@ -937,6 +1013,28 @@
       "title": {
         "pt": "Career Path: Ciber",
         "en": "Career Path: Cybersecurity"
+      },
+      "slides": "",
+      "video": "",
+      "links": []
+    },
+    {
+      "speakerId": "bruno-silva",
+      "day": 2,
+      "title": {
+        "pt": "Career Path: Redes",
+        "en": "Career Path: Networks"
+      },
+      "slides": "",
+      "video": "",
+      "links": []
+    },
+    {
+      "speakerId": "agostinho-maia",
+      "day": 2,
+      "title": {
+        "pt": "Career Path: Redes",
+        "en": "Career Path: Networks"
       },
       "slides": "",
       "video": "",
