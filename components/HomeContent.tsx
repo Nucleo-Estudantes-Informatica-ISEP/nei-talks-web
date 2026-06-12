@@ -146,7 +146,17 @@ export default function HomeContent() {
               <Reveal key={s.id} delay={0.07 * idx}>
                 <Link href={`/speakers/${s.id}`} className="nei-card-link">
                   <div className="nei-card" style={{ cursor: 'pointer' }}>
-                    <div className="nei-avatar">{initials(s.name)}</div>
+                    <div className="nei-avatar">
+                      {s.photo ? (
+                        <img
+                          src={s.photo}
+                          alt={s.name}
+                          style={{ width: '100%', height: '100%', objectFit: 'cover', borderRadius: '50%' }}
+                        />
+                      ) : (
+                        initials(s.name)
+                      )}
+                    </div>
                     <div style={{ display: 'flex', gap: '0.4rem', marginBottom: '0.75rem', flexWrap: 'wrap' }}>
                       <span className={`nei-badge nei-badge-day`}>Dia {s.day}</span>
                       <span className={`nei-badge nei-badge-${s.talk.type}`}>{t((data.i18n.badges as Record<string, { pt: string; en: string }>)[s.talk.type])}</span>

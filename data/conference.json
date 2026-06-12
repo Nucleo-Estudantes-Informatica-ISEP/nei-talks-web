@@ -776,17 +776,7 @@
         "speakerId": null
       },
       {
-        "time": "11:10 - 11:40",
-        "title": {
-          "pt": "Mestrados Engenharia Informática",
-          "en": "Informatics Engineering Masters"
-        },
-        "type": "talk",
-        "room": "ISEP",
-        "speakerId": null
-      },
-      {
-        "time": "11:30 - 12:00",
+        "time": "11:10 - 12:00",
         "title": {
           "pt": "Mestrados Engenharia Informática",
           "en": "Informatics Engineering Masters"
