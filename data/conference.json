@@ -786,16 +786,6 @@
         "speakerId": null
       },
       {
-        "time": "11:00 - 11:10",
-        "title": {
-          "pt": "Coffee Break",
-          "en": "Coffee Break"
-        },
-        "type": "break",
-        "room": "Pausa",
-        "speakerId": null
-      },
-      {
         "time": "12:40 - 14:00",
         "title": {
           "pt": "Almoço",
@@ -806,14 +796,24 @@
         "speakerId": null
       },
       {
-        "time": "16:00 - 16:10",
+        "time": "14:30 - 15:30",
         "title": {
-          "pt": "Coffee Break",
-          "en": "Coffee Break"
+          "pt": "Workshop online Kafka",
+          "en": "Online Kafka Workshop"
         },
-        "type": "break",
-        "room": "Pausa",
+        "type": "workshop",
+        "room": "Teams",
         "speakerId": null
+      },
+      {
+        "time": "15:30 - 16:00",
+        "title": {
+          "pt": "Career Path: Ciber",
+          "en": "Career Path: Cybersecurity"
+        },
+        "type": "talk",
+        "room": "ISEP",
+        "speakerId": "pedro-pinto"
       },
       {
         "time": "16:10 - 17:10",
@@ -828,29 +828,15 @@
       {
         "time": "17:10 - 17:40",
         "title": {
-          "pt": "Alumni Talk — Gil Pinto, Tomás Lopes & Diogo Teixeira: Do Percurso Académico à Carreira",
-          "en": "Alumni Talk — Gil Pinto, Tomás Lopes & Diogo Teixeira: From Academic Path to Career"
+          "pt": "Alumni Talk: Do Percurso Académico à Carreira",
+          "en": "Alumni Talk: From Academic Path to Career"
         },
         "type": "talk",
         "room": "ISEP",
-        "speakerIds": [
-          "gil-pinto",
-          "tomas-lopes",
-          "diogo-teixeira"
-        ]
+        "speakerIds": ["gil-pinto", "tomas-lopes", "diogo-teixeira"]
       }
     ],
     "day2": [
-      {
-        "time": "11:00 - 11:10",
-        "title": {
-          "pt": "Coffee Break",
-          "en": "Coffee Break"
-        },
-        "type": "break",
-        "room": "Pausa",
-        "speakerId": null
-      },
       {
         "time": "11:30 - 12:00",
         "title": {
@@ -867,8 +853,8 @@
       {
         "time": "12:10 - 12:40",
         "title": {
-          "pt": "Career Path: Data (Prof Rosa Reis)",
-          "en": "Career Path: Data (Prof Rosa Reis)"
+          "pt": "Career Path: Data",
+          "en": "Career Path: Data"
         },
         "type": "talk",
         "room": "ISEP",
@@ -887,8 +873,8 @@
       {
         "time": "14:00 - 14:30",
         "title": {
-          "pt": "Career Path: Game Development (Prof Vaz de Carvalho + convidado Indústria)",
-          "en": "Career Path: Game Development (Prof Vaz de Carvalho + Industry guest)"
+          "pt": "Career Path: Game Development",
+          "en": "Career Path: Game Development"
         },
         "type": "talk",
         "room": "ISEP",
@@ -897,8 +883,8 @@
       {
         "time": "14:30 - 15:00",
         "title": {
-          "pt": "Career Path: Project Management (Prof Margarida e Prof Alberto Pereira)",
-          "en": "Career Path: Project Management (Prof Margarida and Prof Alberto Pereira)"
+          "pt": "Career Path: Project Management",
+          "en": "Career Path: Project Management"
         },
         "type": "talk",
         "room": "ISEP",
@@ -908,23 +894,13 @@
         ]
       },
       {
-        "time": "15:00 - 15:30",
+        "time": "16:10 - 16:40",
         "title": {
-          "pt": "Career Path: Ciber (Prof Pedro Pinto)",
-          "en": "Career Path: Cybersecurity (Prof Pedro Pinto)"
+          "pt": "Career Path: Sistemas Críticos",
+          "en": "Career Path: Critical Systems"
         },
         "type": "talk",
         "room": "ISEP",
-        "speakerId": "pedro-pinto"
-      },
-      {
-        "time": "16:00 - 16:10",
-        "title": {
-          "pt": "Coffee Break",
-          "en": "Coffee Break"
-        },
-        "type": "break",
-        "room": "Pausa",
         "speakerId": null
       }
     ],
