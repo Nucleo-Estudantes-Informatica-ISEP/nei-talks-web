@@ -224,8 +224,8 @@
       "id": "rosa-reis",
       "name": "Rosa Reis",
       "title": {
-        "pt": "Professora · Data",
-        "en": "Professor · Data"
+        "pt": "Professora Adjunta · Data",
+        "en": "Adjunct Professor · Data"
       },
       "company": "ISEP",
       "day": 2,
@@ -236,8 +236,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Rosa Reis participa na Semana do NEI 2026.",
-        "en": "Rosa Reis is part of Semana do NEI 2026."
+        "pt": "Rosa Reis é Professora Adjunta no Departamento de Engenharia Informática do ISEP, onde leciona unidades curriculares de Engenharia de Software e Base de Dados. É investigadora no grupo GILT (Games, Interaction and Learning Technologies), com interesses em Learning Design, Transmedial Storytelling e Open Distance Education. Conta com mais de 2100 citações no Google Scholar (ORCID: 0000-0002-9800-4661). Participa na Semana do NEI 2026.",
+        "en": "Rosa Reis is an Adjunct Professor at ISEP's Department of Computer Engineering, teaching Software Engineering and Database courses. She is a researcher at GILT (Games, Interaction and Learning Technologies), with interests in Learning Design, Transmedial Storytelling, and Open Distance Education. She has over 2100 citations on Google Scholar (ORCID: 0000-0002-9800-4661). She participates in Semana do NEI 2026."
       },
       "talk": {
         "title": {
@@ -274,8 +274,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Vaz de Carvalho participa na Semana do NEI 2026.",
-        "en": "Vaz de Carvalho is part of Semana do NEI 2026."
+        "pt": "Carlos Vaz de Carvalho é Professor no Departamento de Engenharia Informática do ISEP e Diretor do grupo de I&D GILT (Games, Interaction and Learning Technologies). Foi Diretor de E-Learning do ISEP. É especialista em Game-based Learning, Gamificação na Educação e Serious Games, com vasta publicação científica na área (Google Scholar: Professor de Engenharia Telemática, Game-based Learning, Gamification in Education and Serious Games). É membro da IEEE Education Society. Participa na Semana do NEI 2026.",
+        "en": "Carlos Vaz de Carvalho is a Professor at ISEP's Department of Computer Engineering and Director of the GILT R&D group (Games, Interaction and Learning Technologies). He was ISEP's E-Learning Director. He specializes in Game-based Learning, Gamification in Education, and Serious Games, with extensive scientific publications in the field (Google Scholar: Professor of Telematic Engineering, Game-based Learning, Gamification in Education and Serious Games). He is a member of the IEEE Education Society. He participates in Semana do NEI 2026."
       },
       "talk": {
         "title": {
@@ -300,10 +300,10 @@
       "id": "margarida-afonso",
       "name": "Margarida Afonso",
       "title": {
-        "pt": "Professora · Project Management",
-        "en": "Professor · Project Management"
+        "pt": "Professora Convidada · Project Management · Senior Programme Manager",
+        "en": "Invited Professor · Project Management · Senior Programme Manager"
       },
-      "company": "ISEP",
+      "company": "ISEP / Celfocus",
       "day": 2,
       "photo": "/images/speakers/margarida-afonso.jpg",
       "social": {
@@ -312,8 +312,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Margarida Afonso participa na Semana do NEI 2026.",
-        "en": "Margarida Afonso is part of Semana do NEI 2026."
+        "pt": "Margarida Afonso é Senior Programme Manager na Celfocus, onde lidera o AI Center of Excellence. É Professora Convidada e Investigadora em Engenharia no ISEP, com foco em AI e LLMs. Atua como Mentora e Speaker em eventos técnicos. Tem investigação em Leadership, Management, Strategic Management, Organizational Theory, Strategic Thinking, Project Management, Business Development e Strategic Analysis (ResearchGate). Foi keynote no SEI 2021 sobre \"Digital Overlay: Enabling and Accelerating Digital Transformation in Organizations\". Participa na Semana do NEI 2026.",
+        "en": "Margarida Afonso is a Senior Programme Manager at Celfocus, where she leads the AI Center of Excellence. She is an Invited Professor and Researcher in Engineering at ISEP, focusing on AI and LLMs. She acts as a Mentor and Speaker at technical events. Her research covers Leadership, Management, Strategic Management, Organizational Theory, Strategic Thinking, Project Management, Business Development, and Strategic Analysis (ResearchGate). She was a keynote speaker at SEI 2021 on \"Digital Overlay: Enabling and Accelerating Digital Transformation in Organizations\". She participates in Semana do NEI 2026."
       },
       "talk": {
         "title": {
@@ -338,11 +338,11 @@
       "id": "pedro-pinto",
       "name": "Pedro Pinto",
       "title": {
-        "pt": "Professor · Ciber",
-        "en": "Professor · Cybersecurity"
+        "pt": "Professor Auxiliar · Cibersegurança",
+        "en": "Assistant Professor · Cybersecurity"
       },
       "company": "ISEP",
-      "day": 2,
+      "day": 1,
       "photo": "/images/speakers/pedro-pinto.jpg",
       "social": {
         "linkedin": "https://www.linkedin.com/in/pedro--pinto/details/education/",
@@ -350,8 +350,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Pedro Pinto participa na Semana do NEI 2026.",
-        "en": "Pedro Pinto is part of Semana do NEI 2026."
+        "pt": "Pedro Pinto é Professor Auxiliar no ISEP, com interesses de investigação em redes de computadores, cibersegurança e engenharia social. Possui MSc em Redes de Comunicação e Serviços pela Universidade do Porto e PhD conjunto em Telecomunicações. É Diretor do Mestrado em Cibersegurança e Data Protection Officer. É investigador no GECAD e INESC TEC, com mais de 1400 citações no Google Scholar nas áreas de Cybersecurity e Social Engineering. Envolvido na ISEP Academy como instrutor Cisco (Cyber Resilience, Cyber & Security). Participa na Semana do NEI 2026.",
+        "en": "Pedro Pinto is an Assistant Professor at ISEP, with research interests in computer networks, cybersecurity, and social engineering. He holds an MSc in Communication Networks and Services from the University of Porto and a joint PhD in Telecommunications. He is Director of the MSc in Cybersecurity and Data Protection Officer. He is a researcher at GECAD and INESC TEC, with over 1400 citations on Google Scholar in Cybersecurity and Social Engineering. He is involved with ISEP Academy as a Cisco instructor (Cyber Resilience, Cyber & Security). He participates in Semana do NEI 2026."
       },
       "talk": {
         "title": {
@@ -376,10 +376,10 @@
       "id": "daniel-valente",
       "name": "Daniel Valente",
       "title": {
-        "pt": "Technical Account Manager",
-        "en": "Technical Account Manager"
+        "pt": "Senior Technical Account Manager · Cloud & Networking Instructor",
+        "en": "Senior Technical Account Manager · Cloud & Networking Instructor"
       },
-      "company": "AWS",
+      "company": "AWS / ISEP Academy",
       "day": 3,
       "photo": "/images/speakers/daniel-valente.jpg",
       "social": {
@@ -388,8 +388,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Daniel Valente é Technical Account Manager na AWS. Apresenta as sessões de abertura do AWS Student Immersion Day: Getting Started with AWS e AWS Cloud Fundamentals.",
-        "en": "Daniel Valente is a Technical Account Manager at AWS. He presents the opening sessions of the AWS Student Immersion Day: Getting Started with AWS and AWS Cloud Fundamentals."
+        "pt": "Daniel Valente é Senior Technical Account Manager na AWS. É instrutor de Cloud & Networking na ISEP Academy desde dezembro de 2014. Possui certificação AWS Certified Solutions Architect – Professional. Tem experiência em ITSM, ITIL, Service Manager, AIOps, ITOps, ProdOps, Leadership e Mentorship. Apresenta as sessões de abertura do AWS Student Immersion Day: Getting Started with AWS e AWS Cloud Fundamentals.",
+        "en": "Daniel Valente is a Senior Technical Account Manager at AWS. He has been a Cloud & Networking Instructor at ISEP Academy since December 2014. He holds AWS Certified Solutions Architect – Professional certification. He has experience in ITSM, ITIL, Service Manager, AIOps, ITOps, ProdOps, Leadership, and Mentorship. He presents the opening sessions of the AWS Student Immersion Day: Getting Started with AWS and AWS Cloud Fundamentals."
       },
       "talk": {
         "title": {
@@ -414,8 +414,8 @@
       "id": "vasco-costa",
       "name": "Vasco Costa",
       "title": {
-        "pt": "Solutions Architect",
-        "en": "Solutions Architect"
+        "pt": "Solutions Architect · PhD Quantitative Finance · Cisco Champion",
+        "en": "Solutions Architect · PhD Quantitative Finance · Cisco Champion"
       },
       "company": "AWS",
       "day": 3,
@@ -426,8 +426,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Vasco Costa é Solutions Architect na AWS. Apresenta a sessão sobre The Rise of Agentic AI e conduz o workshop AWS General Immersion Day (advanced).",
-        "en": "Vasco Costa is a Solutions Architect at AWS. He presents the session on The Rise of Agentic AI and leads the AWS General Immersion Day (advanced) workshop."
+        "pt": "Vasco Costa é Solutions Architect na AWS, há 10 anos a transformar problemas complexos de infraestrutura em soluções cloud escaláveis para empresas na Ibéria. É PhD em Quantitative Finance pela ISCTE-IUL, ex-investigador no BiomachinesLab. Possui certificações Cisco Champion, ECSE Design, CCNP e Engineering Cisco Meraki Solutions. Foco em Wireless & Networking Solutions Architecture. Apresenta a sessão \"The Rise of Agentic AI\" e conduz o workshop \"AWS General Immersion Day (advanced)\".",
+        "en": "Vasco Costa is a Solutions Architect at AWS, with 10 years turning complex infrastructure problems into scalable cloud solutions for enterprises in Iberia. He holds a PhD in Quantitative Finance from ISCTE-IUL, formerly a researcher at BiomachinesLab. He holds Cisco Champion, ECSE Design, CCNP, and Engineering Cisco Meraki Solutions certifications. Focus on Wireless & Networking Solutions Architecture. He presents \"The Rise of Agentic AI\" and leads the \"AWS General Immersion Day (advanced)\" workshop."
       },
       "talk": {
         "title": {
@@ -452,8 +452,8 @@
       "id": "miguel-silva",
       "name": "Miguel Silva",
       "title": {
-        "pt": "Solutions Architect",
-        "en": "Solutions Architect"
+        "pt": "Solutions Architect for Software Companies · Ex-Microsoft",
+        "en": "Solutions Architect for Software Companies · Ex-Microsoft"
       },
       "company": "AWS",
       "day": 3,
@@ -464,8 +464,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Miguel Silva é Solutions Architect na AWS. Apresenta Deploying AI Agents on AWS e conduz o workshop Build a Weather AI Agent com Amazon Bedrock AgentCore.",
-        "en": "Miguel Silva is a Solutions Architect at AWS. He presents Deploying AI Agents on AWS and leads the Build a Weather AI Agent with Amazon Bedrock AgentCore workshop."
+        "pt": "Miguel Silva é Solutions Architect para Software Companies na AWS, com 7+ anos de experiência em infraestrutura cloud (4 anos na Microsoft e 3+ anos na AWS). Speaker no NDC Porto 2025. Trabalha com Amazon Q Developer para acelerar desenvolvimento de software. Foi primeiro contratado da Uber no Rio de Janeiro. Apresenta \"Deploying AI Agents on AWS\" e conduz o workshop \"Build a Weather AI Agent com Amazon Bedrock AgentCore\".",
+        "en": "Miguel Silva is a Solutions Architect for Software Companies at AWS, with 7+ years of cloud infrastructure experience (4 years at Microsoft, 3+ years at AWS). Speaker at NDC Porto 2025. Works with Amazon Q Developer to accelerate software development. Was Uber Rio's first hire. He presents \"Deploying AI Agents on AWS\" and leads the \"Build a Weather AI Agent with Amazon Bedrock AgentCore\" workshop."
       },
       "talk": {
         "title": {
@@ -490,8 +490,8 @@
       "id": "rodrigo-brigham",
       "name": "Rodrigo Brigham",
       "title": {
-        "pt": "Solutions Architect",
-        "en": "Solutions Architect"
+        "pt": "Solutions Architect · PhD Quantitative Finance",
+        "en": "Solutions Architect · PhD Quantitative Finance"
       },
       "company": "AWS",
       "day": 3,
@@ -502,8 +502,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Rodrigo Brigham é Solutions Architect na AWS. Conduz o workshop AI-Driven Development Lifecycle Platform (AI-DLC Platform).",
-        "en": "Rodrigo Brigham is a Solutions Architect at AWS. He leads the AI-Driven Development Lifecycle Platform (AI-DLC Platform) workshop."
+        "pt": "Rodrigo Brigham é Solutions Architect na AWS (desde abril de 2026). Doutorando em Quantitative Finance no ISCTE. Anteriormente BI Engineer na Signal AI e Data Scientist no SC Braga. Tem background em quantitative finance e data science. Conduz o workshop \"AI-Driven Development Lifecycle Platform (AI-DLC Platform)\".",
+        "en": "Rodrigo Brigham is a Solutions Architect at AWS (since April 2026). PhD candidate in Quantitative Finance at ISCTE. Previously BI Engineer at Signal AI and Data Scientist at SC Braga. Background in quantitative finance and data science. He leads the \"AI-Driven Development Lifecycle Platform (AI-DLC Platform)\" workshop."
       },
       "talk": {
         "title": {
@@ -528,10 +528,10 @@
       "id": "gil-pinto",
       "name": "Gil Pinto",
       "title": {
-        "pt": "Alumni ISEP",
-        "en": "ISEP Alumni"
+        "pt": "Alumni ISEP · Fullstack Developer",
+        "en": "ISEP Alumni · Fullstack Developer"
       },
-      "company": "NEI-ISEP Alumni",
+      "company": "NEI-ISEP Alumni / BLIP",
       "day": 1,
       "photo": "/images/speakers/gil-pinto.jpg",
       "social": {
@@ -540,8 +540,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Gil Pinto é alumni do ISEP e partilha a sua experiência na transição do percurso académico para uma carreira de sucesso na indústria tecnológica.",
-        "en": "Gil Pinto is an ISEP alumnus sharing his experience transitioning from academic path to a successful career in the tech industry."
+        "pt": "Gil Pinto é alumni do ISEP (Engenharia Informática) e atualmente trabalha como Fullstack Developer / Software Engineer na BLIP. Partilha a sua experiência na transição do percurso académico para uma carreira de sucesso na indústria tecnológica.",
+        "en": "Gil Pinto is an ISEP alumnus (Computer Engineering) and currently works as a Fullstack Developer / Software Engineer at BLIP. He shares his experience transitioning from academic path to a successful career in the tech industry."
       },
       "talk": {
         "title": {
@@ -566,20 +566,20 @@
       "id": "tomas-lopes",
       "name": "Tomás Lopes",
       "title": {
-        "pt": "Alumni ISEP",
-        "en": "ISEP Alumni"
+        "pt": "Alumni ISEP · Software Engineer",
+        "en": "ISEP Alumni · Software Engineer"
       },
-      "company": "NEI-ISEP Alumni",
+      "company": "NEI-ISEP Alumni / BLIP",
       "day": 1,
       "photo": "/images/speakers/tomas-lopes.jpg",
       "social": {
         "linkedin": "https://www.linkedin.com/in/tomasflopes/",
-        "github": "",
+        "github": "https://github.com/tomasflopes",
         "twitter": ""
       },
       "bio": {
-        "pt": "Tomás Lopes é alumni do ISEP e partilha a sua experiência na transição do percurso académico para uma carreira de sucesso na indústria tecnológica.",
-        "en": "Tomás Lopes is an ISEP alumnus sharing his experience transitioning from academic path to a successful career in the tech industry."
+        "pt": "Tomás Lopes é alumni do ISEP (Engenharia Informática) e atualmente trabalha como Software Engineer na BLIP. É Fullstack Developer e mantém o GitHub em github.com/tomasflopes. Partilha a sua experiência na transição do percurso académico para uma carreira de sucesso na indústria tecnológica.",
+        "en": "Tomás Lopes is an ISEP alumnus (Computer Engineering) and currently works as a Software Engineer at BLIP. He is a Fullstack Developer and maintains GitHub at github.com/tomasflopes. He shares his experience transitioning from academic path to a successful career in the tech industry."
       },
       "talk": {
         "title": {
@@ -604,10 +604,10 @@
       "id": "diogo-teixeira",
       "name": "Diogo Teixeira",
       "title": {
-        "pt": "Alumni ISEP",
-        "en": "ISEP Alumni"
+        "pt": "Alumni ISEP · Co-Founder & CEO Beta-i",
+        "en": "ISEP Alumni · Co-Founder & CEO Beta-i"
       },
-      "company": "NEI-ISEP Alumni",
+      "company": "NEI-ISEP Alumni / Beta-i",
       "day": 1,
       "photo": "/images/speakers/diogo-teixeira.jpg",
       "social": {
@@ -616,8 +616,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Diogo Teixeira é alumni do ISEP e partilha a sua experiência na transição do percurso académico para uma carreira de sucesso na indústria tecnológica.",
-        "en": "Diogo Teixeira is an ISEP alumnus sharing his experience transitioning from academic path to a successful career in the tech industry."
+        "pt": "Diogo Teixeira é alumni do ISEP e Co-Founder / CEO da Beta-i, uma consultora portuguesa de inovação colaborativa (Building the Innovation Ecosystem). Anteriormente founder e managing partner na Couture. Partilha a sua experiência na transição do percurso académico para uma carreira de sucesso na indústria tecnológica e de inovação.",
+        "en": "Diogo Teixeira is an ISEP alumnus and Co-Founder / CEO of Beta-i, a Portuguese collaborative innovation consultancy (Building the Innovation Ecosystem). Previously founder and managing partner at Couture. He shares his experience transitioning from academic path to a successful career in the tech industry and innovation."
       },
       "talk": {
         "title": {
@@ -718,8 +718,8 @@
       "id": "alberto-pereira",
       "name": "Alberto Pereira",
       "title": {
-        "pt": "Professor",
-        "en": "Professor"
+        "pt": "Professor · Inovação e Empreendedorismo · Teaching Innovation",
+        "en": "Professor · Innovation & Entrepreneurship · Teaching Innovation"
       },
       "company": "ISEP",
       "day": 2,
@@ -730,8 +730,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Alberto Pereira participa na Semana do NEI 2026.",
-        "en": "Alberto Pereira is part of Semana do NEI 2026."
+        "pt": "Alberto Pereira é Professor no ISEP, especialista em metodologias de ensino inovadoras, inovação e empreendedorismo. Foi distinguido com o \"diploma of merit\" na 14ª European Conference on Innovation and Entrepreneurship (ECIE 2019) em Kalamata, Grécia, pelo case study \"Challenge Based Learning promotes entrepreneurship and innovation in higher education\" (com Susana Nicola). Utiliza ferramentas como CBL, MVP, Scrum, Pitch e Lowcode, com parceiros OutSystems e Do It Lean. É um dos investigadores mais citados do ISEP (notícia ISEP 2021). Organiza os \"Innovation in Engineering Workshops\" para estudantes. Participa na Semana do NEI 2026.",
+        "en": "Alberto Pereira is a Professor at ISEP, specializing in innovative teaching methodologies, innovation, and entrepreneurship. He was awarded a \"diploma of merit\" at the 14th European Conference on Innovation and Entrepreneurship (ECIE 2019) in Kalamata, Greece, for the case study \"Challenge Based Learning promotes entrepreneurship and innovation in higher education\" (with Susana Nicola). He uses tools such as CBL, MVP, Scrum, Pitch, and Lowcode, with partners OutSystems and Do It Lean. He is one of ISEP's most cited researchers (ISEP news 2021). He organizes \"Innovation in Engineering Workshops\" for students. He participates in Semana do NEI 2026."
       },
       "talk": {
         "title": {
