@@ -39,25 +39,23 @@ Insert after the existing intro paragraph:
 | Hora | Título | Tipo | Orador |
 |------|--------|------|--------|
 | 10:00 – 10:30 | Sessão de Abertura | Talk | — |
-| 11:00 – 11:10 | Coffee Break | Break | — |
+| **10:30 – 11:00** | **Apresentação Mestrado Sistemas Críticos** | **Talk** | **—** |
+| **11:10 – 12:00** | **Mestrado Engenharia Informática** | **Talk** | **—** |
 | 12:40 – 14:00 | Almoço | Break | — |
-| 14:30 – 15:00 | Workshop Online Kafka | Workshop | — |
-| 16:00 – 16:10 | Coffee Break | Break | — |
-| 16:10 – 16:40 | Workshop Online Soft Skills para QA | Workshop | — |
-| **17:10 – 17:40** | **Alumni Talk — Gil Pinto e Tomás Lopes: Do Percurso Académico à Carreira** | **Talk** | **Gil Pinto & Tomás Lopes (NEI-ISEP Alumni)** |
+| **15:30 – 16:00** | **Career Path: Cibersegurança** | **Talk** | **Pedro Pinto (ISEP)** |
+| 16:10 – 17:10 | Talk Online Soft Skills para QA | Talk | — |
+| **17:10 – 17:40** | **Alumni Talk: Do Percurso Académico à Carreira** | **Talk** | **Gil Pinto, Tomás Lopes & Diogo Teixeira (NEI-ISEP Alumni)** |
 
 ### DIA 2 — 17 Junho (Quarta-feira)
 
 | Hora | Título | Tipo | Orador |
 |------|--------|------|--------|
-| 11:00 – 11:10 | Coffee Break | Break | — |
-| 11:30 – 12:00 | Career Path: Redes | Talk | — |
+| 11:30 – 12:00 | Career Path: Redes | Talk | Bruno Silva & Agostinho Maia (ISEP) |
 | 12:10 – 12:40 | Career Path: Data | Talk | Rosa Reis (ISEP) |
 | 12:40 – 14:00 | Almoço | Break | — |
 | 14:00 – 14:30 | Career Path: Game Development | Talk | Vaz de Carvalho (ISEP) + Convidado |
-| 14:30 – 15:00 | Career Path: Project Management | Talk | Margarida Afonso (ISEP) |
-| 15:00 – 15:30 | Career Path: Ciber | Talk | Pedro Pinto (ISEP) |
-| 16:00 – 16:10 | Coffee Break | Break | — |
+| 14:30 – 15:00 | Career Path: Project Management | Talk | Margarida Afonso & Alberto Pereira (ISEP) |
+| **16:10 – 16:40** | **Career Path: Sistemas Críticos** | **Talk** | **—** |
 
 ### DIA 3 — 18 Junho (Quinta-feira) — **AWS Student Immersion Day**
 
@@ -75,6 +73,24 @@ Insert after the existing intro paragraph:
 | 17:10 – 17:40 | Sessão de Encerramento | Talk | — |
 
 > ⚠️ **Note**: For parallel workshops (same time 15:00–17:10), create **three separate entries** in Eventbrite with different titles and speakers.
+
+---
+
+## 2b. MINI DESCRIPTIONS FOR AGENDA ITEMS (Eventbrite)
+
+Use these short descriptions when adding each session in the Eventbrite Agenda tab:
+
+### **Apresentação Mestrado Sistemas Críticos** (Dia 1, 10:30–11:00)
+> Apresentação do Mestrado em Sistemas Críticos do ISEP: objetivos, plano curricular, saídas profissionais e projetos de investigação em sistemas de tempo real, tolerância a falhas e segurança funcional.
+
+### **Mestrado Engenharia Informática** (Dia 1, 11:10–12:00)
+> Visão geral do Mestrado em Engenharia Informática (MEI) do ISEP: especializações disponíveis, estrutura curricular, regimes de frequência e oportunidades de estágio e investigação.
+
+### **Career Path: Cibersegurança** (Dia 1, 15:30–16:00)
+> Percurso profissional na área de cibersegurança: certificações relevantes (CISSP, CEH, OSCP), especializações (pentest, SOC, GRC, threat hunting), mercado de trabalho em Portugal e Europa, e como iniciar a carreira ainda durante o curso.
+
+### **Career Path: Sistemas Críticos** (Dia 2, 16:10–16:40)
+> Carreira em engenharia de sistemas críticos: setores aeroespacial, automóvel, médico, nuclear e ferroviário; normas (ISO 26262, DO-178C, IEC 61508); competências técnicas (C/C++, Ada, Rust, verificação formal, model-based design) e trajetórias profissionais típicas.
 
 ---
 

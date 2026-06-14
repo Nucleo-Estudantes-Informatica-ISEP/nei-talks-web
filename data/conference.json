@@ -778,8 +778,8 @@
       {
         "time": "11:10 - 12:00",
         "title": {
-          "pt": "Mestrados Engenharia Informática",
-          "en": "Informatics Engineering Masters"
+          "pt": "Mestrado Engenharia Informática",
+          "en": "Informatics Engineering Master"
         },
         "type": "talk",
         "room": "ISEP",
@@ -793,16 +793,6 @@
         },
         "type": "break",
         "room": "Pausa",
-        "speakerId": null
-      },
-      {
-        "time": "14:30 - 15:30",
-        "title": {
-          "pt": "Workshop online Kafka",
-          "en": "Online Kafka Workshop"
-        },
-        "type": "workshop",
-        "room": "Teams",
         "speakerId": null
       },
       {
