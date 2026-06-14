@@ -751,6 +751,44 @@
         "video": "",
         "links": []
       }
+    },
+    {
+      "id": "luis-lino-ferreira",
+      "name": "Luís Lino Ferreira",
+      "title": {
+        "pt": "Professor",
+        "en": "Professor"
+      },
+      "company": "ISEP",
+      "day": 1,
+      "photo": "/images/speakers/luis-lino-ferreira.jpg",
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/luislinoferreira/",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Luís Lino Ferreira é professor no ISEP e coordenador do Mestrado em Sistemas Críticos. Apresenta a sessão de apresentação do mestrado e o Career Path em Sistemas Críticos.",
+        "en": "Luís Lino Ferreira is a professor at ISEP and coordinator of the Master's in Critical Systems. He presents the master's program presentation and the Career Path in Critical Systems."
+      },
+      "talk": {
+        "title": {
+          "pt": "Apresentação Mestrado Sistemas Críticos / Career Path: Sistemas Críticos",
+          "en": "Critical Systems Master Presentation / Career Path: Critical Systems"
+        },
+        "description": {
+          "pt": "Apresentação do Mestrado em Sistemas Críticos e percurso profissional em engenharia de sistemas críticos.",
+          "en": "Presentation of the Master's in Critical Systems and career path in critical systems engineering."
+        },
+        "type": "talk",
+        "time": "10:30 - 11:00 / 16:10 - 16:40",
+        "room": "ISEP"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
     }
   ],
   "schedule": {
@@ -773,7 +811,7 @@
         },
         "type": "talk",
         "room": "ISEP",
-        "speakerId": null
+        "speakerId": "luis-lino-ferreira"
       },
       {
         "time": "11:10 - 12:00",
@@ -891,7 +929,7 @@
         },
         "type": "talk",
         "room": "ISEP",
-        "speakerId": null
+        "speakerId": "luis-lino-ferreira"
       }
     ],
     "day3": [
