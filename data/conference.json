@@ -858,7 +858,7 @@
         },
         "type": "talk",
         "time": "16:40 - 17:10",
-        "room": "ISEP"
+        "room": "B104"
       },
       "resources": {
         "slides": "",
@@ -896,7 +896,7 @@
         },
         "type": "talk",
         "time": "15:00 - 15:30",
-        "room": "ISEP"
+        "room": "H202"
       },
       "resources": {
         "slides": "",
@@ -954,7 +954,7 @@
           "en": "Master's in Artificial Intelligence"
         },
         "type": "talk",
-        "room": "ISEP",
+        "room": "H202",
         "speakerId": "goreti-marreiros"
       },
       {
@@ -1076,7 +1076,7 @@
           "en": "Career Path: Software Development"
         },
         "type": "talk",
-        "room": "ISEP",
+        "room": "B104",
         "speakerId": "paulo-gandra-sousa"
       }
     ],
