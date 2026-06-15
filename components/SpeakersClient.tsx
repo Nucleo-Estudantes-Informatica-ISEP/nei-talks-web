@@ -10,6 +10,21 @@ import type { Speaker } from '@/lib/types';
 
 const speakers = data.speakers as unknown as Speaker[];
 
+// Parse time string like "11:10 - 11:40" to minutes for sorting
+function parseTimeToMinutes(timeStr: string): number {
+  const match = timeStr.match(/(\d{1,2}):(\d{2})/);
+  if (match) {
+    return parseInt(match[1], 10) * 60 + parseInt(match[2], 10);
+  }
+  return 0;
+}
+
+// Sort speakers by day, then by talk time
+const sortedSpeakers = [...speakers].sort((a, b) => {
+  if (a.day !== b.day) return a.day - b.day;
+  return parseTimeToMinutes(a.talk.time) - parseTimeToMinutes(b.talk.time);
+});
+
 function initials(name: string) {
   return name.split(' ').slice(0, 2).map((w) => w[0]).join('');
 }
@@ -22,8 +37,8 @@ export default function SpeakersClient() {
   const [filter, setFilter] = useState<Filter>('all');
 
   const visible = filter === 'all'
-    ? speakers
-    : speakers.filter((s) => String(s.day) === filter);
+    ? sortedSpeakers
+    : sortedSpeakers.filter((s) => String(s.day) === filter);
 
   const filters: { key: Filter; label: { pt: string; en: string } }[] = [
     { key: 'all', label: i.speakers_page.all },

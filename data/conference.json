@@ -794,20 +794,20 @@
       "id": "luis-faria",
       "name": "Luís Faria",
       "title": {
-        "pt": "Professor · Inteligência Artificial",
-        "en": "Professor · Artificial Intelligence"
+        "pt": "Professor · IA",
+        "en": "Professor · AI"
       },
       "company": "ISEP",
       "day": 2,
       "photo": "/images/speakers/luis-faria.jpg",
       "social": {
-        "linkedin": "",
+        "linkedin": "https://www.linkedin.com/in/luizffaria/",
         "github": "",
         "twitter": ""
       },
       "bio": {
-        "pt": "Luís Faria é Professor no ISEP, especialista em Inteligência Artificial. Participa na Semana do NEI 2026.",
-        "en": "Luís Faria is a Professor at ISEP, specialist in Artificial Intelligence. He participates in Semana do NEI 2026."
+        "pt": "Luís Faria é professor no ISEP e participa na Semana do NEI 2026 com o Career Path em Inteligência Artificial.",
+        "en": "Luís Faria is a professor at ISEP and participates in Semana do NEI 2026 with the Career Path in Artificial Intelligence."
       },
       "talk": {
         "title": {
@@ -815,11 +815,49 @@
           "en": "Career Path: AI"
         },
         "description": {
-          "pt": "Career Path: IA na Semana do NEI 2026.",
-          "en": "Career Path: AI at Semana do NEI 2026."
+          "pt": "Career Path: Inteligência Artificial na Semana do NEI 2026.",
+          "en": "Career Path: Artificial Intelligence at Semana do NEI 2026."
         },
         "type": "talk",
         "time": "11:10 - 11:40",
+        "room": "ISEP"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
+    },
+    {
+      "id": "paulo-gandra-sousa",
+      "name": "Paulo Gandra Sousa",
+      "title": {
+        "pt": "Professor · Software Development",
+        "en": "Professor · Software Development"
+      },
+      "company": "ISEP",
+      "day": 2,
+      "photo": "/images/speakers/paulo-gandra-sousa.jpg",
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/pagsousa/",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Paulo Gandra Sousa é professor no ISEP e participa na Semana do NEI 2026 com o Career Path em Software Development.",
+        "en": "Paulo Gandra Sousa is a professor at ISEP and participates in Semana do NEI 2026 with the Career Path in Software Development."
+      },
+      "talk": {
+        "title": {
+          "pt": "Career Path: Software Development",
+          "en": "Career Path: Software Development"
+        },
+        "description": {
+          "pt": "Career Path: Software Development na Semana do NEI 2026.",
+          "en": "Career Path: Software Development at Semana do NEI 2026."
+        },
+        "type": "talk",
+        "time": "16:40 - 17:10",
         "room": "ISEP"
       },
       "resources": {
@@ -978,6 +1016,16 @@
         "type": "talk",
         "room": "ISEP",
         "speakerId": "luis-lino-ferreira"
+      },
+      {
+        "time": "16:40 - 17:10",
+        "title": {
+          "pt": "Career Path: Software Development",
+          "en": "Career Path: Software Development"
+        },
+        "type": "talk",
+        "room": "ISEP",
+        "speakerId": "paulo-gandra-sousa"
       }
     ],
     "day3": [

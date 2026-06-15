@@ -8,6 +8,22 @@ import Reveal from './Reveal';
 import type { ScheduleSlot, Speaker } from '@/lib/types';
 
 const speakers = data.speakers as unknown as Speaker[];
+
+// Parse time string like "11:10 - 11:40" to minutes for sorting
+function parseTimeToMinutes(timeStr: string): number {
+  const match = timeStr.match(/(\d{1,2}):(\d{2})/);
+  if (match) {
+    return parseInt(match[1], 10) * 60 + parseInt(match[2], 10);
+  }
+  return 0;
+}
+
+// Sort speakers by day, then by talk time
+const sortedSpeakers = [...speakers].sort((a, b) => {
+  if (a.day !== b.day) return a.day - b.day;
+  return parseTimeToMinutes(a.talk.time) - parseTimeToMinutes(b.talk.time);
+});
+
 type DayKey = 'day1' | 'day2' | 'day3';
 
 const DAY_THEMES = [
@@ -142,7 +158,7 @@ export default function HomeContent() {
             </div>
           </Reveal>
           <div className="nei-speakers-grid">
-            {speakers.map((s, idx) => (
+            {sortedSpeakers.map((s, idx) => (
               <Reveal key={s.id} delay={0.07 * idx}>
                 <Link href={`/speakers/${s.id}`} className="nei-card-link">
                   <div className="nei-card" style={{ cursor: 'pointer' }}>
