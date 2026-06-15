@@ -865,6 +865,44 @@
         "video": "",
         "links": []
       }
+    },
+    {
+      "id": "goreti-marreiros",
+      "name": "Goreti Marreiros",
+      "title": {
+        "pt": "Professora Coordenadora Principal · Inteligência Artificial · Diretora GECAD · Presidente APPIA",
+        "en": "Full Professor · Artificial Intelligence · GECAD Director · APPIA President"
+      },
+      "company": "ISEP / P.PORTO",
+      "day": 1,
+      "photo": "/images/speakers/goreti-marreiros.jpg",
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/goreti-marreiros-25b4311/",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Maria Goreti Carvalho Marreiros é Professora Coordenadora Principal no Departamento de Engenharia Informática do ISEP (P.PORTO), Diretora do GECAD (Grupo de Investigação em Engenharia e Computação Inteligente para a Inovação e o Desenvolvimento) — unidade de I&D classificada como Excelente pela FCT — e Presidente da APPIA (Associação Portuguesa Para a Inteligência Artificial). Doutorada em Inteligência Artificial pela Universidade do Minho (2008) com Agregação em 2020, conta com cerca de 240 publicações científicas, mais de 3300 citações e h-index 29. A sua investigação centra-se em sistemas multiagente, argumentação e ambientes inteligentes para apoio à decisão em domínios como Indústria 4.0, Turismo, Saúde e Bem-estar. Orienta doutoramentos e mestrados, dirige a Pós-Graduação em Big Data & Decision Making, é membro do Conselho Científico do ISEP e Senior Member IEEE. Participa na Semana do NEI 2026 apresentando o Mestrado em Inteligência Artificial.",
+        "en": "Maria Goreti Carvalho Marreiros is a Full Professor at the Department of Computer Engineering of ISEP (P.PORTO), Director of GECAD (Research Group on Intelligent Engineering and Computing for Advanced Innovation and Development) — an R&D unit rated Excellent by FCT — and President of APPIA (Portuguese Association for Artificial Intelligence). She holds a PhD in Artificial Intelligence from the University of Minho (2008) and Habilitation (2020), with approximately 240 scientific publications, over 3300 citations, and h-index 29. Her research focuses on multi-agent systems, argumentation, and intelligent environments for decision support in domains such as Industry 4.0, Tourism, Healthcare and Well-being. She supervises PhDs and MSc theses, directs the Post-Graduation in Big Data & Decision Making, is a member of ISEP's Scientific Council, and IEEE Senior Member. She participates in Semana do NEI 2026 presenting the Master's in Artificial Intelligence."
+      },
+      "talk": {
+        "title": {
+          "pt": "Mestrado em Inteligência Artificial",
+          "en": "Master's in Artificial Intelligence"
+        },
+        "description": {
+          "pt": "Apresentação do Mestrado em Inteligência Artificial do ISEP.",
+          "en": "Presentation of ISEP's Master's in Artificial Intelligence."
+        },
+        "type": "talk",
+        "time": "15:00 - 15:30",
+        "room": "ISEP"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
     }
   ],
   "schedule": {
@@ -908,6 +946,16 @@
         "type": "break",
         "room": "Pausa",
         "speakerId": null
+      },
+      {
+        "time": "15:00 - 15:30",
+        "title": {
+          "pt": "Mestrado em Inteligência Artificial",
+          "en": "Master's in Artificial Intelligence"
+        },
+        "type": "talk",
+        "room": "ISEP",
+        "speakerId": "goreti-marreiros"
       },
       {
         "time": "15:30 - 16:00",
@@ -1204,6 +1252,17 @@
       "title": {
         "pt": "Career Path: Project Management",
         "en": "Career Path: Project Management"
+      },
+      "slides": "",
+      "video": "",
+      "links": []
+    },
+    {
+      "speakerId": "goreti-marreiros",
+      "day": 1,
+      "title": {
+        "pt": "Mestrado em Inteligência Artificial",
+        "en": "Master's in Artificial Intelligence"
       },
       "slides": "",
       "video": "",
