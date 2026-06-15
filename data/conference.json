@@ -789,6 +789,44 @@
         "video": "",
         "links": []
       }
+    },
+    {
+      "id": "luis-faria",
+      "name": "Luís Faria",
+      "title": {
+        "pt": "Professor · Inteligência Artificial",
+        "en": "Professor · Artificial Intelligence"
+      },
+      "company": "ISEP",
+      "day": 2,
+      "photo": "/images/speakers/luis-faria.jpg",
+      "social": {
+        "linkedin": "",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Luís Faria é Professor no ISEP, especialista em Inteligência Artificial. Participa na Semana do NEI 2026.",
+        "en": "Luís Faria is a Professor at ISEP, specialist in Artificial Intelligence. He participates in Semana do NEI 2026."
+      },
+      "talk": {
+        "title": {
+          "pt": "Career Path: IA",
+          "en": "Career Path: AI"
+        },
+        "description": {
+          "pt": "Career Path: IA na Semana do NEI 2026.",
+          "en": "Career Path: AI at Semana do NEI 2026."
+        },
+        "type": "talk",
+        "time": "11:10 - 11:40",
+        "room": "ISEP"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
     }
   ],
   "schedule": {
@@ -865,6 +903,16 @@
       }
     ],
     "day2": [
+      {
+        "time": "11:10 - 11:40",
+        "title": {
+          "pt": "Career Path: IA",
+          "en": "Career Path: AI"
+        },
+        "type": "talk",
+        "room": "ISEP",
+        "speakerId": "luis-faria"
+      },
       {
         "time": "11:30 - 12:00",
         "title": {
