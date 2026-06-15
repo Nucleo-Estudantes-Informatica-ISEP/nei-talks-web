@@ -680,20 +680,20 @@
       "id": "agostinho-maia",
       "name": "Agostinho Maia",
       "title": {
-        "pt": "Professor",
-        "en": "Professor"
+        "pt": "Professor Convidado · Redes · CCIE #68672",
+        "en": "Invited Professor · Networks · CCIE #68672"
       },
-      "company": "ISEP",
+      "company": "ISEP / DAUCH",
       "day": 2,
       "photo": "/images/speakers/agostinho-maia.jpeg",
       "social": {
-        "linkedin": "",
+        "linkedin": "https://www.linkedin.com/in/agostinhofilipemaia/",
         "github": "",
         "twitter": ""
       },
       "bio": {
-        "pt": "Agostinho Maia participa na Semana do NEI 2026.",
-        "en": "Agostinho Maia is part of Semana do NEI 2026."
+        "pt": "Agostinho Maia é Senior Network Solutions Engineer na DAUCH, detendo a certificação CCIE Enterprise Infrastructure #68672. É Professor Convidado na ISEP Academy, onde leciona na área de redes e infraestruturas de comunicacões. Com vasta experiência em arquitetura e implementação de redes empresariais de larga escala, partilha o seu conhecimento prático sobre certificações Cisco, redes definidas por software (SDN) e automação de redes. Participa na Semana do NEI 2026 com o Career Path em Redes.",
+        "en": "Agostinho Maia is a Senior Network Solutions Engineer at DAUCH, holding CCIE Enterprise Infrastructure certification #68672. He is an Invited Professor at ISEP Academy, teaching in the area of networks and communications infrastructure. With extensive experience in architecture and implementation of large-scale enterprise networks, he shares practical knowledge on Cisco certifications, Software-Defined Networking (SDN), and network automation. He participates in Semana do NEI 2026 with the Career Path in Networks."
       },
       "talk": {
         "title": {
@@ -756,8 +756,8 @@
       "id": "luis-lino-ferreira",
       "name": "Luís Lino Ferreira",
       "title": {
-        "pt": "Professor",
-        "en": "Professor"
+        "pt": "Professor Coordenador · Sistemas Críticos · Diretor MESCC · DEI/ISEP",
+        "en": "Coordinating Professor · Critical Systems · MESCC Director · DEI/ISEP"
       },
       "company": "ISEP",
       "day": 1,
@@ -768,8 +768,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Luís Lino Ferreira é professor no ISEP e coordenador do Mestrado em Sistemas Críticos. Apresenta a sessão de apresentação do mestrado e o Career Path em Sistemas Críticos.",
-        "en": "Luís Lino Ferreira is a professor at ISEP and coordinator of the Master's in Critical Systems. He presents the master's program presentation and the Career Path in Critical Systems."
+        "pt": "Luís Lino Ferreira é Professor Coordenador no Departamento de Engenharia Informática (DEI) do ISEP e Diretor do Mestrado em Engenharia de Sistemas Computacionais Críticos (MESCC). Doutorado em Engenharia Informática, com investigação focada em sistemas críticos, sistemas distribuídos, tolerância a faltas e arquiteturas de software para sistemas de alta fiabilidade. Coordena a área de Sistemas Críticos no DEI e é responsável pela direção do MESCC, formando engenheiros para desenvolver sistemas onde a falha não é opção (aeroespacial, automóvel, médico, nuclear, financeiro). Tem vasta experiência em verificação formal, modelagem de sistemas concorrentes e engenharia de requisitos para sistemas safety-critical. Participa na Semana do NEI 2026 apresentando o Mestrado em Sistemas Críticos e o Career Path em Sistemas Críticos.",
+        "en": "Luís Lino Ferreira is a Coordinating Professor at the Department of Computer Engineering (DEI) of ISEP and Director of the Master's in Critical Computational Systems Engineering (MESCC). He holds a PhD in Computer Engineering, with research focused on critical systems, distributed systems, fault tolerance, and software architectures for high-reliability systems. He coordinates the Critical Systems area at DEI and directs the MESCC, training engineers to develop systems where failure is not an option (aerospace, automotive, medical, nuclear, financial). He has extensive experience in formal verification, modeling of concurrent systems, and requirements engineering for safety-critical systems. He participates in Semana do NEI 2026 presenting the Master's in Critical Systems and the Career Path in Critical Systems."
       },
       "talk": {
         "title": {
@@ -794,8 +794,8 @@
       "id": "luis-faria",
       "name": "Luís Faria",
       "title": {
-        "pt": "Professor · IA",
-        "en": "Professor · AI"
+        "pt": "Professor Coordenador · Inteligência Artificial · DEI/ISEP",
+        "en": "Coordinating Professor · Artificial Intelligence · DEI/ISEP"
       },
       "company": "ISEP",
       "day": 2,
@@ -806,8 +806,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Luís Faria é professor no ISEP e participa na Semana do NEI 2026 com o Career Path em Inteligência Artificial.",
-        "en": "Luís Faria is a professor at ISEP and participates in Semana do NEI 2026 with the Career Path in Artificial Intelligence."
+        "pt": "Luiz Felipe Rocha de Faria é Professor Coordenador no Departamento de Engenharia Informática (DEI) do ISEP. Doutorado (2002), Mestre (1996) e Licenciado (1993) em Engenharia Eletrotécnica e de Computadores pela Faculdade de Engenharia da Universidade do Porto. Leciona unidades curriculares de Inteligência Artificial, Sistemas Periciais e Programação I. É investigador nas áreas de Inteligência Artificial, Sistemas Baseados em Conhecimento e Aprendizagem Colaborativa suportada por computador, com diversas publicações científicas internacionais. Participa na Semana do NEI 2026 com o Career Path em Inteligência Artificial.",
+        "en": "Luiz Felipe Rocha de Faria is a Coordinating Professor at the Department of Computer Engineering (DEI) of ISEP. He holds a PhD (2002), MSc (1996), and BSc (1993) in Electrical and Computer Engineering from the Faculty of Engineering, University of Porto. He teaches courses in Artificial Intelligence, Expert Systems, and Programming I. He is a researcher in Artificial Intelligence, Knowledge-Based Systems, and Computer-Supported Collaborative Learning, with numerous international scientific publications. He participates in Semana do NEI 2026 with the Career Path in Artificial Intelligence."
       },
       "talk": {
         "title": {
@@ -832,10 +832,10 @@
       "id": "paulo-gandra-sousa",
       "name": "Paulo Gandra Sousa",
       "title": {
-        "pt": "Professor · Software Development",
-        "en": "Professor · Software Development"
+        "pt": "Professor Associado · Engenharia de Software · Arquitetura de Aplicações · CISTER/ISEP",
+        "en": "Associate Professor · Software Engineering · Application Architecture · CISTER/ISEP"
       },
-      "company": "ISEP",
+      "company": "ISEP / CISTER",
       "day": 2,
       "photo": "/images/speakers/paulo-gandra-sousa.jpg",
       "social": {
@@ -844,8 +844,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Paulo Gandra Sousa é professor no ISEP e participa na Semana do NEI 2026 com o Career Path em Software Development.",
-        "en": "Paulo Gandra Sousa is a professor at ISEP and participates in Semana do NEI 2026 with the Career Path in Software Development."
+        "pt": "Paulo Gandra de Sousa é Professor Associado no Departamento de Engenharia Informática do ISEP desde 1996. Doutorado em Informática pela Universidade do Minho (2002), pós-graduado em Sistemas Distribuídos, Arquiteturas de Computadores e Comunicações (1998) e Licenciado pelo ISEP (1995). É Adjunto do Diretor do Centro de Investigação CISTER e um dos fundadores do capítulo português da International Association of Software Architects (IASA). Trabalhou 3 anos como desenvolvedor de aplicações em arquivo eletrónico, recuperação de bases de dados e desenvolvimento de componentes. Foi membro do grupo GECAD (Engenharia de Conhecimento e Apoio à Decisão) e ponto de contacto técnico do ISEP no AgentLink – Rede Europeia de Excelência em Computação Baseada em Agentes. Os seus principais interesses de investigação são Sistemas Distribuídos (Inteligentes), Sistemas de Larga Escala e Arquiteturas de Aplicações Empresariais. Com mais de 30 anos de experiência em desenvolvimento de software, especializa-se em IA, sistemas distribuídos, arquiteturas orientadas a serviços e arquitetura de aplicações. Participa na Semana do NEI 2026 com o Career Path em Software Development.",
+        "en": "Paulo Gandra de Sousa is an Associate Professor at the Department of Computer Engineering of ISEP since 1996. He holds a PhD in Informatics from the University of Minho (2002), a post-graduation in Distributed Systems, Computer Architectures and Communications (1998), and a BSc from ISEP (1995). He is the Deputy Director of the CISTER Research Centre and one of the founders of the Portuguese chapter of the International Association of Software Architects (IASA). He worked for 3 years as an application developer in electronic archiving, database retrieval, and component development. He was a member of the GECAD group (Knowledge Engineering and Decision Support) and the technical contact point for ISEP in AgentLink – European Network of Excellence in Agent-Based Computing. His main research interests are Distributed (Intelligent) Systems, Large Scale Systems, and Enterprise Application Architectures. With over 30 years of experience in software development, he specializes in AI, distributed systems, service-oriented architectures, and application architecture. He participates in Semana do NEI 2026 with the Career Path in Software Development."
       },
       "talk": {
         "title": {
