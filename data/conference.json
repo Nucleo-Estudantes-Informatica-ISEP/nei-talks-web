@@ -604,8 +604,8 @@
       "id": "diogo-teixeira",
       "name": "Diogo Teixeira",
       "title": {
-        "pt": "Alumni ISEP · Co-Founder & CEO Beta-i",
-        "en": "ISEP Alumni · Co-Founder & CEO Beta-i"
+        "pt": "xSTF | 2nd Year Student of Master in Information Security at FCUP | CEH",
+        "en": "xSTF | 2nd Year Student of Master in Information Security at FCUP | CEH"
       },
       "company": "NEI-ISEP Alumni / Beta-i",
       "day": 1,
@@ -616,8 +616,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Diogo Teixeira é alumni do ISEP e Co-Founder / CEO da Beta-i, uma consultora portuguesa de inovação colaborativa (Building the Innovation Ecosystem). Anteriormente founder e managing partner na Couture. Partilha a sua experiência na transição do percurso académico para uma carreira de sucesso na indústria tecnológica e de inovação.",
-        "en": "Diogo Teixeira is an ISEP alumnus and Co-Founder / CEO of Beta-i, a Portuguese collaborative innovation consultancy (Building the Innovation Ecosystem). Previously founder and managing partner at Couture. He shares his experience transitioning from academic path to a successful career in the tech industry and innovation."
+        "pt": "Diogo Teixeira é estudante do 2.º ano do Mestrado em Segurança da Informação na FCUP, detentor da certificação CEH e ex-STF. Partilha a sua experiência no percurso académico e profissional na indústria tecnológica e de segurança.",
+        "en": "Diogo Teixeira is a 2nd Year Student of Master in Information Security at FCUP, CEH certified, and former STF. He shares his experience regarding academic and professional paths in the tech and security industry."
       },
       "talk": {
         "title": {
@@ -642,20 +642,20 @@
       "id": "bruno-silva",
       "name": "Bruno Silva",
       "title": {
-        "pt": "Professor e Coordenador do ISEP Academy",
-        "en": "Professor and ISEP Academy Coordinator"
+        "pt": "ISEP ACADEMY | Cisco Academy/Support Center/Instructor Training | PaloAlto Local/Regional Academy | EC-Council Academia | Fortinet Security Academy | AWS Academy",
+        "en": "ISEP ACADEMY | Cisco Academy/Support Center/Instructor Training | PaloAlto Local/Regional Academy | EC-Council Academia | Fortinet Security Academy | AWS Academy"
       },
       "company": "ISEP",
       "day": 2,
       "photo": "/images/speakers/bruno-silva.png",
       "social": {
-        "linkedin": "",
+        "linkedin": "https://www.linkedin.com/in/brunosilvacisco/",
         "github": "",
         "twitter": ""
       },
       "bio": {
-        "pt": "Bruno Silva participa na Semana do NEI 2026 como Professor e Coordenador do ISEP Academy.",
-        "en": "Bruno Silva is part of Semana do NEI 2026 as Professor and ISEP Academy Coordinator."
+        "pt": "Bruno Silva participa na Semana do NEI 2026 como Professor e Coordenador no ISEP Academy, atuando nas vertentes Cisco Academy / Support Center / Instructor Training, PaloAlto Local/Regional Academy, EC-Council Academia, Fortinet Security Academy e AWS Academy.",
+        "en": "Bruno Silva is part of Semana do NEI 2026 as Professor and Coordinator at ISEP Academy, specializing in Cisco Academy / Support Center / Instructor Training, PaloAlto Local/Regional Academy, EC-Council Academia, Fortinet Security Academy, and AWS Academy."
       },
       "talk": {
         "title": {
@@ -680,8 +680,8 @@
       "id": "agostinho-maia",
       "name": "Agostinho Maia",
       "title": {
-        "pt": "Professor Convidado · Redes · CCIE #68672",
-        "en": "Invited Professor · Networks · CCIE #68672"
+        "pt": "Senior Network Solutions Engineer @DAUCH | #CCIE EI 68672 | Invited Professor",
+        "en": "Senior Network Solutions Engineer @DAUCH | #CCIE EI 68672 | Invited Professor"
       },
       "company": "ISEP / DAUCH",
       "day": 2,
@@ -692,8 +692,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Agostinho Maia é Senior Network Solutions Engineer na DAUCH, detendo a certificação CCIE Enterprise Infrastructure #68672. É Professor Convidado na ISEP Academy, onde leciona na área de redes e infraestruturas de comunicacões. Com vasta experiência em arquitetura e implementação de redes empresariais de larga escala, partilha o seu conhecimento prático sobre certificações Cisco, redes definidas por software (SDN) e automação de redes. Participa na Semana do NEI 2026 com o Career Path em Redes.",
-        "en": "Agostinho Maia is a Senior Network Solutions Engineer at DAUCH, holding CCIE Enterprise Infrastructure certification #68672. He is an Invited Professor at ISEP Academy, teaching in the area of networks and communications infrastructure. With extensive experience in architecture and implementation of large-scale enterprise networks, he shares practical knowledge on Cisco certifications, Software-Defined Networking (SDN), and network automation. He participates in Semana do NEI 2026 with the Career Path in Networks."
+        "pt": "Agostinho Maia é Senior Network Solutions Engineer na DAUCH, detendo a certificação CCIE Enterprise Infrastructure #68672 e atuando como Professor Convidado no ISEP. Com vasta experiência em arquitetura e implementação de redes empresariais de larga escala, partilha o seu conhecimento prático sobre certificações Cisco, redes definidas por software (SDN) e automação de redes. Participa na Semana do NEI 2026 com o Career Path em Redes.",
+        "en": "Agostinho Maia is a Senior Network Solutions Engineer at DAUCH, holding CCIE Enterprise Infrastructure certification #68672 and serving as an Invited Professor at ISEP. With extensive experience in architecture and implementation of large-scale enterprise networks, he shares practical knowledge on Cisco certifications, Software-Defined Networking (SDN), and network automation. He participates in Semana do NEI 2026 with the Career Path in Networks."
       },
       "talk": {
         "title": {
@@ -718,8 +718,8 @@
       "id": "alberto-pereira",
       "name": "Alberto Pereira",
       "title": {
-        "pt": "Professor · Inovação e Empreendedorismo · Teaching Innovation",
-        "en": "Professor · Innovation & Entrepreneurship · Teaching Innovation"
+        "pt": "Co-Founder at Mobiqueue; professor at ISEP.",
+        "en": "Co-Founder at Mobiqueue; professor at ISEP."
       },
       "company": "ISEP",
       "day": 2,
@@ -730,8 +730,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Alberto Pereira é Professor no ISEP, especialista em metodologias de ensino inovadoras, inovação e empreendedorismo. Foi distinguido com o \"diploma of merit\" na 14ª European Conference on Innovation and Entrepreneurship (ECIE 2019) em Kalamata, Grécia, pelo case study \"Challenge Based Learning promotes entrepreneurship and innovation in higher education\" (com Susana Nicola). Utiliza ferramentas como CBL, MVP, Scrum, Pitch e Lowcode, com parceiros OutSystems e Do It Lean. É um dos investigadores mais citados do ISEP (notícia ISEP 2021). Organiza os \"Innovation in Engineering Workshops\" para estudantes. Participa na Semana do NEI 2026.",
-        "en": "Alberto Pereira is a Professor at ISEP, specializing in innovative teaching methodologies, innovation, and entrepreneurship. He was awarded a \"diploma of merit\" at the 14th European Conference on Innovation and Entrepreneurship (ECIE 2019) in Kalamata, Greece, for the case study \"Challenge Based Learning promotes entrepreneurship and innovation in higher education\" (with Susana Nicola). He uses tools such as CBL, MVP, Scrum, Pitch, and Lowcode, with partners OutSystems and Do It Lean. He is one of ISEP's most cited researchers (ISEP news 2021). He organizes \"Innovation in Engineering Workshops\" for students. He participates in Semana do NEI 2026."
+        "pt": "Alberto Pereira é Co-Founder na Mobiqueue e Professor no ISEP, especialista em metodologias de ensino inovadoras, inovação e empreendedorismo. Foi distinguido com o \"diploma of merit\" na 14ª European Conference on Innovation and Entrepreneurship (ECIE 2019) em Kalamata, Grécia, pelo case study \"Challenge Based Learning promotes entrepreneurship and innovation in higher education\" (com Susana Nicola). Utiliza ferramentas como CBL, MVP, Scrum, Pitch e Lowcode, com parceiros OutSystems e Do It Lean. Organiza os \"Innovation in Engineering Workshops\" para estudantes. Participa na Semana do NEI 2026.",
+        "en": "Alberto Pereira is the Co-Founder at Mobiqueue and a Professor at ISEP, specializing in innovative teaching methodologies, innovation, and entrepreneurship. He was awarded a \"diploma of merit\" at the 14th European Conference on Innovation and Entrepreneurship (ECIE 2019) in Kalamata, Greece, for the case study \"Challenge Based Learning promotes entrepreneurship and innovation in higher education\" (with Susana Nicola). He uses tools such as CBL, MVP, Scrum, Pitch, and Lowcode, with partners OutSystems and Do It Lean. He organizes \"Innovation in Engineering Workshops\" for students. He participates in Semana do NEI 2026."
       },
       "talk": {
         "title": {
@@ -794,8 +794,8 @@
       "id": "luis-faria",
       "name": "Luís Faria",
       "title": {
-        "pt": "Professor Coordenador · Inteligência Artificial · DEI/ISEP",
-        "en": "Coordinating Professor · Artificial Intelligence · DEI/ISEP"
+        "pt": "Professor at ISEP",
+        "en": "Professor at ISEP"
       },
       "company": "ISEP",
       "day": 2,
@@ -806,8 +806,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Luiz Felipe Rocha de Faria é Professor Coordenador no Departamento de Engenharia Informática (DEI) do ISEP. Doutorado (2002), Mestre (1996) e Licenciado (1993) em Engenharia Eletrotécnica e de Computadores pela Faculdade de Engenharia da Universidade do Porto. Leciona unidades curriculares de Inteligência Artificial, Sistemas Periciais e Programação I. É investigador nas áreas de Inteligência Artificial, Sistemas Baseados em Conhecimento e Aprendizagem Colaborativa suportada por computador, com diversas publicações científicas internacionais. Participa na Semana do NEI 2026 com o Career Path em Inteligência Artificial.",
-        "en": "Luiz Felipe Rocha de Faria is a Coordinating Professor at the Department of Computer Engineering (DEI) of ISEP. He holds a PhD (2002), MSc (1996), and BSc (1993) in Electrical and Computer Engineering from the Faculty of Engineering, University of Porto. He teaches courses in Artificial Intelligence, Expert Systems, and Programming I. He is a researcher in Artificial Intelligence, Knowledge-Based Systems, and Computer-Supported Collaborative Learning, with numerous international scientific publications. He participates in Semana do NEI 2026 with the Career Path in Artificial Intelligence."
+        "pt": "Luiz Felipe Rocha de Faria é Professor no Departamento de Engenharia Informática (DEI) do ISEP. Doutorado (2002), Mestre (1996) e Licenciado (1993) em Engenharia Eletrotécnica e de Computadores pela Faculdade de Engenharia da Universidade do Porto. Leciona unidades curriculares de Inteligência Artificial, Sistemas Periciais e Programação I. É investigador nas áreas de Inteligência Artificial, Sistemas Baseados em Conhecimento e Aprendizagem Colaborativa suportada por computador, com diversas publicações científicas internacionais. Participa na Semana do NEI 2026 com o Career Path em Inteligência Artificial.",
+        "en": "Luiz Felipe Rocha de Faria is a Professor at the Department of Computer Engineering (DEI) of ISEP. He holds a PhD (2002), MSc (1996), and BSc (1993) in Electrical and Computer Engineering from the Faculty of Engineering, University of Porto. He teaches courses in Artificial Intelligence, Expert Systems, and Programming I. He is a researcher in Artificial Intelligence, Knowledge-Based Systems, and Computer-Supported Collaborative Learning, with numerous international scientific publications. He participates in Semana do NEI 2026 with the Career Path in Artificial Intelligence."
       },
       "talk": {
         "title": {
@@ -832,8 +832,8 @@
       "id": "paulo-gandra-sousa",
       "name": "Paulo Gandra Sousa",
       "title": {
-        "pt": "Professor Associado · Engenharia de Software · Arquitetura de Aplicações · CISTER/ISEP",
-        "en": "Associate Professor · Software Engineering · Application Architecture · CISTER/ISEP"
+        "pt": "AI Product Management and engineering | Innovation",
+        "en": "AI Product Management and engineering | Innovation"
       },
       "company": "ISEP / CISTER",
       "day": 2,
@@ -844,8 +844,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Paulo Gandra de Sousa é Professor Associado no Departamento de Engenharia Informática do ISEP desde 1996. Doutorado em Informática pela Universidade do Minho (2002), pós-graduado em Sistemas Distribuídos, Arquiteturas de Computadores e Comunicações (1998) e Licenciado pelo ISEP (1995). É Adjunto do Diretor do Centro de Investigação CISTER e um dos fundadores do capítulo português da International Association of Software Architects (IASA). Trabalhou 3 anos como desenvolvedor de aplicações em arquivo eletrónico, recuperação de bases de dados e desenvolvimento de componentes. Foi membro do grupo GECAD (Engenharia de Conhecimento e Apoio à Decisão) e ponto de contacto técnico do ISEP no AgentLink – Rede Europeia de Excelência em Computação Baseada em Agentes. Os seus principais interesses de investigação são Sistemas Distribuídos (Inteligentes), Sistemas de Larga Escala e Arquiteturas de Aplicações Empresariais. Com mais de 30 anos de experiência em desenvolvimento de software, especializa-se em IA, sistemas distribuídos, arquiteturas orientadas a serviços e arquitetura de aplicações. Participa na Semana do NEI 2026 com o Career Path em Software Development.",
-        "en": "Paulo Gandra de Sousa is an Associate Professor at the Department of Computer Engineering of ISEP since 1996. He holds a PhD in Informatics from the University of Minho (2002), a post-graduation in Distributed Systems, Computer Architectures and Communications (1998), and a BSc from ISEP (1995). He is the Deputy Director of the CISTER Research Centre and one of the founders of the Portuguese chapter of the International Association of Software Architects (IASA). He worked for 3 years as an application developer in electronic archiving, database retrieval, and component development. He was a member of the GECAD group (Knowledge Engineering and Decision Support) and the technical contact point for ISEP in AgentLink – European Network of Excellence in Agent-Based Computing. His main research interests are Distributed (Intelligent) Systems, Large Scale Systems, and Enterprise Application Architectures. With over 30 years of experience in software development, he specializes in AI, distributed systems, service-oriented architectures, and application architecture. He participates in Semana do NEI 2026 with the Career Path in Software Development."
+        "pt": "Paulo Gandra de Sousa é Professor no Departamento de Engenharia Informática do ISEP desde 1996, com foco em AI Product Management, engenharia e inovação. Doutorado em Informática pela Universidade do Minho (2002), pós-graduado em Sistemas Distribuídos, Arquiteturas de Computadores e Comunicações (1998) e Licenciado pelo ISEP (1995). É Adjunto do Diretor do Centro de Investigação CISTER e um dos fundadores do capítulo português da International Association of Software Architects (IASA). Trabalhou 3 anos como desenvolvedor de aplicações em arquivo eletrónico, recuperação de bases de dados e desenvolvimento de componentes. Foi membro do grupo GECAD (Engenharia de Conhecimento e Apoio à Decisão) e ponto de contacto técnico do ISEP no AgentLink – Rede Europeia de Excelência em Computação Baseada em Agentes. Os seus principais interesses de investigação são Sistemas Distribuídos (Inteligentes), Sistemas de Larga Escala e Arquiteturas de Aplicações Empresariais. Com mais de 30 anos de experiência em desenvolvimento de software, especializa-se em IA, sistemas distribuídos, arquiteturas orientadas a serviços e arquitetura de aplicações. Participa na Semana do NEI 2026 com o Career Path em Software Development.",
+        "en": "Paulo Gandra de Sousa is a Professor at the Department of Computer Engineering of ISEP since 1996, focusing on AI Product Management, engineering, and innovation. He holds a PhD in Informatics from the University of Minho (2002), a post-graduation in Distributed Systems, Computer Architectures and Communications (1998), and a BSc from ISEP (1995). He is the Deputy Director of the CISTER Research Centre and one of the founders of the Portuguese chapter of the International Association of Software Architects (IASA). He worked for 3 years as an application developer in electronic archiving, database retrieval, and component development. He was a member of the GECAD group (Knowledge Engineering and Decision Support) and the technical contact point for ISEP in AgentLink – European Network of Excellence in Agent-Based Computing. His main research interests are Distributed (Intelligent) Systems, Large Scale Systems, and Enterprise Application Architectures. With over 30 years of experience in software development, he specializes in AI, distributed systems, service-oriented architectures, and application architecture. He participates in Semana do NEI 2026 with the Career Path in Software Development."
       },
       "talk": {
         "title": {
@@ -870,8 +870,8 @@
       "id": "goreti-marreiros",
       "name": "Goreti Marreiros",
       "title": {
-        "pt": "Professora Coordenadora Principal · Inteligência Artificial · Diretora GECAD · Presidente APPIA",
-        "en": "Full Professor · Artificial Intelligence · GECAD Director · APPIA President"
+        "pt": "Full Professor at ISEP",
+        "en": "Full Professor at ISEP"
       },
       "company": "ISEP / P.PORTO",
       "day": 1,
@@ -882,7 +882,7 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Maria Goreti Carvalho Marreiros é Professora Coordenadora Principal no Departamento de Engenharia Informática do ISEP (P.PORTO), Diretora do GECAD (Grupo de Investigação em Engenharia e Computação Inteligente para a Inovação e o Desenvolvimento) — unidade de I&D classificada como Excelente pela FCT — e Presidente da APPIA (Associação Portuguesa Para a Inteligência Artificial). Doutorada em Inteligência Artificial pela Universidade do Minho (2008) com Agregação em 2020, conta com cerca de 240 publicações científicas, mais de 3300 citações e h-index 29. A sua investigação centra-se em sistemas multiagente, argumentação e ambientes inteligentes para apoio à decisão em domínios como Indústria 4.0, Turismo, Saúde e Bem-estar. Orienta doutoramentos e mestrados, dirige a Pós-Graduação em Big Data & Decision Making, é membro do Conselho Científico do ISEP e Senior Member IEEE. Participa na Semana do NEI 2026 apresentando o Mestrado em Inteligência Artificial.",
+        "pt": "Maria Goreti Carvalho Marreiros é Full Professor (Professora Coordenadora Principal) no Departamento de Engenharia Informática do ISEP (P.PORTO), Diretora do GECAD (Grupo de Investigação em Engenharia e Computação Inteligente para a Inovação e o Desenvolvimento) — unidade de I&D classificada como Excelente pela FCT — e Presidente da APPIA (Associação Portuguesa Para a Inteligência Artificial). Doutorada em Inteligência Artificial pela Universidade do Minho (2008) com Agregação em 2020, conta com cerca de 240 publicações científicas, mais de 3300 citações e h-index 29. A sua investigação centra-se em sistemas multiagente, argumentação e ambientes inteligentes para apoio à decisão em domínios como Indústria 4.0, Turismo, Saúde e Bem-estar. Orienta doutoramentos e mestrados, dirige a Pós-Graduação em Big Data & Decision Making, é membro do Conselho Científico do ISEP e Senior Member IEEE. Participa na Semana do NEI 2026 apresentando o Mestrado em Inteligência Artificial.",
         "en": "Maria Goreti Carvalho Marreiros is a Full Professor at the Department of Computer Engineering of ISEP (P.PORTO), Director of GECAD (Research Group on Intelligent Engineering and Computing for Advanced Innovation and Development) — an R&D unit rated Excellent by FCT — and President of APPIA (Portuguese Association for Artificial Intelligence). She holds a PhD in Artificial Intelligence from the University of Minho (2008) and Habilitation (2020), with approximately 240 scientific publications, over 3300 citations, and h-index 29. Her research focuses on multi-agent systems, argumentation, and intelligent environments for decision support in domains such as Industry 4.0, Tourism, Healthcare and Well-being. She supervises PhDs and MSc theses, directs the Post-Graduation in Big Data & Decision Making, is a member of ISEP's Scientific Council, and IEEE Senior Member. She participates in Semana do NEI 2026 presenting the Master's in Artificial Intelligence."
       },
       "talk": {
