@@ -224,8 +224,8 @@
       "id": "rosa-reis",
       "name": "Rosa Reis",
       "title": {
-        "pt": "Professora Adjunta · Data",
-        "en": "Adjunct Professor · Data"
+        "pt": "Professor DEI",
+        "en": "Professor DEI"
       },
       "company": "ISEP",
       "day": 2,
@@ -236,8 +236,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Rosa Reis é Professora Adjunta no Departamento de Engenharia Informática do ISEP, onde leciona unidades curriculares de Engenharia de Software e Base de Dados. É investigadora no grupo GILT (Games, Interaction and Learning Technologies), com interesses em Learning Design, Transmedial Storytelling e Open Distance Education. Conta com mais de 2100 citações no Google Scholar (ORCID: 0000-0002-9800-4661). Participa na Semana do NEI 2026.",
-        "en": "Rosa Reis is an Adjunct Professor at ISEP's Department of Computer Engineering, teaching Software Engineering and Database courses. She is a researcher at GILT (Games, Interaction and Learning Technologies), with interests in Learning Design, Transmedial Storytelling, and Open Distance Education. She has over 2100 citations on Google Scholar (ORCID: 0000-0002-9800-4661). She participates in Semana do NEI 2026."
+        "pt": "Rosa Reis é Professor DEI no ISEP, onde está presente desde setembro de 1992.",
+        "en": "Rosa Reis is a Professor DEI at ISEP, where she has been teaching since September 1992."
       },
       "talk": {
         "title": {
@@ -262,8 +262,8 @@
       "id": "vaz-de-carvalho",
       "name": "Vaz de Carvalho",
       "title": {
-        "pt": "Professor · Game Development",
-        "en": "Professor · Game Development"
+        "pt": "Professor no ISEP, Diretor na Virtual Campus Lda",
+        "en": "Professor at ISEP, Director at Virtual Campus Lda"
       },
       "company": "ISEP",
       "day": 2,
@@ -274,8 +274,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Carlos Vaz de Carvalho é Professor no Departamento de Engenharia Informática do ISEP e Diretor do grupo de I&D GILT (Games, Interaction and Learning Technologies). Foi Diretor de E-Learning do ISEP. É especialista em Game-based Learning, Gamificação na Educação e Serious Games, com vasta publicação científica na área (Google Scholar: Professor de Engenharia Telemática, Game-based Learning, Gamification in Education and Serious Games). É membro da IEEE Education Society. Participa na Semana do NEI 2026.",
-        "en": "Carlos Vaz de Carvalho is a Professor at ISEP's Department of Computer Engineering and Director of the GILT R&D group (Games, Interaction and Learning Technologies). He was ISEP's E-Learning Director. He specializes in Game-based Learning, Gamification in Education, and Serious Games, with extensive scientific publications in the field (Google Scholar: Professor of Telematic Engineering, Game-based Learning, Gamification in Education and Serious Games). He is a member of the IEEE Education Society. He participates in Semana do NEI 2026."
+        "pt": "Carlos Vaz de Carvalho é Professor Coordenador no ISEP e Diretor da Virtual Campus Lda, dedicada ao e-learning e serious games. Possui doutoramento em Sistemas de Informação pela Universidade do Minho. Foi coordenador do GILT e Diretor de E-Learning do ISEP.",
+        "en": "Carlos Vaz de Carvalho is a Professor at ISEP and Director of Virtual Campus Lda, dedicated to e-learning and serious games. He holds a PhD in Information Systems from the University of Minho. He was scientific coordinator of GILT R&D and E-Learning Director of ISEP."
       },
       "talk": {
         "title": {
@@ -300,8 +300,8 @@
       "id": "margarida-afonso",
       "name": "Margarida Afonso",
       "title": {
-        "pt": "Professora Convidada · Project Management · Senior Programme Manager",
-        "en": "Invited Professor · Project Management · Senior Programme Manager"
+        "pt": "Senior Program Manager | Transformação Digital Inteligente & IA | Professora Convidada",
+        "en": "Senior Program Manager | AI & Intelligent Digital Transformation | Engineering Invited Professor"
       },
       "company": "ISEP / Celfocus",
       "day": 2,
@@ -312,8 +312,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Margarida Afonso é Senior Programme Manager na Celfocus, onde lidera o AI Center of Excellence. É Professora Convidada e Investigadora em Engenharia no ISEP, com foco em AI e LLMs. Atua como Mentora e Speaker em eventos técnicos. Tem investigação em Leadership, Management, Strategic Management, Organizational Theory, Strategic Thinking, Project Management, Business Development e Strategic Analysis (ResearchGate). Foi keynote no SEI 2021 sobre \"Digital Overlay: Enabling and Accelerating Digital Transformation in Organizations\". Participa na Semana do NEI 2026.",
-        "en": "Margarida Afonso is a Senior Programme Manager at Celfocus, where she leads the AI Center of Excellence. She is an Invited Professor and Researcher in Engineering at ISEP, focusing on AI and LLMs. She acts as a Mentor and Speaker at technical events. Her research covers Leadership, Management, Strategic Management, Organizational Theory, Strategic Thinking, Project Management, Business Development, and Strategic Analysis (ResearchGate). She was a keynote speaker at SEI 2021 on \"Digital Overlay: Enabling and Accelerating Digital Transformation in Organizations\". She participates in Semana do NEI 2026."
+        "pt": "Margarida Afonso é Head of AI Center of Excellence e Programme Manager. É Professora Convidada e investigadora no ISEP desde 2018, com foco em IA e LLMs. Tem uma vasta experiência internacional em gestão de programas globais e transformação digital na Celfocus.",
+        "en": "Margarida Afonso is Head of AI Center of Excellence and Programme Manager. She is an Invited Professor and researcher at ISEP since 2018, focusing on AI and LLMs. She has extensive international experience in managing global digital transformation programs at Celfocus."
       },
       "talk": {
         "title": {
@@ -338,8 +338,8 @@
       "id": "pedro-pinto",
       "name": "Pedro Pinto",
       "title": {
-        "pt": "Professor Auxiliar · Cibersegurança",
-        "en": "Assistant Professor · Cybersecurity"
+        "pt": "Professor de Cibersegurança e Telecomunicações | Investigador",
+        "en": "Cybersecurity & Telecom Professor | Researcher"
       },
       "company": "ISEP",
       "day": 1,
@@ -350,8 +350,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Pedro Pinto é Professor Auxiliar no ISEP, com interesses de investigação em redes de computadores, cibersegurança e engenharia social. Possui MSc em Redes de Comunicação e Serviços pela Universidade do Porto e PhD conjunto em Telecomunicações. É Diretor do Mestrado em Cibersegurança e Data Protection Officer. É investigador no GECAD e INESC TEC, com mais de 1400 citações no Google Scholar nas áreas de Cybersecurity e Social Engineering. Envolvido na ISEP Academy como instrutor Cisco (Cyber Resilience, Cyber & Security). Participa na Semana do NEI 2026.",
-        "en": "Pedro Pinto is an Assistant Professor at ISEP, with research interests in computer networks, cybersecurity, and social engineering. He holds an MSc in Communication Networks and Services from the University of Porto and a joint PhD in Telecommunications. He is Director of the MSc in Cybersecurity and Data Protection Officer. He is a researcher at GECAD and INESC TEC, with over 1400 citations on Google Scholar in Cybersecurity and Social Engineering. He is involved with ISEP Academy as a Cisco instructor (Cyber Resilience, Cyber & Security). He participates in Semana do NEI 2026."
+        "pt": "Pedro Pinto é Professor Assistente no ISEP e investigador no GECAD e INESC TEC. Foi Diretor do Mestrado em Cibersegurança e Data Protection Officer no IPVC. É também especialista da Comissão Europeia.",
+        "en": "Pedro Pinto is an Assistant Professor at ISEP and a researcher at GECAD and INESC TEC. He was the Director of the Master's in Cybersecurity and Data Protection Officer at IPVC. He also serves as an expert for the European Commission."
       },
       "talk": {
         "title": {
@@ -376,8 +376,8 @@
       "id": "daniel-valente",
       "name": "Daniel Valente",
       "title": {
-        "pt": "Senior Technical Account Manager · Cloud & Networking Instructor",
-        "en": "Senior Technical Account Manager · Cloud & Networking Instructor"
+        "pt": "Technical Account Manager | Instrutor",
+        "en": "Technical Account Manager | Instructor"
       },
       "company": "AWS / ISEP Academy",
       "day": 3,
@@ -388,8 +388,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Daniel Valente é Senior Technical Account Manager na AWS. É instrutor de Cloud & Networking na ISEP Academy desde dezembro de 2014. Possui certificação AWS Certified Solutions Architect – Professional. Tem experiência em ITSM, ITIL, Service Manager, AIOps, ITOps, ProdOps, Leadership e Mentorship. Apresenta as sessões de abertura do AWS Student Immersion Day: Getting Started with AWS e AWS Cloud Fundamentals.",
-        "en": "Daniel Valente is a Senior Technical Account Manager at AWS. He has been a Cloud & Networking Instructor at ISEP Academy since December 2014. He holds AWS Certified Solutions Architect – Professional certification. He has experience in ITSM, ITIL, Service Manager, AIOps, ITOps, ProdOps, Leadership, and Mentorship. He presents the opening sessions of the AWS Student Immersion Day: Getting Started with AWS and AWS Cloud Fundamentals."
+        "pt": "Daniel Valente é Senior Technical Account Manager na AWS. É Instrutor de Cloud & Networking na ISEP ACADEMY desde 2014 e Professor Convidado no ISEP. Anteriormente, atuou como Head of Global IT Infrastructure And Operations na Convatec.",
+        "en": "Daniel Valente is a Senior Technical Account Manager at AWS. He has been a Cloud & Networking Instructor at ISEP ACADEMY since 2014 and is an Invited Professor at ISEP. Previously, he served as Head of Global IT Infrastructure And Operations at Convatec."
       },
       "talk": {
         "title": {
@@ -414,8 +414,8 @@
       "id": "vasco-costa",
       "name": "Vasco Costa",
       "title": {
-        "pt": "Solutions Architect · PhD Quantitative Finance · Cisco Champion",
-        "en": "Solutions Architect · PhD Quantitative Finance · Cisco Champion"
+        "pt": "Solutions Architect @ AWS | Cloud & AI | MBA",
+        "en": "Solutions Architect @ AWS | Cloud & AI | MBA"
       },
       "company": "AWS",
       "day": 3,
@@ -426,8 +426,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Vasco Costa é Solutions Architect na AWS, há 10 anos a transformar problemas complexos de infraestrutura em soluções cloud escaláveis para empresas na Ibéria. É PhD em Quantitative Finance pela ISCTE-IUL, ex-investigador no BiomachinesLab. Possui certificações Cisco Champion, ECSE Design, CCNP e Engineering Cisco Meraki Solutions. Foco em Wireless & Networking Solutions Architecture. Apresenta a sessão \"The Rise of Agentic AI\" e conduz o workshop \"AWS General Immersion Day (advanced)\".",
-        "en": "Vasco Costa is a Solutions Architect at AWS, with 10 years turning complex infrastructure problems into scalable cloud solutions for enterprises in Iberia. He holds a PhD in Quantitative Finance from ISCTE-IUL, formerly a researcher at BiomachinesLab. He holds Cisco Champion, ECSE Design, CCNP, and Engineering Cisco Meraki Solutions certifications. Focus on Wireless & Networking Solutions Architecture. He presents \"The Rise of Agentic AI\" and leads the \"AWS General Immersion Day (advanced)\" workshop."
+        "pt": "Vasco Costa é Solutions Architect na AWS, ajudando empresas ibéricas na adoção de tecnologias cloud escaláveis. Detém um MBA pelo ISEG e possui experiência como Service Integration Architect na Volkswagen Digital Solutions e Team Leader de Cloud/DevOps no Banco Credibom.",
+        "en": "Vasco Costa is a Solutions Architect at AWS, helping enterprises in Iberia adopt scalable cloud technologies. He holds an MBA from ISEG and has experience as a Service Integration Architect at Volkswagen Digital Solutions and Cloud/DevOps team leader at Banco Credibom."
       },
       "talk": {
         "title": {
@@ -452,8 +452,8 @@
       "id": "miguel-silva",
       "name": "Miguel Silva",
       "title": {
-        "pt": "Solutions Architect for Software Companies · Ex-Microsoft",
-        "en": "Solutions Architect for Software Companies · Ex-Microsoft"
+        "pt": "Solutions Architect para Software Companies @ AWS",
+        "en": "Solutions Architect for Software Companies @ AWS"
       },
       "company": "AWS",
       "day": 3,
@@ -464,8 +464,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Miguel Silva é Solutions Architect para Software Companies na AWS, com 7+ anos de experiência em infraestrutura cloud (4 anos na Microsoft e 3+ anos na AWS). Speaker no NDC Porto 2025. Trabalha com Amazon Q Developer para acelerar desenvolvimento de software. Foi primeiro contratado da Uber no Rio de Janeiro. Apresenta \"Deploying AI Agents on AWS\" e conduz o workshop \"Build a Weather AI Agent com Amazon Bedrock AgentCore\".",
-        "en": "Miguel Silva is a Solutions Architect for Software Companies at AWS, with 7+ years of cloud infrastructure experience (4 years at Microsoft, 3+ years at AWS). Speaker at NDC Porto 2025. Works with Amazon Q Developer to accelerate software development. Was Uber Rio's first hire. He presents \"Deploying AI Agents on AWS\" and leads the \"Build a Weather AI Agent with Amazon Bedrock AgentCore\" workshop."
+        "pt": "Miguel Silva é Solutions Architect na AWS, focado em produtos SaaS B2B, engenharia de plataformas, orquestração de Kubernetes e implementações de IA/ML. Anteriormente, trabalhou como Azure Cloud & AI Consultant na Microsoft.",
+        "en": "Miguel Silva is a Solutions Architect at AWS, focusing on SaaS B2B products, platform engineering, Kubernetes orchestration, and AI/ML implementations. Previously, he worked as an Azure Cloud & AI Consultant at Microsoft."
       },
       "talk": {
         "title": {
@@ -490,8 +490,8 @@
       "id": "rodrigo-brigham",
       "name": "Rodrigo Brigham",
       "title": {
-        "pt": "Solutions Architect · PhD Quantitative Finance",
-        "en": "Solutions Architect · PhD Quantitative Finance"
+        "pt": "Solution Architect @AWS | Investigação de Doutoramento em Finanças Quantitativas @ISCTE",
+        "en": "Solution Architect @AWS | PhD Research in Quantitative Finance @ISCTE"
       },
       "company": "AWS",
       "day": 3,
@@ -502,8 +502,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Rodrigo Brigham é Solutions Architect na AWS (desde abril de 2026). Doutorando em Quantitative Finance no ISCTE. Anteriormente BI Engineer na Signal AI e Data Scientist no SC Braga. Tem background em quantitative finance e data science. Conduz o workshop \"AI-Driven Development Lifecycle Platform (AI-DLC Platform)\".",
-        "en": "Rodrigo Brigham is a Solutions Architect at AWS (since April 2026). PhD candidate in Quantitative Finance at ISCTE. Previously BI Engineer at Signal AI and Data Scientist at SC Braga. Background in quantitative finance and data science. He leads the \"AI-Driven Development Lifecycle Platform (AI-DLC Platform)\" workshop."
+        "pt": "Rodrigo Brigham é Solution Architect na AWS e encontra-se a tirar o doutoramento em Finanças no ISCTE. Trabalhou como BI Engineer na Signal AI e como Data Scientist no SC Braga e na Palla.ai.",
+        "en": "Rodrigo Brigham is a Solution Architect at AWS and is pursuing a PhD in Finance at ISCTE. He previously worked as a BI Engineer at Signal AI and as a Data Scientist at SC Braga and Palla.ai."
       },
       "talk": {
         "title": {
@@ -528,8 +528,8 @@
       "id": "gil-pinto",
       "name": "Gil Pinto",
       "title": {
-        "pt": "Alumni ISEP · Fullstack Developer",
-        "en": "ISEP Alumni · Fullstack Developer"
+        "pt": "DevOps Engineer na Blip.pt",
+        "en": "DevOps Engineer at Blip.pt"
       },
       "company": "NEI-ISEP Alumni / BLIP",
       "day": 1,
@@ -540,8 +540,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Gil Pinto é alumni do ISEP (Engenharia Informática) e atualmente trabalha como Fullstack Developer / Software Engineer na BLIP. Partilha a sua experiência na transição do percurso académico para uma carreira de sucesso na indústria tecnológica.",
-        "en": "Gil Pinto is an ISEP alumnus (Computer Engineering) and currently works as a Fullstack Developer / Software Engineer at BLIP. He shares his experience transitioning from academic path to a successful career in the tech industry."
+        "pt": "Gil Pinto é DevOps Engineer associado na Blip. Licenciou-se em Engenharia Informática pelo ISEP, onde desempenhou a função de Presidente do Núcleo de Estudantes de Informática (NEI-ISEP). Atualmente investe na área cloud preparando a certificação de Solutions Architect pela AWS.",
+        "en": "Gil Pinto is an associate DevOps Engineer at Blip. He holds a degree in Informatics Engineering from ISEP, where he served as President of the Núcleo de Estudantes de Informática (NEI-ISEP). He is currently investing in the cloud area by preparing for the AWS Solutions Architect certification."
       },
       "talk": {
         "title": {
@@ -566,8 +566,8 @@
       "id": "tomas-lopes",
       "name": "Tomás Lopes",
       "title": {
-        "pt": "Alumni ISEP · Software Engineer",
-        "en": "ISEP Alumni · Software Engineer"
+        "pt": "Software Engineer @ BLIP",
+        "en": "Software Engineer @ BLIP"
       },
       "company": "NEI-ISEP Alumni / BLIP",
       "day": 1,
@@ -578,8 +578,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Tomás Lopes é alumni do ISEP (Engenharia Informática) e atualmente trabalha como Software Engineer na BLIP. É Fullstack Developer e mantém o GitHub em github.com/tomasflopes. Partilha a sua experiência na transição do percurso académico para uma carreira de sucesso na indústria tecnológica.",
-        "en": "Tomás Lopes is an ISEP alumnus (Computer Engineering) and currently works as a Software Engineer at BLIP. He is a Fullstack Developer and maintains GitHub at github.com/tomasflopes. He shares his experience transitioning from academic path to a successful career in the tech industry."
+        "pt": "Tomás Lopes é Software Engineer na Blip.pt e tem experiência como programador full-stack. Concluiu a licenciatura e está atualmente a frequentar o mestrado em Engenharia Informática no ISEP, tendo sido Presidente do NEI-ISEP.",
+        "en": "Tomás Lopes is a Software Engineer at Blip.pt with experience as a full-stack programmer. He completed his bachelor's and is currently pursuing a master's in Computer Engineering at ISEP, having also served as President of NEI-ISEP."
       },
       "talk": {
         "title": {
@@ -604,8 +604,8 @@
       "id": "diogo-teixeira",
       "name": "Diogo Teixeira",
       "title": {
-        "pt": "xSTF | 2nd Year Student of Master in Information Security at FCUP | CEH",
-        "en": "xSTF | 2nd Year Student of Master in Information Security at FCUP | CEH"
+        "pt": "Membro da xSTF | Estudante do 2º Ano de Mestrado em Segurança da Informação na FCUP",
+        "en": "xSTF | 2nd Year Student of Master in Information Security at FCUP"
       },
       "company": "NEI-ISEP Alumni / Beta-i",
       "day": 1,
@@ -616,8 +616,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Diogo Teixeira é estudante do 2.º ano do Mestrado em Segurança da Informação na FCUP, detentor da certificação CEH e ex-STF. Partilha a sua experiência no percurso académico e profissional na indústria tecnológica e de segurança.",
-        "en": "Diogo Teixeira is a 2nd Year Student of Master in Information Security at FCUP, CEH certified, and former STF. He shares his experience regarding academic and professional paths in the tech and security industry."
+        "pt": "Diogo Teixeira é estudante de Mestrado em Segurança da Informação na FCUP e membro do Departamento de Comunicação na xSTF. É licenciado em Engenharia Informática pelo ISEP, onde atuou como coordenador da equipa de marketing e comunicação do NEI-ISEP.",
+        "en": "Diogo Teixeira is a Master's student in Information Security at FCUP and a member of the Communication Department at xSTF. He holds a degree in Informatics Engineering from ISEP, where he served as marketing and communication team coordinator for NEI-ISEP."
       },
       "talk": {
         "title": {
@@ -654,8 +654,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Bruno Silva participa na Semana do NEI 2026 como Professor e Coordenador no ISEP Academy, atuando nas vertentes Cisco Academy / Support Center / Instructor Training, PaloAlto Local/Regional Academy, EC-Council Academia, Fortinet Security Academy e AWS Academy.",
-        "en": "Bruno Silva is part of Semana do NEI 2026 as Professor and Coordinator at ISEP Academy, specializing in Cisco Academy / Support Center / Instructor Training, PaloAlto Local/Regional Academy, EC-Council Academia, Fortinet Security Academy, and AWS Academy."
+        "pt": "Bruno Silva é formador e instrutor (CCNA/CCNP) na ISEP ACADEMY desde maio de 2007. Atua como o principal contacto de várias academias de TI no ISEP, incluindo a Cisco, PaloAlto, EC-Council, Fortinet e AWS.",
+        "en": "Bruno Silva is a trainer and instructor (CCNA/CCNP) at ISEP ACADEMY since May 2007. He serves as the primary contact for several IT academies at ISEP, including Cisco, PaloAlto, EC-Council, Fortinet, and AWS."
       },
       "talk": {
         "title": {
@@ -680,7 +680,7 @@
       "id": "agostinho-maia",
       "name": "Agostinho Maia",
       "title": {
-        "pt": "Senior Network Solutions Engineer @DAUCH | #CCIE EI 68672 | Invited Professor",
+        "pt": "Senior Network Solutions Engineer @DAUCH | #CCIE EI 68672 | Professor Convidado",
         "en": "Senior Network Solutions Engineer @DAUCH | #CCIE EI 68672 | Invited Professor"
       },
       "company": "ISEP / DAUCH",
@@ -692,8 +692,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Agostinho Maia é Senior Network Solutions Engineer na DAUCH, detendo a certificação CCIE Enterprise Infrastructure #68672 e atuando como Professor Convidado no ISEP. Com vasta experiência em arquitetura e implementação de redes empresariais de larga escala, partilha o seu conhecimento prático sobre certificações Cisco, redes definidas por software (SDN) e automação de redes. Participa na Semana do NEI 2026 com o Career Path em Redes.",
-        "en": "Agostinho Maia is a Senior Network Solutions Engineer at DAUCH, holding CCIE Enterprise Infrastructure certification #68672 and serving as an Invited Professor at ISEP. With extensive experience in architecture and implementation of large-scale enterprise networks, he shares practical knowledge on Cisco certifications, Software-Defined Networking (SDN), and network automation. He participates in Semana do NEI 2026 with the Career Path in Networks."
+        "pt": "Agostinho Maia é Senior Network Solutions Engineer na GKN Automotive/DAUCH e atua como Professor Convidado e Instrutor na ISEP ACADEMY. Tem experiência como Technical Consulting Engineer na Cisco e detém as certificações CCIE EI, NSE4/5 e AWS SAA.",
+        "en": "Agostinho Maia is a Senior Network Solutions Engineer at GKN Automotive/DAUCH and serves as an Invited Professor and Instructor at ISEP ACADEMY. He has experience as a Technical Consulting Engineer at Cisco and holds CCIE EI, NSE4/5, and AWS SAA certifications."
       },
       "talk": {
         "title": {
@@ -718,7 +718,7 @@
       "id": "alberto-pereira",
       "name": "Alberto Pereira",
       "title": {
-        "pt": "Co-Founder at Mobiqueue; professor at ISEP.",
+        "pt": "Cofundador na Mobiqueue; Professor no ISEP.",
         "en": "Co-Founder at Mobiqueue; professor at ISEP."
       },
       "company": "ISEP",
@@ -730,8 +730,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Alberto Pereira é Co-Founder na Mobiqueue e Professor no ISEP, especialista em metodologias de ensino inovadoras, inovação e empreendedorismo. Foi distinguido com o \"diploma of merit\" na 14ª European Conference on Innovation and Entrepreneurship (ECIE 2019) em Kalamata, Grécia, pelo case study \"Challenge Based Learning promotes entrepreneurship and innovation in higher education\" (com Susana Nicola). Utiliza ferramentas como CBL, MVP, Scrum, Pitch e Lowcode, com parceiros OutSystems e Do It Lean. Organiza os \"Innovation in Engineering Workshops\" para estudantes. Participa na Semana do NEI 2026.",
-        "en": "Alberto Pereira is the Co-Founder at Mobiqueue and a Professor at ISEP, specializing in innovative teaching methodologies, innovation, and entrepreneurship. He was awarded a \"diploma of merit\" at the 14th European Conference on Innovation and Entrepreneurship (ECIE 2019) in Kalamata, Greece, for the case study \"Challenge Based Learning promotes entrepreneurship and innovation in higher education\" (with Susana Nicola). He uses tools such as CBL, MVP, Scrum, Pitch, and Lowcode, with partners OutSystems and Do It Lean. He organizes \"Innovation in Engineering Workshops\" for students. He participates in Semana do NEI 2026."
+        "pt": "Alberto Pereira é Cofundador da mobiQueue e atua como Professor Convidado no ISEP desde fevereiro de 2012. Possui um vasto histórico em gestão de projetos de TI, tendo passado por organizações como a Ambithus Consulting e a Qimonda.",
+        "en": "Alberto Pereira is the Co-Founder of mobiQueue and has been an Invited Teacher at ISEP since February 2012. He has an extensive background in IT project management, having worked for organizations such as Ambithus Consulting and Qimonda."
       },
       "talk": {
         "title": {
@@ -756,8 +756,8 @@
       "id": "luis-lino-ferreira",
       "name": "Luís Lino Ferreira",
       "title": {
-        "pt": "Professor Coordenador · Sistemas Críticos · Diretor MESCC · DEI/ISEP",
-        "en": "Coordinating Professor · Critical Systems · MESCC Director · DEI/ISEP"
+        "pt": "Prof. Coordenador no Instituto Superior de Engenharia do Porto",
+        "en": "Prof. Coordenador at Instituto Superior de Engenharia do Porto"
       },
       "company": "ISEP",
       "day": 1,
@@ -768,8 +768,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Luís Lino Ferreira é Professor Coordenador no Departamento de Engenharia Informática (DEI) do ISEP e Diretor do Mestrado em Engenharia de Sistemas Computacionais Críticos (MESCC). Doutorado em Engenharia Informática, com investigação focada em sistemas críticos, sistemas distribuídos, tolerância a faltas e arquiteturas de software para sistemas de alta fiabilidade. Coordena a área de Sistemas Críticos no DEI e é responsável pela direção do MESCC, formando engenheiros para desenvolver sistemas onde a falha não é opção (aeroespacial, automóvel, médico, nuclear, financeiro). Tem vasta experiência em verificação formal, modelagem de sistemas concorrentes e engenharia de requisitos para sistemas safety-critical. Participa na Semana do NEI 2026 apresentando o Mestrado em Sistemas Críticos e o Career Path em Sistemas Críticos.",
-        "en": "Luís Lino Ferreira is a Coordinating Professor at the Department of Computer Engineering (DEI) of ISEP and Director of the Master's in Critical Computational Systems Engineering (MESCC). He holds a PhD in Computer Engineering, with research focused on critical systems, distributed systems, fault tolerance, and software architectures for high-reliability systems. He coordinates the Critical Systems area at DEI and directs the MESCC, training engineers to develop systems where failure is not an option (aerospace, automotive, medical, nuclear, financial). He has extensive experience in formal verification, modeling of concurrent systems, and requirements engineering for safety-critical systems. He participates in Semana do NEI 2026 presenting the Master's in Critical Systems and the Career Path in Critical Systems."
+        "pt": "Luís Lino Ferreira é Professor Coordenador no ISEP, investigador sénior no INESC TEC e no CISTER, e Diretor do SoftCPS Research Group. Leciona e desenvolve investigação nas áreas de sistemas operativos e Internet of Things desde 1996.",
+        "en": "Luís Lino Ferreira is a Coordinating Professor at ISEP, senior researcher at INESC TEC and CISTER, and Director of the SoftCPS Research Group. He has been teaching and researching in the areas of operating systems and Internet of Things since 1996."
       },
       "talk": {
         "title": {
@@ -794,7 +794,7 @@
       "id": "luis-faria",
       "name": "Luís Faria",
       "title": {
-        "pt": "Professor at ISEP",
+        "pt": "Professor no ISEP",
         "en": "Professor at ISEP"
       },
       "company": "ISEP",
@@ -806,8 +806,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Luiz Felipe Rocha de Faria é Professor no Departamento de Engenharia Informática (DEI) do ISEP. Doutorado (2002), Mestre (1996) e Licenciado (1993) em Engenharia Eletrotécnica e de Computadores pela Faculdade de Engenharia da Universidade do Porto. Leciona unidades curriculares de Inteligência Artificial, Sistemas Periciais e Programação I. É investigador nas áreas de Inteligência Artificial, Sistemas Baseados em Conhecimento e Aprendizagem Colaborativa suportada por computador, com diversas publicações científicas internacionais. Participa na Semana do NEI 2026 com o Career Path em Inteligência Artificial.",
-        "en": "Luiz Felipe Rocha de Faria is a Professor at the Department of Computer Engineering (DEI) of ISEP. He holds a PhD (2002), MSc (1996), and BSc (1993) in Electrical and Computer Engineering from the Faculty of Engineering, University of Porto. He teaches courses in Artificial Intelligence, Expert Systems, and Programming I. He is a researcher in Artificial Intelligence, Knowledge-Based Systems, and Computer-Supported Collaborative Learning, with numerous international scientific publications. He participates in Semana do NEI 2026 with the Career Path in Artificial Intelligence."
+        "pt": "Luiz Faria atua como Professor no ISEP desde novembro de 1995. O seu percurso académico inclui um doutoramento pela Faculdade de Engenharia nas áreas de Inteligência Artificial, Sistemas Baseados em Conhecimento e Sistemas Tutoriais Inteligentes.",
+        "en": "Luiz Faria has been a Professor at ISEP since November 1995. His academic background includes a PhD from the Faculty of Engineering in Artificial Intelligence, Knowledge-Based Systems, and Intelligent Tutoring Systems."
       },
       "talk": {
         "title": {
@@ -832,7 +832,7 @@
       "id": "paulo-gandra-sousa",
       "name": "Paulo Gandra Sousa",
       "title": {
-        "pt": "AI Product Management and engineering | Innovation",
+        "pt": "AI Product Management e Engenharia | Inovação",
         "en": "AI Product Management and engineering | Innovation"
       },
       "company": "ISEP / CISTER",
@@ -844,8 +844,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Paulo Gandra de Sousa é Professor no Departamento de Engenharia Informática do ISEP desde 1996, com foco em AI Product Management, engenharia e inovação. Doutorado em Informática pela Universidade do Minho (2002), pós-graduado em Sistemas Distribuídos, Arquiteturas de Computadores e Comunicações (1998) e Licenciado pelo ISEP (1995). É Adjunto do Diretor do Centro de Investigação CISTER e um dos fundadores do capítulo português da International Association of Software Architects (IASA). Trabalhou 3 anos como desenvolvedor de aplicações em arquivo eletrónico, recuperação de bases de dados e desenvolvimento de componentes. Foi membro do grupo GECAD (Engenharia de Conhecimento e Apoio à Decisão) e ponto de contacto técnico do ISEP no AgentLink – Rede Europeia de Excelência em Computação Baseada em Agentes. Os seus principais interesses de investigação são Sistemas Distribuídos (Inteligentes), Sistemas de Larga Escala e Arquiteturas de Aplicações Empresariais. Com mais de 30 anos de experiência em desenvolvimento de software, especializa-se em IA, sistemas distribuídos, arquiteturas orientadas a serviços e arquitetura de aplicações. Participa na Semana do NEI 2026 com o Career Path em Software Development.",
-        "en": "Paulo Gandra de Sousa is a Professor at the Department of Computer Engineering of ISEP since 1996, focusing on AI Product Management, engineering, and innovation. He holds a PhD in Informatics from the University of Minho (2002), a post-graduation in Distributed Systems, Computer Architectures and Communications (1998), and a BSc from ISEP (1995). He is the Deputy Director of the CISTER Research Centre and one of the founders of the Portuguese chapter of the International Association of Software Architects (IASA). He worked for 3 years as an application developer in electronic archiving, database retrieval, and component development. He was a member of the GECAD group (Knowledge Engineering and Decision Support) and the technical contact point for ISEP in AgentLink – European Network of Excellence in Agent-Based Computing. His main research interests are Distributed (Intelligent) Systems, Large Scale Systems, and Enterprise Application Architectures. With over 30 years of experience in software development, he specializes in AI, distributed systems, service-oriented architectures, and application architecture. He participates in Semana do NEI 2026 with the Career Path in Software Development."
+        "pt": "Paulo Gandra de Sousa é Professor Coordenador no ISEP e conselheiro de Engenharia de Software na msg life Iberia. Com mais de 30 anos de experiência na área de desenvolvimento, as suas especialidades incluem a arquitetura de aplicações, sistemas distribuídos e inovação com integração de IA Generativa.",
+        "en": "Paulo Gandra de Sousa is a Coordinating Professor at ISEP and a Software Engineering Advisor at msg life Iberia. With over 30 years of development experience, his specialties include application architecture, distributed systems, and innovation with Generative AI integration."
       },
       "talk": {
         "title": {
@@ -870,7 +870,7 @@
       "id": "goreti-marreiros",
       "name": "Goreti Marreiros",
       "title": {
-        "pt": "Full Professor at ISEP",
+        "pt": "Professora Coordenadora Principal no ISEP",
         "en": "Full Professor at ISEP"
       },
       "company": "ISEP / P.PORTO",
@@ -882,8 +882,8 @@
         "twitter": ""
       },
       "bio": {
-        "pt": "Maria Goreti Carvalho Marreiros é Full Professor (Professora Coordenadora Principal) no Departamento de Engenharia Informática do ISEP (P.PORTO), Diretora do GECAD (Grupo de Investigação em Engenharia e Computação Inteligente para a Inovação e o Desenvolvimento) — unidade de I&D classificada como Excelente pela FCT — e Presidente da APPIA (Associação Portuguesa Para a Inteligência Artificial). Doutorada em Inteligência Artificial pela Universidade do Minho (2008) com Agregação em 2020, conta com cerca de 240 publicações científicas, mais de 3300 citações e h-index 29. A sua investigação centra-se em sistemas multiagente, argumentação e ambientes inteligentes para apoio à decisão em domínios como Indústria 4.0, Turismo, Saúde e Bem-estar. Orienta doutoramentos e mestrados, dirige a Pós-Graduação em Big Data & Decision Making, é membro do Conselho Científico do ISEP e Senior Member IEEE. Participa na Semana do NEI 2026 apresentando o Mestrado em Inteligência Artificial.",
-        "en": "Maria Goreti Carvalho Marreiros is a Full Professor at the Department of Computer Engineering of ISEP (P.PORTO), Director of GECAD (Research Group on Intelligent Engineering and Computing for Advanced Innovation and Development) — an R&D unit rated Excellent by FCT — and President of APPIA (Portuguese Association for Artificial Intelligence). She holds a PhD in Artificial Intelligence from the University of Minho (2008) and Habilitation (2020), with approximately 240 scientific publications, over 3300 citations, and h-index 29. Her research focuses on multi-agent systems, argumentation, and intelligent environments for decision support in domains such as Industry 4.0, Tourism, Healthcare and Well-being. She supervises PhDs and MSc theses, directs the Post-Graduation in Big Data & Decision Making, is a member of ISEP's Scientific Council, and IEEE Senior Member. She participates in Semana do NEI 2026 presenting the Master's in Artificial Intelligence."
+        "pt": "Goreti Marreiros é Professora Coordenadora Principal no ISEP e atua como Diretora do grupo de investigação GECAD. Concluiu o doutoramento em Inteligência Artificial pela Universidade do Minho e especializa-se em engenharia inteligente aplicada à inovação.",
+        "en": "Goreti Marreiros is a Full Professor at ISEP and serves as Director of the GECAD research group. She completed her PhD in Artificial Intelligence from the University of Minho and specializes in intelligent engineering applied to innovation."
       },
       "talk": {
         "title": {
