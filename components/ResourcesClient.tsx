@@ -154,6 +154,7 @@ export default function ResourcesClient() {
                       <button
                         className="nei-btn-outline nei-btn-sm"
                         onClick={() => share(r.speakerId, title)}
+                        disabled={!hasContent}
                         style={{ flexShrink: 0 }}
                       >
                         {copied === r.speakerId

@@ -48,8 +48,8 @@
     },
     "countdown": {
       "title": {
-        "pt": "A conferência começa em",
-        "en": "Conference starts in"
+        "pt": "1.ª edição",
+        "en": "1st edition"
       },
       "days": {
         "pt": "Dias",
@@ -68,8 +68,8 @@
         "en": "Seconds"
       },
       "live": {
-        "pt": "A conferência está a decorrer!",
-        "en": "Conference is live!"
+        "pt": "A edição de 2026 já terminou.",
+        "en": "The 2026 edition has ended."
       }
     },
     "days_section": {
@@ -128,8 +128,8 @@
         "en": "Resources"
       },
       "intro": {
-        "pt": "Slides, links e gravações dos oradores. Os recursos serão adicionados após a conferência.",
-        "en": "Slides, links and recordings from our speakers. Resources will be added after the conference."
+        "pt": "Slides, links e gravações dos oradores. Não há recursos disponíveis desta edição.",
+        "en": "Slides, links and recordings from our speakers. No resources are available for this edition."
       },
       "alldays": {
         "pt": "Todos os Dias",
@@ -186,8 +186,8 @@
         "en": "Video will be available after the conference."
       },
       "no_resources": {
-        "pt": "Os recursos serão partilhados após a conferência.",
-        "en": "Resources will be shared after the conference."
+        "pt": "Sem recursos disponíveis.",
+        "en": "No resources available."
       }
     },
     "footer": {

@@ -130,6 +130,16 @@ img, svg {
   color: #000;
 }
 
+.nei-btn-outline:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.nei-btn-outline:disabled:hover {
+  background: transparent;
+  color: #fff;
+}
+
 .nei-btn-sm {
   padding: 0.5rem 1rem;
   font-size: 0.68rem;
