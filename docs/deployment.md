@@ -6,7 +6,7 @@ The site is a static build served by nginx in a container. Coolify builds the `D
 
 1. `Dockerfile` installs dependencies, runs `pnpm build`, and copies `dist/` into an `nginxinc/nginx-unprivileged` image.
 2. `nginx.conf` replaces the default server. It listens on port 8080, serves `dist/`, and sets the security headers (`Content-Security-Policy`, `Referrer-Policy`, `X-Content-Type-Options` and `Permissions-Policy`).
-3. The container health check requests `/` and fails if nginx does not answer.
+3. The image has no health check. Coolify builds the image first, so a build that fails never replaces the running container.
 4. Coolify rebuilds and redeploys the container when the GitHub App webhook reports a push to `main`. A promotion pull request from `dev` to `main` is the only way to change `main`, so merging it deploys the site. It does not create a release.
 
 ## Check a build locally
@@ -16,17 +16,17 @@ docker build -t nei-talks-web .
 docker run --rm -p 8080:8080 nei-talks-web
 ```
 
-Open <http://localhost:8080/> and <http://localhost:8080/en/>. Run `docker ps` and check that the status becomes `healthy`.
+Open <http://localhost:8080/> and <http://localhost:8080/en/>.
 
 ## Set up Coolify
 
 Do this once. It needs Coolify access and a chosen domain.
 
 1. Create an application from the GitHub App source, for this repository, branch `main`.
-2. Set the build pack to **Dockerfile** and the exposed port to `8080`.
-3. Set the domain and turn on HTTPS.
+2. Set the build pack to **Dockerfile** and **Ports Exposes** to `8080`. Coolify sends traffic to the port in this setting and ignores `EXPOSE` in the `Dockerfile`. A wrong port gives a 502 error after a deploy that looks successful. Save, then redeploy, because the port only reaches the proxy on a new deploy.
+3. Set the domain (`neitalks.nei-isep.org`) and turn on HTTPS.
 4. Turn on automatic deployment on push, through the GitHub App webhook.
-5. Keep the container health check from the `Dockerfile`.
+5. Leave Coolify's health check off. The image has no health check, so a deploy does not wait for one.
 
 No environment variables or secrets are needed.
 
