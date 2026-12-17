@@ -1,0 +1,381 @@
+@import "./tokens.css";
+
+/* Hard reset: the brand has no rounded corners. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  border-radius: 0 !important;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-ink);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+main {
+  flex: 1;
+  padding-top: var(--nav-height);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-weight: 700;
+  line-height: 1.05;
+}
+
+p,
+ul {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img,
+svg {
+  display: block;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: fixed;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 2000;
+  padding: 0.5rem 1rem;
+  background: var(--color-primary);
+  color: #fff;
+  font-weight: 700;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+/* ─── Reveal on scroll ───────────────────────────────── */
+/* Content stays visible without JavaScript or with reduced motion. */
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  [data-reveal] {
+    opacity: 0;
+    transform: translateY(28px);
+    transition:
+      opacity 0.65s var(--ease) var(--reveal-delay, 0s),
+      transform 0.65s var(--ease) var(--reveal-delay, 0s);
+  }
+
+  [data-reveal].is-visible {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ─── Card ───────────────────────────────────────────── */
+.nei-card {
+  position: relative;
+  padding: 1.5rem;
+  background: var(--color-ink);
+  border: 1px solid var(--color-line);
+  border-left: 3px solid var(--color-primary);
+  transition:
+    transform 150ms ease,
+    border-top-color 150ms ease,
+    border-top-width 150ms ease;
+}
+
+.nei-card:hover {
+  transform: translateY(-4px);
+  border-top: 3px solid var(--color-primary);
+}
+
+.nei-card-link {
+  display: block;
+  color: inherit;
+}
+
+/* ─── Buttons ────────────────────────────────────────── */
+.nei-btn,
+.nei-btn-outline {
+  display: inline-block;
+  padding: 0.8rem 1.75rem;
+  font-family: inherit;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.nei-btn {
+  background: var(--color-primary);
+  color: #fff;
+  border: 1px solid var(--color-primary);
+  transition:
+    background 150ms ease,
+    color 150ms ease,
+    border-color 150ms ease;
+}
+
+.nei-btn:hover {
+  background: #fff;
+  color: #000;
+  border-color: #fff;
+}
+
+.nei-btn-outline {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #fff;
+  transition:
+    background 150ms ease,
+    color 150ms ease;
+}
+
+.nei-btn-outline:hover {
+  background: #fff;
+  color: #000;
+}
+
+.nei-btn-outline:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.nei-btn-outline:disabled:hover {
+  background: transparent;
+  color: #fff;
+}
+
+.nei-btn-sm {
+  padding: 0.5rem 1rem;
+  font-size: 0.68rem;
+}
+
+/* ─── Section ────────────────────────────────────────── */
+.nei-section {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: 5rem 1.5rem;
+}
+
+.nei-section-title {
+  font-size: clamp(1.5rem, 4vw, 2.25rem);
+  border-bottom: 2px solid var(--color-primary);
+  padding-bottom: 1rem;
+  margin-bottom: 3rem;
+}
+
+.nei-page {
+  background: var(--color-ink);
+  min-height: 100vh;
+}
+
+/* ─── Badges ─────────────────────────────────────────── */
+.nei-badge {
+  display: inline-block;
+  padding: 0.25rem 0.65rem;
+  font-size: 0.6rem;
+  font-weight: 700;
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  border: 1px solid var(--color-line-strong);
+  color: var(--color-text-mid);
+}
+
+.nei-badge-keynote,
+.nei-badge-day {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.nei-badge-workshop {
+  border-color: #fff;
+  color: #fff;
+}
+
+/* ─── Speaker avatar ─────────────────────────────────── */
+.nei-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 80px;
+  height: 80px;
+  margin-bottom: 1rem;
+  overflow: hidden;
+  background: var(--color-primary-dim);
+  border: 1px solid var(--color-primary);
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--color-primary);
+}
+
+.nei-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.nei-avatar-lg {
+  width: 180px;
+  height: 220px;
+  font-size: 2.5rem;
+}
+
+/* ─── Filter bar ─────────────────────────────────────── */
+.nei-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.nei-filter-btn {
+  padding: 0.5rem 1.25rem;
+  background: transparent;
+  border: 1px solid var(--color-line-strong);
+  color: rgba(255, 255, 255, 0.5);
+  font-family: inherit;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  transition:
+    background 150ms ease,
+    color 150ms ease,
+    border-color 150ms ease;
+}
+
+.nei-filter-btn[aria-pressed="true"],
+.nei-filter-btn:hover {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #fff;
+}
+
+/* ─── Select ─────────────────────────────────────────── */
+.nei-select {
+  min-width: 160px;
+  padding: 0.6rem 1rem;
+  background: var(--color-ink);
+  border: 1px solid var(--color-line-strong);
+  color: #fff;
+  font-family: inherit;
+  font-size: 0.8rem;
+  cursor: pointer;
+  appearance: none;
+}
+
+.nei-field-label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.35);
+}
+
+/* ─── Resource links ─────────────────────────────────── */
+.nei-resource-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.nei-resource-links a {
+  color: var(--color-primary);
+  font-size: 0.85rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 150ms ease;
+}
+
+.nei-resource-links a:hover {
+  color: #fff;
+}
+
+.nei-video-placeholder {
+  padding: 3rem 2rem;
+  background: rgba(239, 7, 7, 0.03);
+  border: 1px dashed rgba(239, 7, 7, 0.4);
+  text-align: center;
+  color: rgba(255, 255, 255, 0.3);
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* ─── Grids ──────────────────────────────────────────── */
+.nei-speakers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.nei-days-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 1.5rem;
+}
+
+.nei-link-underline {
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 900px) {
+  .nei-speakers-grid,
+  .nei-days-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .nei-speakers-grid,
+  .nei-days-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nei-section {
+    padding: 3.5rem 1.25rem;
+  }
+}

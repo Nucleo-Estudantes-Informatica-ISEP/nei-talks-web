@@ -1,35 +1,24 @@
 # syntax=docker/dockerfile:1
 
-ARG NODE_VERSION=24.13.0-slim
-
-FROM node:${NODE_VERSION} AS deps
+FROM node:26.13.1-alpine AS deps
 WORKDIR /app
+# Node 26 does not ship Corepack. Install it to get the pnpm version in package.json.
+RUN npm install --global corepack@0.34.5 && corepack enable
 
-COPY package.json package-lock.json* .npmrc* ./
-RUN npm ci --no-audit --no-fund
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
+RUN --mount=type=cache,id=pnpm,target=/pnpm/store,sharing=locked \
+  pnpm config set store-dir /pnpm/store && \
+  pnpm install --frozen-lockfile
 
-FROM node:${NODE_VERSION} AS builder
-WORKDIR /app
-
-ENV NEXT_TELEMETRY_DISABLED=1
-
-COPY --from=deps /app/node_modules ./node_modules
+FROM deps AS build
 COPY . .
-RUN npm run build
+RUN pnpm build
 
-FROM node:${NODE_VERSION} AS runner
-WORKDIR /app
+FROM nginxinc/nginx-unprivileged:1.31-alpine AS runner
+COPY --chown=nginx:nginx nginx.conf /etc/nginx/conf.d/default.conf
+COPY --from=build --chown=nginx:nginx /app/dist /usr/share/nginx/html
 
-ENV NODE_ENV=production
-ENV NEXT_TELEMETRY_DISABLED=1
-ENV PORT=3000
-ENV HOSTNAME=0.0.0.0
-
-COPY --from=builder --chown=node:node /app/public ./public
-COPY --from=builder --chown=node:node /app/.next/standalone ./
-COPY --from=builder --chown=node:node /app/.next/static ./.next/static
-
-USER node
-EXPOSE 3000
-
-CMD ["node", "server.js"]
+USER nginx
+EXPOSE 8080
+HEALTHCHECK --interval=30s --timeout=3s --start-period=5s --retries=3 \
+  CMD wget --quiet --spider http://127.0.0.1:8080/ || exit 1

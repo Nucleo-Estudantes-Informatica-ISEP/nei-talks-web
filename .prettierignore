@@ -1,0 +1,6 @@
+dist/
+.astro/
+pnpm-lock.yaml
+
+# 2026 file kept unchanged until the Eventbrite issues replace it.
+EVENTBRITE_UPDATES.md

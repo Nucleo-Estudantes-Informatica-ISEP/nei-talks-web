@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# NEI Talks website
 
-## Getting Started
+Website of NEI Talks, the conference organised by the Núcleo de Estudantes de Informática do ISEP (NEI). It is a static [Astro](https://astro.build) site. PT is at the root and EN is under `/en/`. Registration stays on Eventbrite.
 
-First, run the development server:
+## Requirements
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
+- [Node.js](https://nodejs.org), the version in [`.nvmrc`](.nvmrc). With `nvm`, run `nvm install`.
+- [pnpm](https://pnpm.io), the version in `packageManager` in [`package.json`](package.json).
+
+## Install
+
+```sh
+pnpm install
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open <http://localhost:4321/> for PT and <http://localhost:4321/en/> for EN.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Commands
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command              | What it does                                                     |
+| -------------------- | ---------------------------------------------------------------- |
+| `pnpm dev`           | Start the development server.                                    |
+| `pnpm build`         | Build the static site to `dist/`.                                |
+| `pnpm preview`       | Serve `dist/` locally.                                           |
+| `pnpm lint`          | Run ESLint.                                                      |
+| `pnpm format`        | Format the files with Prettier. `pnpm format:check` only checks. |
+| `pnpm validate:data` | Validate the content files against their schemas.                |
+| `pnpm typecheck`     | Run `validate:data`, then `astro check`.                         |
+| `pnpm test`          | Run the tests.                                                   |
 
-## Learn More
+CI runs `lint`, `format:check`, `typecheck`, `test` and `build` on every pull request into `dev` and `main`.
 
-To learn more about Next.js, take a look at the following resources:
+## Project layout
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `src/pages/`: the routes. PT at the root and EN under `/en/`.
+- `src/views/` and `src/components/`: the page content and its parts.
+- `src/data/`: the content (`conference.json`) and its Zod schema.
+- `src/i18n/`: the PT and EN UI text and the translation helpers.
+- `src/assets/`: speaker photos and the logo. `public/`: files with a fixed URL.
+- `src/styles/`: design tokens and global styles.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Documentation
 
-## Deploy on Vercel
+- [CONTRIBUTING](CONTRIBUTING.md): the `dev`/`main` workflow and how issues close.
+- [Content guide](docs/content-guide.md): how to update the content.
+- [Deployment](docs/deployment.md): how the site is built and deployed.
+- [Decision records](docs/architecture/decisions): why the site is built this way.
+- [AGENTS.md](AGENTS.md): rules for AI coding agents.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## License
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+[GNU AGPL-3.0](LICENSE)

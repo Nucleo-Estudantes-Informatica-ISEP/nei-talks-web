@@ -1,0 +1,253 @@
+---
+import SpeakerAvatar from "@/components/SpeakerAvatar.astro";
+import type { Speaker } from "@/data/conference";
+import {
+  localizedPath,
+  localize,
+  useTranslations,
+  type Lang,
+} from "@/i18n/translations";
+
+interface Props {
+  speaker: Speaker;
+  lang: Lang;
+}
+
+const { speaker, lang } = Astro.props;
+const t = useTranslations(lang);
+
+const hasResources =
+  speaker.resources.slides ||
+  speaker.resources.video ||
+  speaker.resources.links.length > 0;
+
+const social = [
+  { url: speaker.social.linkedin, label: t("speaker_detail.linkedin") },
+  { url: speaker.social.github, label: t("speaker_detail.github") },
+  { url: speaker.social.twitter, label: t("speaker_detail.twitter") },
+].filter((link) => link.url);
+---
+
+<div class="nei-page">
+  <div class="nei-section">
+    <div class="back">
+      <a
+        href={localizedPath("/speakers", lang)}
+        class="nei-btn-outline nei-btn-sm"
+      >
+        {t("speaker_detail.back")}
+      </a>
+    </div>
+
+    <div class="grid">
+      <aside>
+        <div class="avatar">
+          <SpeakerAvatar speaker={speaker} large />
+        </div>
+        <div class="badges">
+          <span class="nei-badge nei-badge-day">
+            {t("day.label", { n: speaker.day })}
+          </span>
+          <span class={`nei-badge nei-badge-${speaker.talk.type}`}>
+            {t(`badges.${speaker.talk.type}`)}
+          </span>
+        </div>
+        <div class="social">
+          {social.map((link) => (
+            <a
+              href={link.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="nei-btn-outline nei-btn-sm"
+            >
+              {link.label}
+            </a>
+          ))}
+        </div>
+      </aside>
+
+      <div>
+        <h1 class="name">{speaker.name}</h1>
+        <p class="role">{localize(speaker.title, lang)}</p>
+        <p class="company">{speaker.company}</p>
+        <p class="bio">{localize(speaker.bio, lang)}</p>
+
+        <div class="nei-card talk" data-reveal>
+          <p class="label">{t("speaker_detail.talk")}</p>
+          <h2 class="talk-title">{localize(speaker.talk.title, lang)}</h2>
+          <p class="when">
+            {speaker.talk.time} · {speaker.talk.room}
+          </p>
+          <p class="desc">{localize(speaker.talk.description, lang)}</p>
+        </div>
+
+        <div class="resources" data-reveal>
+          <h2 class="resources-title">{t("speaker_detail.resources")}</h2>
+          {!hasResources ? (
+            <p class="none">{t("speaker_detail.no_resources")}</p>
+          ) : (
+            <div class="list">
+              {speaker.resources.video && (
+                <div class="nei-video-placeholder">
+                  {t("speaker_detail.video_soon")}
+                </div>
+              )}
+              {speaker.resources.slides && (
+                <a href={speaker.resources.slides} class="nei-btn slides">
+                  {t("resources_page.slides")}
+                </a>
+              )}
+              {speaker.resources.links.length > 0 && (
+                <ul class="nei-resource-links">
+                  {speaker.resources.links.map((link) => (
+                    <li>
+                      <a
+                        href={link.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        {link.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
+          )}
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .back {
+    margin-bottom: 2.5rem;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 4rem;
+    align-items: start;
+  }
+
+  .avatar {
+    margin-bottom: 1.5rem;
+  }
+
+  .avatar :global(.nei-avatar) {
+    margin-bottom: 0;
+  }
+
+  .badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .social {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .social a {
+    text-align: center;
+  }
+
+  .name {
+    margin-bottom: 0.4rem;
+    font-size: clamp(1.8rem, 4vw, 3rem);
+  }
+
+  .role {
+    margin-bottom: 0.2rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--color-primary);
+  }
+
+  .company {
+    margin-bottom: 2rem;
+    font-size: 0.9rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.5);
+  }
+
+  .bio {
+    font-size: 0.9rem;
+    line-height: 1.8;
+    color: var(--color-text-soft);
+  }
+
+  .talk {
+    margin-top: 2.5rem;
+  }
+
+  .label {
+    margin-bottom: 0.75rem;
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-primary);
+  }
+
+  .talk-title {
+    margin-bottom: 0.6rem;
+    font-size: 1.1rem;
+  }
+
+  .when {
+    margin-bottom: 1rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-text-dim);
+  }
+
+  .desc {
+    font-size: 0.88rem;
+    line-height: 1.75;
+    color: rgba(255, 255, 255, 0.7);
+  }
+
+  .resources {
+    margin-top: 2.5rem;
+  }
+
+  .resources-title {
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--color-line);
+    font-size: 0.8rem;
+    letter-spacing: 0.14em;
+    color: var(--color-text-dim);
+  }
+
+  .none {
+    font-size: 0.85rem;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.35);
+  }
+
+  .list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .slides {
+    width: fit-content;
+  }
+
+  @media (max-width: 700px) {
+    .grid {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+  }
+</style>

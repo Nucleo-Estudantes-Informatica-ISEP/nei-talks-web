@@ -1,0 +1,1099 @@
+{
+  "conference": {
+    "name": "NEI Talks 2026",
+    "edition": {
+      "pt": "1ª Edição",
+      "en": "1st Edition"
+    },
+    "dates": {
+      "pt": "16–18 de Junho, 2026",
+      "en": "June 16–18, 2026"
+    },
+    "location": "ISEP, Porto",
+    "targetDate": "2026-06-16T10:00:00",
+    "inscriptionUrl": "https://www.eventbrite.com/e/nei-talks-2026-tickets-1991185096224?aff=oddtdtcreator",
+    "instagramUrl": "https://www.instagram.com/nei_isep/"
+  },
+  "days": [
+    {
+      "day": 1,
+      "date": "2026-06-16",
+      "dateLabel": {
+        "pt": "16 Jun",
+        "en": "Jun 16"
+      },
+      "theme": {
+        "pt": "Abertura · Workshops · Alumnis",
+        "en": "Opening · Workshops · Alumni"
+      }
+    },
+    {
+      "day": 2,
+      "date": "2026-06-17",
+      "dateLabel": {
+        "pt": "17 Jun",
+        "en": "Jun 17"
+      },
+      "theme": {
+        "pt": "Career Paths · Churrasco",
+        "en": "Career Paths · Barbecue"
+      }
+    },
+    {
+      "day": 3,
+      "date": "2026-06-18",
+      "dateLabel": {
+        "pt": "18 Jun",
+        "en": "Jun 18"
+      },
+      "theme": {
+        "pt": "Dia AWS · Encerramento",
+        "en": "AWS Day · Closing"
+      }
+    }
+  ],
+  "speakers": [
+    {
+      "id": "rosa-reis",
+      "name": "Rosa Reis",
+      "title": {
+        "pt": "Professor DEI",
+        "en": "Professor DEI"
+      },
+      "company": "ISEP",
+      "day": 2,
+      "photo": "rosa-reis.jpg",
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/rosa-reis-450b3613/",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Rosa Reis é Professor DEI no ISEP, onde está presente desde setembro de 1992.",
+        "en": "Rosa Reis is a Professor DEI at ISEP, where she has been teaching since September 1992."
+      },
+      "talk": {
+        "title": {
+          "pt": "Career Path: Data",
+          "en": "Career Path: Data"
+        },
+        "description": {
+          "pt": "Career Path: Data na Semana do NEI 2026.",
+          "en": "Career Path: Data at Semana do NEI 2026."
+        },
+        "type": "talk",
+        "time": "12:10 - 12:40",
+        "room": "B104"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
+    },
+    {
+      "id": "vaz-de-carvalho",
+      "name": "Vaz de Carvalho",
+      "title": {
+        "pt": "Professor no ISEP, Diretor na Virtual Campus Lda",
+        "en": "Professor at ISEP, Director at Virtual Campus Lda"
+      },
+      "company": "ISEP",
+      "day": 2,
+      "photo": "vaz-de-carvalho.jpg",
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/vazcarvalho/",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Carlos Vaz de Carvalho é Professor Coordenador no ISEP e Diretor da Virtual Campus Lda, dedicada ao e-learning e serious games. Possui doutoramento em Sistemas de Informação pela Universidade do Minho. Foi coordenador do GILT e Diretor de E-Learning do ISEP.",
+        "en": "Carlos Vaz de Carvalho is a Professor at ISEP and Director of Virtual Campus Lda, dedicated to e-learning and serious games. He holds a PhD in Information Systems from the University of Minho. He was scientific coordinator of GILT R&D and E-Learning Director of ISEP."
+      },
+      "talk": {
+        "title": {
+          "pt": "Career Path: Game Development",
+          "en": "Career Path: Game Development"
+        },
+        "description": {
+          "pt": "Career Path: Game Development na Semana do NEI 2026.",
+          "en": "Career Path: Game Development at Semana do NEI 2026."
+        },
+        "type": "talk",
+        "time": "14:00 - 14:30",
+        "room": "B102"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
+    },
+    {
+      "id": "margarida-afonso",
+      "name": "Margarida Afonso",
+      "title": {
+        "pt": "Senior Program Manager | Transformação Digital Inteligente & IA | Professora Convidada",
+        "en": "Senior Program Manager | AI & Intelligent Digital Transformation | Engineering Invited Professor"
+      },
+      "company": "ISEP / Celfocus",
+      "day": 2,
+      "photo": "margarida-afonso.jpg",
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/margaridaafonso/",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Margarida Afonso é Head of AI Center of Excellence e Programme Manager. É Professora Convidada e investigadora no ISEP desde 2018, com foco em IA e LLMs. Tem uma vasta experiência internacional em gestão de programas globais e transformação digital na Celfocus.",
+        "en": "Margarida Afonso is Head of AI Center of Excellence and Programme Manager. She is an Invited Professor and researcher at ISEP since 2018, focusing on AI and LLMs. She has extensive international experience in managing global digital transformation programs at Celfocus."
+      },
+      "talk": {
+        "title": {
+          "pt": "Career Path: Project Management",
+          "en": "Career Path: Project Management"
+        },
+        "description": {
+          "pt": "Career Path: Project Management na Semana do NEI 2026.",
+          "en": "Career Path: Project Management at Semana do NEI 2026."
+        },
+        "type": "talk",
+        "time": "14:30 - 15:00",
+        "room": "B104"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
+    },
+    {
+      "id": "pedro-pinto",
+      "name": "Pedro Pinto",
+      "title": {
+        "pt": "Professor de Cibersegurança e Telecomunicações | Investigador",
+        "en": "Cybersecurity & Telecom Professor | Researcher"
+      },
+      "company": "ISEP",
+      "day": 1,
+      "photo": "pedro-pinto.jpg",
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/pedro--pinto/details/education/",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Pedro Pinto é Professor Assistente no ISEP e investigador no GECAD e INESC TEC. Foi Diretor do Mestrado em Cibersegurança e Data Protection Officer no IPVC. É também especialista da Comissão Europeia.",
+        "en": "Pedro Pinto is an Assistant Professor at ISEP and a researcher at GECAD and INESC TEC. He was the Director of the Master's in Cybersecurity and Data Protection Officer at IPVC. He also serves as an expert for the European Commission."
+      },
+      "talk": {
+        "title": {
+          "pt": "Career Path: Ciber",
+          "en": "Career Path: Cybersecurity"
+        },
+        "description": {
+          "pt": "Career Path: Ciber na Semana do NEI 2026.",
+          "en": "Career Path: Cybersecurity at Semana do NEI 2026."
+        },
+        "type": "talk",
+        "time": "15:00 - 15:30",
+        "room": "B102"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
+    },
+    {
+      "id": "daniel-valente",
+      "name": "Daniel Valente",
+      "title": {
+        "pt": "Technical Account Manager | Instrutor",
+        "en": "Technical Account Manager | Instructor"
+      },
+      "company": "AWS / ISEP Academy",
+      "day": 3,
+      "photo": "daniel-valente.jpg",
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/djvalente",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Daniel Valente é Senior Technical Account Manager na AWS. É Instrutor de Cloud & Networking na ISEP ACADEMY desde 2014 e Professor Convidado no ISEP. Anteriormente, atuou como Head of Global IT Infrastructure And Operations na Convatec.",
+        "en": "Daniel Valente is a Senior Technical Account Manager at AWS. He has been a Cloud & Networking Instructor at ISEP ACADEMY since 2014 and is an Invited Professor at ISEP. Previously, he served as Head of Global IT Infrastructure And Operations at Convatec."
+      },
+      "talk": {
+        "title": {
+          "pt": "Getting Started with AWS / AWS Cloud Fundamentals",
+          "en": "Getting Started with AWS / AWS Cloud Fundamentals"
+        },
+        "description": {
+          "pt": "Abertura do AWS Student Immersion Day: ecossistema Amazon, cloud computing, carreira na AWS, Leadership Principles e método STAR.",
+          "en": "Opening of AWS Student Immersion Day: Amazon ecosystem, cloud computing, AWS careers, Leadership Principles and STAR method."
+        },
+        "type": "talk",
+        "time": "09:30 - 11:00",
+        "room": "H202"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
+    },
+    {
+      "id": "vasco-costa",
+      "name": "Vasco Costa",
+      "title": {
+        "pt": "Solutions Architect @ AWS | Cloud & AI | MBA",
+        "en": "Solutions Architect @ AWS | Cloud & AI | MBA"
+      },
+      "company": "AWS",
+      "day": 3,
+      "photo": "vasco-costa.jpg",
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/vascus/",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Vasco Costa é Solutions Architect na AWS, ajudando empresas ibéricas na adoção de tecnologias cloud escaláveis. Detém um MBA pelo ISEG e possui experiência como Service Integration Architect na Volkswagen Digital Solutions e Team Leader de Cloud/DevOps no Banco Credibom.",
+        "en": "Vasco Costa is a Solutions Architect at AWS, helping enterprises in Iberia adopt scalable cloud technologies. He holds an MBA from ISEG and has experience as a Service Integration Architect at Volkswagen Digital Solutions and Cloud/DevOps team leader at Banco Credibom."
+      },
+      "talk": {
+        "title": {
+          "pt": "The Rise of Agentic AI / AWS General Immersion Day (advanced)",
+          "en": "The Rise of Agentic AI / AWS General Immersion Day (advanced)"
+        },
+        "description": {
+          "pt": "Evolução da IA: ML tradicional → Generative AI → Agentic AI. Workshop prático de serviços AWS, segurança e arquitetura.",
+          "en": "AI evolution: traditional ML → Generative AI → Agentic AI. Hands-on workshop on AWS services, security, and architecture."
+        },
+        "type": "talk",
+        "time": "11:30 - 17:10",
+        "room": "B102"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
+    },
+    {
+      "id": "miguel-silva",
+      "name": "Miguel Silva",
+      "title": {
+        "pt": "Solutions Architect para Software Companies @ AWS",
+        "en": "Solutions Architect for Software Companies @ AWS"
+      },
+      "company": "AWS",
+      "day": 3,
+      "photo": "miguel-silva.jpg",
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/oliveirasilvamiguel/",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Miguel Silva é Solutions Architect na AWS, focado em produtos SaaS B2B, engenharia de plataformas, orquestração de Kubernetes e implementações de IA/ML. Anteriormente, trabalhou como Azure Cloud & AI Consultant na Microsoft.",
+        "en": "Miguel Silva is a Solutions Architect at AWS, focusing on SaaS B2B products, platform engineering, Kubernetes orchestration, and AI/ML implementations. Previously, he worked as an Azure Cloud & AI Consultant at Microsoft."
+      },
+      "talk": {
+        "title": {
+          "pt": "Deploying AI Agents on AWS / Build a Weather AI Agent",
+          "en": "Deploying AI Agents on AWS / Build a Weather AI Agent"
+        },
+        "description": {
+          "pt": "Serviços, frameworks e best practices para deploy de agentes de IA na AWS. Workshop prático com Amazon Bedrock AgentCore.",
+          "en": "Services, frameworks and best practices for deploying AI agents on AWS. Hands-on workshop with Amazon Bedrock AgentCore."
+        },
+        "type": "talk",
+        "time": "12:15 - 17:10",
+        "room": "H202"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
+    },
+    {
+      "id": "rodrigo-brigham",
+      "name": "Rodrigo Brigham",
+      "title": {
+        "pt": "Solution Architect @AWS | Investigação de Doutoramento em Finanças Quantitativas @ISCTE",
+        "en": "Solution Architect @AWS | PhD Research in Quantitative Finance @ISCTE"
+      },
+      "company": "AWS",
+      "day": 3,
+      "photo": "rodrigo-brigham.jpg",
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/rodrigo-brigham/",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Rodrigo Brigham é Solution Architect na AWS e encontra-se a tirar o doutoramento em Finanças no ISCTE. Trabalhou como BI Engineer na Signal AI e como Data Scientist no SC Braga e na Palla.ai.",
+        "en": "Rodrigo Brigham is a Solution Architect at AWS and is pursuing a PhD in Finance at ISCTE. He previously worked as a BI Engineer at Signal AI and as a Data Scientist at SC Braga and Palla.ai."
+      },
+      "talk": {
+        "title": {
+          "pt": "AI-Driven Development Lifecycle Platform (AI-DLC Platform)",
+          "en": "AI-Driven Development Lifecycle Platform (AI-DLC Platform)"
+        },
+        "description": {
+          "pt": "Como a Agentic AI revoluciona arquitetura e desenvolvimento de software. GenAI para design de cloud, compliance e documentação automatizada.",
+          "en": "How Agentic AI revolutionizes software architecture and development. GenAI for cloud design, compliance, and automated documentation."
+        },
+        "type": "workshop",
+        "time": "15:00 - 17:10",
+        "room": "B104"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
+    },
+    {
+      "id": "gil-pinto",
+      "name": "Gil Pinto",
+      "title": {
+        "pt": "DevOps Engineer na Blip.pt",
+        "en": "DevOps Engineer at Blip.pt"
+      },
+      "company": "NEI-ISEP Alumni / BLIP",
+      "day": 1,
+      "photo": "gil-pinto.jpg",
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/gil-pinto-645a70254/",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Gil Pinto é DevOps Engineer associado na Blip. Licenciou-se em Engenharia Informática pelo ISEP, onde desempenhou a função de Presidente do Núcleo de Estudantes de Informática (NEI-ISEP). Atualmente investe na área cloud preparando a certificação de Solutions Architect pela AWS.",
+        "en": "Gil Pinto is an associate DevOps Engineer at Blip. He holds a degree in Informatics Engineering from ISEP, where he served as President of the Núcleo de Estudantes de Informática (NEI-ISEP). He is currently investing in the cloud area by preparing for the AWS Solutions Architect certification."
+      },
+      "talk": {
+        "title": {
+          "pt": "Alumni Talk: Do Percurso Académico à Carreira",
+          "en": "Alumni Talk: From Academic Path to Career"
+        },
+        "description": {
+          "pt": "Descubra como os nossos Alumni transformaram o seu percurso académico em carreiras de sucesso e inspire-se para os próximos passos da sua jornada.",
+          "en": "Discover how our Alumni transformed their academic journey into successful careers and get inspired for the next steps in your journey."
+        },
+        "type": "talk",
+        "time": "17:10 - 17:40",
+        "room": "B102"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
+    },
+    {
+      "id": "tomas-lopes",
+      "name": "Tomás Lopes",
+      "title": {
+        "pt": "Software Engineer @ BLIP",
+        "en": "Software Engineer @ BLIP"
+      },
+      "company": "NEI-ISEP Alumni / BLIP",
+      "day": 1,
+      "photo": "tomas-lopes.jpg",
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/tomasflopes/",
+        "github": "https://github.com/tomasflopes",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Tomás Lopes é Software Engineer na Blip.pt e tem experiência como programador full-stack. Concluiu a licenciatura e está atualmente a frequentar o mestrado em Engenharia Informática no ISEP, tendo sido Presidente do NEI-ISEP.",
+        "en": "Tomás Lopes is a Software Engineer at Blip.pt with experience as a full-stack programmer. He completed his bachelor's and is currently pursuing a master's in Computer Engineering at ISEP, having also served as President of NEI-ISEP."
+      },
+      "talk": {
+        "title": {
+          "pt": "Alumni Talk: Do Percurso Académico à Carreira",
+          "en": "Alumni Talk: From Academic Path to Career"
+        },
+        "description": {
+          "pt": "Descubra como os nossos Alumni transformaram o seu percurso académico em carreiras de sucesso e inspire-se para os próximos passos da sua jornada.",
+          "en": "Discover how our Alumni transformed their academic journey into successful careers and get inspired for the next steps in your journey."
+        },
+        "type": "talk",
+        "time": "17:10 - 17:40",
+        "room": "B102"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
+    },
+    {
+      "id": "diogo-teixeira",
+      "name": "Diogo Teixeira",
+      "title": {
+        "pt": "Membro da xSTF | Estudante do 2º Ano de Mestrado em Segurança da Informação na FCUP",
+        "en": "xSTF | 2nd Year Student of Master in Information Security at FCUP"
+      },
+      "company": "NEI-ISEP Alumni / Beta-i",
+      "day": 1,
+      "photo": "diogo-teixeira.jpg",
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/diogoteixeira7/",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Diogo Teixeira é estudante de Mestrado em Segurança da Informação na FCUP e membro do Departamento de Comunicação na xSTF. É licenciado em Engenharia Informática pelo ISEP, onde atuou como coordenador da equipa de marketing e comunicação do NEI-ISEP.",
+        "en": "Diogo Teixeira is a Master's student in Information Security at FCUP and a member of the Communication Department at xSTF. He holds a degree in Informatics Engineering from ISEP, where he served as marketing and communication team coordinator for NEI-ISEP."
+      },
+      "talk": {
+        "title": {
+          "pt": "Alumni Talk: Do Percurso Académico à Carreira",
+          "en": "Alumni Talk: From Academic Path to Career"
+        },
+        "description": {
+          "pt": "Descubra como os nossos Alumni transformaram o seu percurso académico em carreiras de sucesso e inspire-se para os próximos passos da sua jornada.",
+          "en": "Discover how our Alumni transformed their academic journey into successful careers and get inspired for the next steps in your journey."
+        },
+        "type": "talk",
+        "time": "17:10 - 17:40",
+        "room": "B102"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
+    },
+    {
+      "id": "bruno-silva",
+      "name": "Bruno Silva",
+      "title": {
+        "pt": "ISEP ACADEMY | Cisco Academy/Support Center/Instructor Training | PaloAlto Local/Regional Academy | EC-Council Academia | Fortinet Security Academy | AWS Academy",
+        "en": "ISEP ACADEMY | Cisco Academy/Support Center/Instructor Training | PaloAlto Local/Regional Academy | EC-Council Academia | Fortinet Security Academy | AWS Academy"
+      },
+      "company": "ISEP",
+      "day": 2,
+      "photo": "bruno-silva.png",
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/brunosilvacisco/",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Bruno Silva é formador e instrutor (CCNA/CCNP) na ISEP ACADEMY desde maio de 2007. Atua como o principal contacto de várias academias de TI no ISEP, incluindo a Cisco, PaloAlto, EC-Council, Fortinet e AWS.",
+        "en": "Bruno Silva is a trainer and instructor (CCNA/CCNP) at ISEP ACADEMY since May 2007. He serves as the primary contact for several IT academies at ISEP, including Cisco, PaloAlto, EC-Council, Fortinet, and AWS."
+      },
+      "talk": {
+        "title": {
+          "pt": "Career Path: Redes",
+          "en": "Career Path: Networks"
+        },
+        "description": {
+          "pt": "Career Path: Redes na Semana do NEI 2026.",
+          "en": "Career Path: Networks at Semana do NEI 2026."
+        },
+        "type": "talk",
+        "time": "11:30 - 12:00",
+        "room": "B102"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
+    },
+    {
+      "id": "agostinho-maia",
+      "name": "Agostinho Maia",
+      "title": {
+        "pt": "Senior Network Solutions Engineer @DAUCH | #CCIE EI 68672 | Professor Convidado",
+        "en": "Senior Network Solutions Engineer @DAUCH | #CCIE EI 68672 | Invited Professor"
+      },
+      "company": "ISEP / DAUCH",
+      "day": 2,
+      "photo": "agostinho-maia.jpeg",
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/agostinhofilipemaia/",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Agostinho Maia é Senior Network Solutions Engineer na GKN Automotive/DAUCH e atua como Professor Convidado e Instrutor na ISEP ACADEMY. Tem experiência como Technical Consulting Engineer na Cisco e detém as certificações CCIE EI, NSE4/5 e AWS SAA.",
+        "en": "Agostinho Maia is a Senior Network Solutions Engineer at GKN Automotive/DAUCH and serves as an Invited Professor and Instructor at ISEP ACADEMY. He has experience as a Technical Consulting Engineer at Cisco and holds CCIE EI, NSE4/5, and AWS SAA certifications."
+      },
+      "talk": {
+        "title": {
+          "pt": "Career Path: Redes",
+          "en": "Career Path: Networks"
+        },
+        "description": {
+          "pt": "Career Path: Redes na Semana do NEI 2026.",
+          "en": "Career Path: Networks at Semana do NEI 2026."
+        },
+        "type": "talk",
+        "time": "11:30 - 12:00",
+        "room": "B102"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
+    },
+    {
+      "id": "alberto-pereira",
+      "name": "Alberto Pereira",
+      "title": {
+        "pt": "Cofundador na Mobiqueue; Professor no ISEP.",
+        "en": "Co-Founder at Mobiqueue; professor at ISEP."
+      },
+      "company": "ISEP",
+      "day": 2,
+      "photo": "alberto-pereira.jpg",
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/alberto-pereira-684a9a/",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Alberto Pereira é Cofundador da mobiQueue e atua como Professor Convidado no ISEP desde fevereiro de 2012. Possui um vasto histórico em gestão de projetos de TI, tendo passado por organizações como a Ambithus Consulting e a Qimonda.",
+        "en": "Alberto Pereira is the Co-Founder of mobiQueue and has been an Invited Teacher at ISEP since February 2012. He has an extensive background in IT project management, having worked for organizations such as Ambithus Consulting and Qimonda."
+      },
+      "talk": {
+        "title": {
+          "pt": "Career Path: Project Management",
+          "en": "Career Path: Project Management"
+        },
+        "description": {
+          "pt": "Career Path: Project Management na Semana do NEI 2026.",
+          "en": "Career Path: Project Management at Semana do NEI 2026."
+        },
+        "type": "talk",
+        "time": "14:30 - 15:00",
+        "room": "B104"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
+    },
+    {
+      "id": "luis-lino-ferreira",
+      "name": "Luís Lino Ferreira",
+      "title": {
+        "pt": "Prof. Coordenador no Instituto Superior de Engenharia do Porto",
+        "en": "Prof. Coordenador at Instituto Superior de Engenharia do Porto"
+      },
+      "company": "ISEP",
+      "day": 1,
+      "photo": "luis-lino-ferreira.jpg",
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/luislinoferreira/",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Luís Lino Ferreira é Professor Coordenador no ISEP, investigador sénior no INESC TEC e no CISTER, e Diretor do SoftCPS Research Group. Leciona e desenvolve investigação nas áreas de sistemas operativos e Internet of Things desde 1996.",
+        "en": "Luís Lino Ferreira is a Coordinating Professor at ISEP, senior researcher at INESC TEC and CISTER, and Director of the SoftCPS Research Group. He has been teaching and researching in the areas of operating systems and Internet of Things since 1996."
+      },
+      "talk": {
+        "title": {
+          "pt": "Apresentação Mestrado Sistemas Críticos / Career Path: Sistemas Críticos",
+          "en": "Critical Systems Master Presentation / Career Path: Critical Systems"
+        },
+        "description": {
+          "pt": "Apresentação do Mestrado em Sistemas Críticos e percurso profissional em engenharia de sistemas críticos.",
+          "en": "Presentation of the Master's in Critical Systems and career path in critical systems engineering."
+        },
+        "type": "talk",
+        "time": "10:30 - 11:00 / 16:10 - 16:40",
+        "room": "H202"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
+    },
+    {
+      "id": "luis-faria",
+      "name": "Luís Faria",
+      "title": {
+        "pt": "Professor no ISEP",
+        "en": "Professor at ISEP"
+      },
+      "company": "ISEP",
+      "day": 2,
+      "photo": "luis-faria.jpg",
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/luizffaria/",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Luiz Faria atua como Professor no ISEP desde novembro de 1995. O seu percurso académico inclui um doutoramento pela Faculdade de Engenharia nas áreas de Inteligência Artificial, Sistemas Baseados em Conhecimento e Sistemas Tutoriais Inteligentes.",
+        "en": "Luiz Faria has been a Professor at ISEP since November 1995. His academic background includes a PhD from the Faculty of Engineering in Artificial Intelligence, Knowledge-Based Systems, and Intelligent Tutoring Systems."
+      },
+      "talk": {
+        "title": {
+          "pt": "Career Path: IA",
+          "en": "Career Path: AI"
+        },
+        "description": {
+          "pt": "Career Path: Inteligência Artificial na Semana do NEI 2026.",
+          "en": "Career Path: Artificial Intelligence at Semana do NEI 2026."
+        },
+        "type": "talk",
+        "time": "11:10 - 11:40",
+        "room": "B104"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
+    },
+    {
+      "id": "paulo-gandra-sousa",
+      "name": "Paulo Gandra Sousa",
+      "title": {
+        "pt": "AI Product Management e Engenharia | Inovação",
+        "en": "AI Product Management and engineering | Innovation"
+      },
+      "company": "ISEP / CISTER",
+      "day": 2,
+      "photo": "paulo-gandra-sousa.jpg",
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/pagsousa/",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Paulo Gandra de Sousa é Professor Coordenador no ISEP e conselheiro de Engenharia de Software na msg life Iberia. Com mais de 30 anos de experiência na área de desenvolvimento, as suas especialidades incluem a arquitetura de aplicações, sistemas distribuídos e inovação com integração de IA Generativa.",
+        "en": "Paulo Gandra de Sousa is a Coordinating Professor at ISEP and a Software Engineering Advisor at msg life Iberia. With over 30 years of development experience, his specialties include application architecture, distributed systems, and innovation with Generative AI integration."
+      },
+      "talk": {
+        "title": {
+          "pt": "Career Path: Software Development",
+          "en": "Career Path: Software Development"
+        },
+        "description": {
+          "pt": "Career Path: Software Development na Semana do NEI 2026.",
+          "en": "Career Path: Software Development at Semana do NEI 2026."
+        },
+        "type": "talk",
+        "time": "16:40 - 17:10",
+        "room": "B104"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
+    },
+    {
+      "id": "goreti-marreiros",
+      "name": "Goreti Marreiros",
+      "title": {
+        "pt": "Professora Coordenadora Principal no ISEP",
+        "en": "Full Professor at ISEP"
+      },
+      "company": "ISEP / P.PORTO",
+      "day": 1,
+      "photo": "goreti-marreiros.jpg",
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/goreti-marreiros-25b4311/",
+        "github": "",
+        "twitter": ""
+      },
+      "bio": {
+        "pt": "Goreti Marreiros é Professora Coordenadora Principal no ISEP e atua como Diretora do grupo de investigação GECAD. Concluiu o doutoramento em Inteligência Artificial pela Universidade do Minho e especializa-se em engenharia inteligente aplicada à inovação.",
+        "en": "Goreti Marreiros is a Full Professor at ISEP and serves as Director of the GECAD research group. She completed her PhD in Artificial Intelligence from the University of Minho and specializes in intelligent engineering applied to innovation."
+      },
+      "talk": {
+        "title": {
+          "pt": "Mestrado em Inteligência Artificial",
+          "en": "Master's in Artificial Intelligence"
+        },
+        "description": {
+          "pt": "Apresentação do Mestrado em Inteligência Artificial do ISEP.",
+          "en": "Presentation of ISEP's Master's in Artificial Intelligence."
+        },
+        "type": "talk",
+        "time": "15:00 - 15:30",
+        "room": "H202"
+      },
+      "resources": {
+        "slides": "",
+        "video": "",
+        "links": []
+      }
+    }
+  ],
+  "schedule": {
+    "day1": [
+      {
+        "time": "10:00 - 10:30",
+        "title": {
+          "pt": "Sessão de Abertura",
+          "en": "Opening Session"
+        },
+        "type": "talk",
+        "room": "H202",
+        "speakerId": null
+      },
+      {
+        "time": "10:30 - 11:00",
+        "title": {
+          "pt": "Mestrado Sistemas Críticos",
+          "en": "Critical Systems Master"
+        },
+        "type": "talk",
+        "room": "H202",
+        "speakerId": "luis-lino-ferreira"
+      },
+      {
+        "time": "11:10 - 12:00",
+        "title": {
+          "pt": "Mestrado Engenharia Informática",
+          "en": "Informatics Engineering Master"
+        },
+        "type": "talk",
+        "room": "H202",
+        "speakerId": null
+      },
+      {
+        "time": "12:40 - 14:00",
+        "title": {
+          "pt": "Almoço",
+          "en": "Lunch"
+        },
+        "type": "break",
+        "room": "Pausa",
+        "speakerId": null
+      },
+      {
+        "time": "15:00 - 15:30",
+        "title": {
+          "pt": "Mestrado em Inteligência Artificial",
+          "en": "Master's in Artificial Intelligence"
+        },
+        "type": "talk",
+        "room": "H202",
+        "speakerId": "goreti-marreiros"
+      },
+      {
+        "time": "15:30 - 16:00",
+        "title": {
+          "pt": "Career Path: Ciber",
+          "en": "Career Path: Cybersecurity"
+        },
+        "type": "talk",
+        "room": "B102",
+        "speakerId": "pedro-pinto"
+      },
+      {
+        "time": "16:10 - 17:10",
+        "title": {
+          "pt": "Talk online soft skills para QA",
+          "en": "Online soft skills talk for QA"
+        },
+        "type": "talk",
+        "room": "ONLINE",
+        "speakerId": null
+      },
+      {
+        "time": "17:10 - 17:40",
+        "title": {
+          "pt": "Alumni Talk: Do Percurso Académico à Carreira",
+          "en": "Alumni Talk: From Academic Path to Career"
+        },
+        "type": "talk",
+        "room": "B102",
+        "speakerIds": ["gil-pinto", "tomas-lopes", "diogo-teixeira"]
+      }
+    ],
+    "day2": [
+      {
+        "time": "11:10 - 11:40",
+        "title": {
+          "pt": "Career Path: IA",
+          "en": "Career Path: AI"
+        },
+        "type": "talk",
+        "room": "B104",
+        "speakerId": "luis-faria"
+      },
+      {
+        "time": "11:30 - 12:00",
+        "title": {
+          "pt": "Career Path: Redes",
+          "en": "Career Path: Networks"
+        },
+        "type": "talk",
+        "room": "B102",
+        "speakerIds": ["bruno-silva", "agostinho-maia"]
+      },
+      {
+        "time": "12:10 - 12:40",
+        "title": {
+          "pt": "Career Path: Data",
+          "en": "Career Path: Data"
+        },
+        "type": "talk",
+        "room": "B104",
+        "speakerId": "rosa-reis"
+      },
+      {
+        "time": "12:40 - 14:00",
+        "title": {
+          "pt": "Almoço",
+          "en": "Lunch"
+        },
+        "type": "break",
+        "room": "Pausa",
+        "speakerId": null
+      },
+      {
+        "time": "14:00 - 14:30",
+        "title": {
+          "pt": "Career Path: Game Development",
+          "en": "Career Path: Game Development"
+        },
+        "type": "talk",
+        "room": "B102",
+        "speakerId": "vaz-de-carvalho"
+      },
+      {
+        "time": "14:30 - 15:00",
+        "title": {
+          "pt": "Career Path: Project Management",
+          "en": "Career Path: Project Management"
+        },
+        "type": "talk",
+        "room": "B104",
+        "speakerIds": ["margarida-afonso", "alberto-pereira"]
+      },
+      {
+        "time": "16:10 - 16:40",
+        "title": {
+          "pt": "Career Path: Sistemas Críticos",
+          "en": "Career Path: Critical Systems"
+        },
+        "type": "talk",
+        "room": "B102",
+        "speakerId": "luis-lino-ferreira"
+      },
+      {
+        "time": "16:40 - 17:10",
+        "title": {
+          "pt": "Career Path: Software Development",
+          "en": "Career Path: Software Development"
+        },
+        "type": "talk",
+        "room": "B104",
+        "speakerId": "paulo-gandra-sousa"
+      }
+    ],
+    "day3": [
+      {
+        "time": "09:30 - 10:15",
+        "title": {
+          "pt": "Getting Started with AWS: From the Amazon Ecosystem to the AWS Cloud",
+          "en": "Getting Started with AWS: From the Amazon Ecosystem to the AWS Cloud"
+        },
+        "type": "talk",
+        "room": "H202",
+        "speakerId": "daniel-valente"
+      },
+      {
+        "time": "10:15 - 11:00",
+        "title": {
+          "pt": "AWS Cloud Fundamentals: Infrastructure Services & Modern Architectures",
+          "en": "AWS Cloud Fundamentals: Infrastructure Services & Modern Architectures"
+        },
+        "type": "talk",
+        "room": "H202",
+        "speakerId": "daniel-valente"
+      },
+      {
+        "time": "11:00 - 11:30",
+        "title": {
+          "pt": "Break - Networking with AWS Professionals",
+          "en": "Break - Networking with AWS Professionals"
+        },
+        "type": "break",
+        "room": "Pausa",
+        "speakerId": null
+      },
+      {
+        "time": "11:30 - 12:15",
+        "title": {
+          "pt": "The Rise of Agentic AI: From Machine Learning to Autonomous Agents",
+          "en": "The Rise of Agentic AI: From Machine Learning to Autonomous Agents"
+        },
+        "type": "talk",
+        "room": "H202",
+        "speakerId": "vasco-costa"
+      },
+      {
+        "time": "12:15 - 13:00",
+        "title": {
+          "pt": "Deploying AI Agents on AWS: Services, Frameworks & Best Practices",
+          "en": "Deploying AI Agents on AWS: Services, Frameworks & Best Practices"
+        },
+        "type": "talk",
+        "room": "H202",
+        "speakerId": "miguel-silva"
+      },
+      {
+        "time": "13:00 - 15:00",
+        "title": {
+          "pt": "Almoço",
+          "en": "Lunch"
+        },
+        "type": "break",
+        "room": "Pausa",
+        "speakerId": null
+      },
+      {
+        "time": "15:00 - 17:10",
+        "title": {
+          "pt": "AWS Hands-On Labs: Build, Deploy & Experiment — AWS General Immersion Day (advanced)",
+          "en": "AWS Hands-On Labs: Build, Deploy & Experiment — AWS General Immersion Day (advanced)"
+        },
+        "type": "workshop",
+        "room": "B102",
+        "speakerId": "vasco-costa"
+      },
+      {
+        "time": "15:00 - 17:10",
+        "title": {
+          "pt": "AWS Hands-On Labs: Build, Deploy & Experiment — Build a Weather AI Agent with Amazon Bedrock AgentCore",
+          "en": "AWS Hands-On Labs: Build, Deploy & Experiment — Build a Weather AI Agent with Amazon Bedrock AgentCore"
+        },
+        "type": "workshop",
+        "room": "B107",
+        "speakerId": "miguel-silva"
+      },
+      {
+        "time": "15:00 - 17:10",
+        "title": {
+          "pt": "AWS Hands-On Labs: Build, Deploy & Experiment — AI-Driven Development Lifecycle Platform (AI-DLC Platform)",
+          "en": "AWS Hands-On Labs: Build, Deploy & Experiment — AI-Driven Development Lifecycle Platform (AI-DLC Platform)"
+        },
+        "type": "workshop",
+        "room": "B104",
+        "speakerId": "rodrigo-brigham"
+      },
+      {
+        "time": "17:10 - 17:40",
+        "title": {
+          "pt": "Sessão de Encerramento",
+          "en": "Closing Session"
+        },
+        "type": "talk",
+        "room": "B102",
+        "speakerId": null
+      }
+    ]
+  },
+  "resources": [
+    {
+      "speakerId": "rosa-reis",
+      "day": 2,
+      "title": {
+        "pt": "Career Path: Data",
+        "en": "Career Path: Data"
+      },
+      "slides": "",
+      "video": "",
+      "links": []
+    },
+    {
+      "speakerId": "vaz-de-carvalho",
+      "day": 2,
+      "title": {
+        "pt": "Career Path: Game Development",
+        "en": "Career Path: Game Development"
+      },
+      "slides": "",
+      "video": "",
+      "links": []
+    },
+    {
+      "speakerId": "margarida-afonso",
+      "day": 2,
+      "title": {
+        "pt": "Career Path: Project Management",
+        "en": "Career Path: Project Management"
+      },
+      "slides": "",
+      "video": "",
+      "links": []
+    },
+    {
+      "speakerId": "pedro-pinto",
+      "day": 2,
+      "title": {
+        "pt": "Career Path: Ciber",
+        "en": "Career Path: Cybersecurity"
+      },
+      "slides": "",
+      "video": "",
+      "links": []
+    },
+    {
+      "speakerId": "bruno-silva",
+      "day": 2,
+      "title": {
+        "pt": "Career Path: Redes",
+        "en": "Career Path: Networks"
+      },
+      "slides": "",
+      "video": "",
+      "links": []
+    },
+    {
+      "speakerId": "agostinho-maia",
+      "day": 2,
+      "title": {
+        "pt": "Career Path: Redes",
+        "en": "Career Path: Networks"
+      },
+      "slides": "",
+      "video": "",
+      "links": []
+    },
+    {
+      "speakerId": "alberto-pereira",
+      "day": 2,
+      "title": {
+        "pt": "Career Path: Project Management",
+        "en": "Career Path: Project Management"
+      },
+      "slides": "",
+      "video": "",
+      "links": []
+    },
+    {
+      "speakerId": "goreti-marreiros",
+      "day": 1,
+      "title": {
+        "pt": "Mestrado em Inteligência Artificial",
+        "en": "Master's in Artificial Intelligence"
+      },
+      "slides": "",
+      "video": "",
+      "links": []
+    }
+  ]
+}
