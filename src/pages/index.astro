@@ -1,0 +1,13 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import { useTranslations } from "@/i18n/translations";
+
+const t = useTranslations("pt");
+---
+
+<Layout>
+  <main>
+    <h1>{t("home.placeholder.title")}</h1>
+    <p>{t("home.placeholder.text")}</p>
+  </main>
+</Layout>

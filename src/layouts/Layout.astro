@@ -1,0 +1,50 @@
+---
+import {
+  getLangFromUrl,
+  langLabels,
+  languages,
+  localizedPath,
+  useTranslations,
+} from "@/i18n/translations";
+
+interface Props {
+  title?: string;
+  description?: string;
+  /** Path of this page without the language prefix, starting with `/`. */
+  path?: string;
+}
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+const {
+  title = t("site.name"),
+  description = t("site.description"),
+  path = "/",
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content={Astro.generator} />
+    <meta name="description" content={description} />
+    <title>{title}</title>
+    {languages.map((code) => (
+      <link rel="alternate" hreflang={code} href={localizedPath(path, code)} />
+    ))}
+  </head>
+  <body>
+    <slot />
+    <nav aria-label="Language">
+      {languages
+        .filter((code) => code !== lang)
+        .map((code) => (
+          <a href={localizedPath(path, code)} hreflang={code} lang={code}>
+            {langLabels[code]}
+          </a>
+        ))}
+    </nav>
+  </body>
+</html>
