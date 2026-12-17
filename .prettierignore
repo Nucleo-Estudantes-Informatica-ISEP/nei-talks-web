@@ -1,0 +1,7 @@
+dist/
+.astro/
+pnpm-lock.yaml
+
+# 2026 files kept unchanged until they are replaced or moved (agent setup, content epic).
+EVENTBRITE_UPDATES.md
+AGENTS.md
