@@ -5,12 +5,19 @@
 import { z } from "zod";
 import en from "../src/i18n/en.json" with { type: "json" };
 import pt from "../src/i18n/pt.json" with { type: "json" };
+import conference from "../src/data/conference.json" with { type: "json" };
+import { conferenceSchema } from "../src/data/conference.schema.ts";
 
 const dictionarySchema = z.record(z.string(), z.string().min(1));
 
 const registry: { name: string; data: unknown; schema: z.ZodType }[] = [
   { name: "src/i18n/pt.json", data: pt, schema: dictionarySchema },
   { name: "src/i18n/en.json", data: en, schema: dictionarySchema },
+  {
+    name: "src/data/conference.json",
+    data: conference,
+    schema: conferenceSchema,
+  },
 ];
 
 const problems: string[] = [];
