@@ -1,0 +1,88 @@
+---
+import SpeakerAvatar from "@/components/SpeakerAvatar.astro";
+import type { Speaker } from "@/data/conference";
+import {
+  localizedPath,
+  localize,
+  useTranslations,
+  type Lang,
+} from "@/i18n/translations";
+
+interface Props {
+  speaker: Speaker;
+  lang: Lang;
+  /** Heading level of the speaker name. */
+  as?: "h2" | "h3";
+  /** Show the "view profile" link. */
+  profileLink?: boolean;
+}
+
+const { speaker, lang, as: Heading = "h3", profileLink = false } = Astro.props;
+const t = useTranslations(lang);
+---
+
+<a href={localizedPath(`/speakers/${speaker.id}`, lang)} class="nei-card-link">
+  <div class="nei-card card">
+    <SpeakerAvatar speaker={speaker} />
+    <div class="badges">
+      <span class="nei-badge nei-badge-day">
+        {t("day.label", { n: speaker.day })}
+      </span>
+      <span class={`nei-badge nei-badge-${speaker.talk.type}`}>
+        {t(`badges.${speaker.talk.type}`)}
+      </span>
+    </div>
+    <Heading class="name">{speaker.name}</Heading>
+    <p class="role">{localize(speaker.title, lang)}</p>
+    <p class="company">{speaker.company}</p>
+    <p class="talk">{localize(speaker.talk.title, lang)}</p>
+    {profileLink && <p class="profile">{t("speakers_page.viewProfile")}</p>}
+  </div>
+</a>
+
+<style>
+  .card {
+    height: 100%;
+    cursor: pointer;
+  }
+
+  .badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .name {
+    margin-bottom: 0.3rem;
+    font-size: 1.05rem;
+  }
+
+  .role {
+    margin-bottom: 0.2rem;
+    font-size: 0.78rem;
+    color: rgba(255, 255, 255, 0.5);
+  }
+
+  .company {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--color-primary);
+  }
+
+  .talk {
+    margin-top: 0.75rem;
+    font-size: 0.75rem;
+    line-height: 1.4;
+    color: var(--color-text-dim);
+  }
+
+  .profile {
+    margin-top: 1.25rem;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-primary);
+  }
+</style>
