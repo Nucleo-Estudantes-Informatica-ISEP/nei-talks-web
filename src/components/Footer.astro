@@ -1,0 +1,151 @@
+---
+import { Image } from "astro:assets";
+import logo from "@/assets/logo.svg";
+import { conference } from "@/data/conference";
+import { localizedPath, useTranslations, type Lang } from "@/i18n/translations";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+
+const links = [
+  { href: "/", label: t("nav.home") },
+  { href: "/schedule", label: t("nav.schedule") },
+  { href: "/speakers", label: t("nav.speakers") },
+  { href: "/resources", label: t("nav.resources") },
+];
+const year = new Date().getFullYear();
+---
+
+<footer>
+  <div class="inner">
+    <div class="top">
+      <div>
+        <a href={localizedPath("/", lang)} aria-label={t("nav.logo")}>
+          <Image src={logo} alt="NEI Talks" height={32} class="logo" />
+        </a>
+        <p class="tagline">{conference.conference.location} · 2026</p>
+        <a
+          class="instagram"
+          href={conference.conference.instagramUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {t("footer.instagram")}
+        </a>
+      </div>
+
+      <nav aria-label={t("nav.label")}>
+        <ul>
+          {links.map((link) => (
+            <li>
+              <a href={localizedPath(link.href, lang)}>{link.label}</a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    </div>
+
+    <div class="bottom">
+      <p>
+        {t("footer.org")} · © {year} {t("footer.copyright")}
+      </p>
+      <span>NEI TALKS 2026</span>
+    </div>
+  </div>
+</footer>
+
+<style>
+  footer {
+    padding: 3rem 1.5rem 2rem;
+    background: var(--color-ink);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .inner {
+    max-width: var(--content-width);
+    margin: 0 auto;
+  }
+
+  .top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  .logo {
+    height: 32px;
+    width: auto;
+    margin-bottom: 0.75rem;
+    opacity: 0.85;
+  }
+
+  .tagline {
+    font-size: 0.75rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.4);
+  }
+
+  .instagram {
+    display: inline-block;
+    margin-top: 0.75rem;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-primary);
+  }
+
+  ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  nav a {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.45);
+    transition: color 150ms ease;
+  }
+
+  nav a:hover {
+    color: var(--color-primary);
+  }
+
+  .bottom {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--color-line);
+  }
+
+  .bottom p {
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.3);
+  }
+
+  .bottom span {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: var(--color-primary);
+  }
+</style>

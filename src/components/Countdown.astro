@@ -1,0 +1,121 @@
+---
+import { conference } from "@/data/conference";
+import { useTranslations, type Lang } from "@/i18n/translations";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+
+const target = conference.conference.targetDate;
+const ended = new Date(target).getTime() <= Date.now();
+
+const units = [
+  { key: "days", label: t("countdown.days"), pad: 3 },
+  { key: "hours", label: t("countdown.hours"), pad: 2 },
+  { key: "minutes", label: t("countdown.minutes"), pad: 2 },
+  { key: "seconds", label: t("countdown.seconds"), pad: 2 },
+] as const;
+---
+
+<div class="countdown" data-countdown data-target={target}>
+  <p class="ended" role="status" hidden={!ended}>
+    {t("countdown.live")}
+  </p>
+  <div class="units" hidden={ended}>
+    {units.map((unit) => (
+      <div class="unit">
+        <span class="num" data-unit={unit.key} data-pad={unit.pad}>
+          {"0".repeat(unit.pad)}
+        </span>
+        <span class="label">{unit.label}</span>
+      </div>
+    ))}
+  </div>
+</div>
+
+<style>
+  .ended {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-primary);
+  }
+
+  .units {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+
+  .units[hidden],
+  .ended[hidden] {
+    display: none;
+  }
+
+  .unit {
+    min-width: 80px;
+    text-align: center;
+  }
+
+  .num {
+    display: block;
+    font-size: clamp(2.5rem, 8vw, 5rem);
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.03em;
+    font-variant-numeric: tabular-nums;
+    color: var(--color-primary);
+  }
+
+  .label {
+    display: block;
+    margin-top: 0.5rem;
+    font-size: 0.65rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.45);
+  }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>("[data-countdown]").forEach((root) => {
+    const target = new Date(root.dataset.target ?? "").getTime();
+    const ended = root.querySelector<HTMLElement>(".ended");
+    const units = root.querySelector<HTMLElement>(".units");
+    const nodes = new Map(
+      [...root.querySelectorAll<HTMLElement>("[data-unit]")].map((node) => [
+        node.dataset.unit,
+        node,
+      ]),
+    );
+
+    function tick() {
+      const diff = target - Date.now();
+      if (Number.isNaN(diff) || diff <= 0) {
+        if (ended) ended.hidden = false;
+        if (units) units.hidden = true;
+        clearInterval(timer);
+        return;
+      }
+      const values = {
+        days: Math.floor(diff / 86_400_000),
+        hours: Math.floor((diff % 86_400_000) / 3_600_000),
+        minutes: Math.floor((diff % 3_600_000) / 60_000),
+        seconds: Math.floor((diff % 60_000) / 1_000),
+      };
+      for (const [key, node] of nodes) {
+        node.textContent = String(values[key as keyof typeof values]).padStart(
+          Number(node.dataset.pad),
+          "0",
+        );
+      }
+    }
+
+    const timer = setInterval(tick, 1_000);
+    tick();
+  });
+</script>

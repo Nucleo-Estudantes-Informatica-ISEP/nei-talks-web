@@ -1,0 +1,265 @@
+---
+import { conference, speakerMap } from "@/data/conference";
+import {
+  localizedPath,
+  localize,
+  useTranslations,
+  type Lang,
+} from "@/i18n/translations";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+
+const items = conference.resources.map((resource) => {
+  const speaker = speakerMap.get(resource.speakerId);
+  return {
+    resource,
+    speaker,
+    title: localize(resource.title, lang),
+    hasContent:
+      Boolean(resource.slides || resource.video) || resource.links.length > 0,
+    profile: localizedPath(`/speakers/${resource.speakerId}`, lang),
+  };
+});
+---
+
+<div class="nei-page" data-resources data-copied={t("resources_page.copied")}>
+  <div class="nei-section">
+    <h1 class="nei-section-title" data-reveal>
+      {t("resources_page.title")}
+    </h1>
+    <p class="intro" data-reveal>
+      {t("resources_page.intro")}
+    </p>
+
+    <div class="filters" data-reveal>
+      <div class="field">
+        <label class="nei-field-label" for="day-filter">
+          {t("resources_page.filter_day")}
+        </label>
+        <select id="day-filter" class="nei-select" data-day-filter>
+          <option value="">{t("resources_page.alldays")}</option>
+          {conference.days.map((day) => (
+            <option value={day.day}>{t("day.label", { n: day.day })}</option>
+          ))}
+        </select>
+      </div>
+
+      <div class="field">
+        <label class="nei-field-label" for="speaker-filter">
+          {t("resources_page.filter_speaker")}
+        </label>
+        <select id="speaker-filter" class="nei-select" data-speaker-filter>
+          <option value="">{t("resources_page.allspeakers")}</option>
+          {conference.speakers.map((speaker) => (
+            <option value={speaker.id}>{speaker.name}</option>
+          ))}
+        </select>
+      </div>
+    </div>
+
+    <p class="empty" data-empty hidden>
+      {t("resources_page.noresults")}
+    </p>
+
+    {items.map(({ resource, speaker, title, hasContent, profile }) => (
+      <div
+        class="item"
+        data-item
+        data-day={resource.day}
+        data-speaker={resource.speakerId}
+      >
+        <div class="nei-card">
+          <div class="head">
+            <div class="who">
+              {speaker && (
+                <a class="speaker nei-link-underline" href={profile}>
+                  {speaker.name}
+                </a>
+              )}
+              <span class="nei-badge nei-badge-day">
+                {t("day.label", { n: resource.day })}
+              </span>
+            </div>
+            <button
+              type="button"
+              class="nei-btn-outline nei-btn-sm share"
+              data-share
+              data-path={profile}
+              data-title={title}
+              disabled={!hasContent}
+            >
+              {t("resources_page.share")}
+            </button>
+          </div>
+
+          <h2 class="item-title">{title}</h2>
+
+          {!hasContent ? (
+            <p class="none">{t("speaker_detail.no_resources")}</p>
+          ) : (
+            <div class="links">
+              {resource.slides && (
+                <a href={resource.slides} class="nei-btn nei-btn-sm">
+                  {t("resources_page.slides")}
+                </a>
+              )}
+              {resource.video && (
+                <a href={resource.video} class="nei-btn nei-btn-sm">
+                  {t("resources_page.video")}
+                </a>
+              )}
+              {resource.links.map((link) => (
+                <a
+                  href={link.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="nei-btn-outline nei-btn-sm"
+                >
+                  {link.label}
+                </a>
+              ))}
+            </div>
+          )}
+        </div>
+      </div>
+    ))}
+  </div>
+</div>
+
+<style>
+  .intro {
+    max-width: 640px;
+    margin-bottom: 2.5rem;
+    font-size: 0.88rem;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.5);
+  }
+
+  .filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  @media (scripting: none) {
+    .filters,
+    .share {
+      display: none;
+    }
+  }
+
+  .empty {
+    font-size: 0.88rem;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.35);
+  }
+
+  .item {
+    margin-bottom: 1.25rem;
+  }
+
+  .head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .who {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem;
+  }
+
+  .speaker {
+    font-size: 0.82rem;
+    font-weight: 700;
+  }
+
+  .share {
+    flex-shrink: 0;
+  }
+
+  .item-title {
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+  }
+
+  .none {
+    margin-top: 0.75rem;
+    font-size: 0.78rem;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.3);
+  }
+
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1rem;
+  }
+</style>
+
+<script>
+  const root = document.querySelector<HTMLElement>("[data-resources]");
+  const items = [...(root?.querySelectorAll<HTMLElement>("[data-item]") ?? [])];
+  const dayFilter = root?.querySelector<HTMLSelectElement>("[data-day-filter]");
+  const speakerFilter = root?.querySelector<HTMLSelectElement>(
+    "[data-speaker-filter]",
+  );
+  const empty = root?.querySelector<HTMLElement>("[data-empty]");
+
+  function applyFilters() {
+    const day = dayFilter?.value ?? "";
+    const speaker = speakerFilter?.value ?? "";
+    let visible = 0;
+    for (const item of items) {
+      const show =
+        (!day || item.dataset.day === day) &&
+        (!speaker || item.dataset.speaker === speaker);
+      item.hidden = !show;
+      if (show) visible += 1;
+    }
+    if (empty) empty.hidden = visible > 0;
+  }
+
+  dayFilter?.addEventListener("change", applyFilters);
+  speakerFilter?.addEventListener("change", applyFilters);
+
+  root
+    ?.querySelectorAll<HTMLButtonElement>("[data-share]")
+    .forEach((button) => {
+      const label = button.textContent;
+      button.addEventListener("click", async () => {
+        const url = new URL(button.dataset.path ?? "/", location.origin).href;
+        if (navigator.share) {
+          try {
+            await navigator.share({ title: button.dataset.title, url });
+          } catch {
+            // The person cancelled sharing.
+          }
+          return;
+        }
+        await navigator.clipboard.writeText(url);
+        button.textContent = root.dataset.copied ?? label;
+        setTimeout(() => {
+          button.textContent = label;
+        }, 2000);
+      });
+    });
+</script>
