@@ -1,0 +1,347 @@
+---
+import { conference, slotSpeakers, slotsOfDay } from "@/data/conference";
+import {
+  localizedPath,
+  localize,
+  useTranslations,
+  type Lang,
+} from "@/i18n/translations";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+
+const days = conference.days.map((day) => ({
+  ...day,
+  id: `day${day.day}`,
+  label: `${t("day.label", { n: day.day })} — ${localize(day.dateLabel, lang)}`,
+  slots: slotsOfDay(day.day).map((slot) => ({
+    slot,
+    speakers: slotSpeakers(slot),
+  })),
+}));
+---
+
+<div class="nei-page" data-schedule>
+  <div class="nei-section">
+    <h1 class="nei-section-title title" data-reveal>
+      {t("schedule_page.title")}
+    </h1>
+
+    <div class="tab-bar" role="tablist" data-reveal>
+      {days.map((day, index) => (
+        <button
+          type="button"
+          role="tab"
+          class="tab"
+          id={`tab-${day.id}`}
+          aria-controls={day.id}
+          aria-selected={index === 0 ? "true" : "false"}
+          data-day={day.id}
+        >
+          {day.label}
+        </button>
+      ))}
+    </div>
+
+    {days.map((day, index) => (
+      <section
+        class="panel"
+        id={day.id}
+        role="tabpanel"
+        aria-labelledby={`tab-${day.id}`}
+        hidden={index !== 0}
+      >
+        <h2 class="panel-title">{day.label}</h2>
+        <div class="timeline">
+          {day.slots.map(({ slot, speakers }) => {
+            const isBreak = slot.type === "break";
+            return (
+              <div class="item">
+                <span class="time">{slot.time}</span>
+                <div class="dot" />
+                <div class:list={["nei-card", "card", { break: isBreak }]}>
+                  <div class="card-head">
+                    <div class="card-main">
+                      <h3 class:list={["slot-title", { soft: isBreak }]}>
+                        {localize(slot.title, lang)}
+                      </h3>
+                      <p class="where">
+                        {slot.room}
+                        {speakers.length > 0 && " · "}
+                        {speakers.map((speaker, i) => (
+                          <>
+                            {i > 0 && ", "}
+                            <a
+                              class="nei-link-underline"
+                              href={localizedPath(
+                                `/speakers/${speaker.id}`,
+                                lang,
+                              )}
+                            >
+                              {speaker.name}
+                            </a>
+                          </>
+                        ))}
+                      </p>
+                    </div>
+                    {!isBreak && (
+                      <span class={`nei-badge nei-badge-${slot.type}`}>
+                        {t(`badges.${slot.type}`)}
+                      </span>
+                    )}
+                  </div>
+                  {speakers[0]?.talk.description && (
+                    <p class="teaser">
+                      {localize(speakers[0].talk.description, lang).slice(
+                        0,
+                        120,
+                      )}
+                      …
+                    </p>
+                  )}
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </section>
+    ))}
+  </div>
+</div>
+
+<style>
+  .title {
+    margin-bottom: 2rem;
+  }
+
+  .tab-bar {
+    display: flex;
+    margin-bottom: 3rem;
+    overflow-x: auto;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    scrollbar-width: none;
+  }
+
+  .tab-bar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .tab {
+    position: relative;
+    padding: 0.9rem 1.75rem;
+    background: none;
+    border: none;
+    font-family: inherit;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    color: var(--color-text-dim);
+    cursor: pointer;
+    transition: color 150ms ease;
+  }
+
+  .tab::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 -1px 0;
+    height: 2px;
+    background: transparent;
+    transition: background 150ms ease;
+  }
+
+  .tab[aria-selected="true"] {
+    color: #fff;
+  }
+
+  .tab[aria-selected="true"]::after {
+    background: var(--color-primary);
+  }
+
+  /* Without JavaScript every day shows, each with its own title. */
+  .panel-title {
+    display: none;
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+  }
+
+  @media (scripting: none) {
+    .tab-bar {
+      display: none;
+    }
+
+    .panel[hidden] {
+      display: block;
+    }
+
+    .panel-title {
+      display: block;
+    }
+
+    .panel {
+      margin-bottom: 3rem;
+    }
+  }
+
+  .panel:not([hidden]) {
+    animation: panel-in 0.3s var(--ease);
+  }
+
+  @keyframes panel-in {
+    from {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .panel:not([hidden]) {
+      animation: none;
+    }
+  }
+
+  .timeline {
+    --time-width: clamp(104px, 24vw, 140px);
+    --marker-width: 24px;
+    --gap: 1rem;
+    position: relative;
+  }
+
+  .timeline::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: calc(var(--time-width) + var(--gap) + var(--marker-width) / 2);
+    width: 2px;
+    background: linear-gradient(
+      to bottom,
+      var(--color-primary),
+      rgba(239, 7, 7, 0.1)
+    );
+  }
+
+  .item {
+    position: relative;
+    display: grid;
+    grid-template-columns: var(--time-width) var(--marker-width) minmax(0, 1fr);
+    column-gap: var(--gap);
+    align-items: start;
+    margin-bottom: 1.5rem;
+  }
+
+  .time {
+    justify-self: end;
+    padding-top: 1.05rem;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-align: right;
+    white-space: nowrap;
+    color: var(--color-primary);
+  }
+
+  .dot {
+    justify-self: center;
+    width: 10px;
+    height: 10px;
+    margin-top: 1.35rem;
+    background: var(--color-primary);
+    outline: 3px solid #000;
+  }
+
+  .card {
+    min-width: 0;
+    padding: 1rem 1.25rem;
+    cursor: default;
+  }
+
+  .card.break {
+    border-left-color: rgba(255, 255, 255, 0.1);
+    opacity: 0.45;
+  }
+
+  .card.break:hover {
+    transform: none;
+    border-top: 1px solid var(--color-line);
+  }
+
+  .card-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .card-main {
+    flex: 1;
+  }
+
+  .slot-title {
+    margin-bottom: 0.4rem;
+    font-size: 0.9rem;
+    letter-spacing: 0.04em;
+  }
+
+  .slot-title.soft {
+    color: rgba(255, 255, 255, 0.5);
+  }
+
+  .where {
+    font-size: 0.72rem;
+    letter-spacing: 0.05em;
+    color: var(--color-text-dim);
+  }
+
+  .teaser {
+    margin-top: 0.6rem;
+    font-size: 0.75rem;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.35);
+  }
+
+  @media (max-width: 600px) {
+    .time {
+      font-size: 0.65rem;
+    }
+
+    .dot {
+      margin-top: 1.25rem;
+    }
+  }
+</style>
+
+<script>
+  const root = document.querySelector<HTMLElement>("[data-schedule]");
+  const tabs = [
+    ...(root?.querySelectorAll<HTMLButtonElement>("[data-day]") ?? []),
+  ];
+  const panels = [
+    ...(root?.querySelectorAll<HTMLElement>("[role=tabpanel]") ?? []),
+  ];
+
+  function select(id: string) {
+    if (!panels.some((panel) => panel.id === id)) return;
+    for (const tab of tabs) {
+      tab.setAttribute("aria-selected", String(tab.dataset.day === id));
+    }
+    for (const panel of panels) panel.hidden = panel.id !== id;
+  }
+
+  const fromHash = () => select(location.hash.slice(1));
+  fromHash();
+  window.addEventListener("hashchange", fromHash);
+
+  for (const tab of tabs) {
+    tab.addEventListener("click", () => {
+      select(tab.dataset.day ?? "");
+      history.replaceState(null, "", `#${tab.dataset.day}`);
+    });
+  }
+</script>

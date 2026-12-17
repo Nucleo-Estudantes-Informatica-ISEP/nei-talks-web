@@ -1,0 +1,24 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import SpeakerDetailView from "@/views/SpeakerDetailView.astro";
+import { conference } from "@/data/conference";
+import { localize } from "@/i18n/translations";
+
+export function getStaticPaths() {
+  return conference.speakers.map((speaker) => ({
+    params: { id: speaker.id },
+    props: { speaker },
+  }));
+}
+
+const { speaker } = Astro.props;
+---
+
+<Layout
+  lang="en"
+  path={`/speakers/${speaker.id}`}
+  title={speaker.name}
+  description={localize(speaker.bio, "en").slice(0, 150)}
+>
+  <SpeakerDetailView speaker={speaker} lang="en" />
+</Layout>

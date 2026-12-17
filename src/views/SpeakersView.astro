@@ -1,0 +1,81 @@
+---
+import SpeakerCard from "@/components/SpeakerCard.astro";
+import { conference, sortedSpeakers } from "@/data/conference";
+import { useTranslations, type Lang } from "@/i18n/translations";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+
+const filters = [
+  { key: "all", label: t("speakers_page.all") },
+  ...conference.days.map((day) => ({
+    key: String(day.day),
+    label: t("day.label", { n: day.day }),
+  })),
+];
+---
+
+<div class="nei-page" data-speakers>
+  <div class="nei-section">
+    <h1 class="nei-section-title" data-reveal>
+      {t("speakers_page.title")}
+    </h1>
+
+    <div class="nei-filter-bar filters" data-reveal>
+      {filters.map((filter) => (
+        <button
+          type="button"
+          class="nei-filter-btn"
+          data-filter={filter.key}
+          aria-pressed={filter.key === "all" ? "true" : "false"}
+        >
+          {filter.label}
+        </button>
+      ))}
+    </div>
+
+    <div class="nei-speakers-grid">
+      {sortedSpeakers.map((speaker) => (
+        <div data-day={speaker.day}>
+          <SpeakerCard speaker={speaker} lang={lang} as="h2" profileLink />
+        </div>
+      ))}
+    </div>
+  </div>
+</div>
+
+<style>
+  @media (scripting: none) {
+    .filters {
+      display: none;
+    }
+  }
+</style>
+
+<script>
+  const root = document.querySelector<HTMLElement>("[data-speakers]");
+  const buttons = [
+    ...(root?.querySelectorAll<HTMLButtonElement>("[data-filter]") ?? []),
+  ];
+  const cards = [
+    ...(root?.querySelectorAll<HTMLElement>(
+      ".nei-speakers-grid > [data-day]",
+    ) ?? []),
+  ];
+
+  for (const button of buttons) {
+    button.addEventListener("click", () => {
+      const filter = button.dataset.filter;
+      for (const other of buttons) {
+        other.setAttribute("aria-pressed", String(other === button));
+      }
+      for (const card of cards) {
+        card.hidden = filter !== "all" && card.dataset.day !== filter;
+      }
+    });
+  }
+</script>

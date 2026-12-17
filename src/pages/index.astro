@@ -1,13 +1,8 @@
 ---
 import Layout from "@/layouts/Layout.astro";
-import { useTranslations } from "@/i18n/translations";
-
-const t = useTranslations("pt");
+import HomeView from "@/views/HomeView.astro";
 ---
 
-<Layout>
-  <main>
-    <h1>{t("home.placeholder.title")}</h1>
-    <p>{t("home.placeholder.text")}</p>
-  </main>
+<Layout lang="pt" path="/">
+  <HomeView lang="pt" />
 </Layout>
