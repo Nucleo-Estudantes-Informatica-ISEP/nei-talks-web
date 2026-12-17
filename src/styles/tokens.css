@@ -1,0 +1,21 @@
+:root {
+  --color-primary: #bf0707;
+  --color-primary-dim: rgba(239, 7, 7, 0.12);
+  --color-ink: #000;
+  --color-ink-raised: #050505;
+  --color-paper: #fff;
+  --color-line: rgba(255, 255, 255, 0.08);
+  --color-line-strong: rgba(255, 255, 255, 0.2);
+  --color-text: #fff;
+  --color-text-soft: rgba(255, 255, 255, 0.75);
+  --color-text-mid: rgba(255, 255, 255, 0.55);
+  --color-text-dim: rgba(255, 255, 255, 0.4);
+
+  --font-sans:
+    "Space Grotesk Variable", "Space Grotesk", "Helvetica Neue", Arial,
+    sans-serif;
+
+  --nav-height: 4rem;
+  --content-width: 1200px;
+  --ease: cubic-bezier(0.22, 0.03, 0.26, 1);
+}
