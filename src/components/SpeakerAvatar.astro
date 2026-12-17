@@ -1,0 +1,32 @@
+---
+import { Image } from "astro:assets";
+import { speakerPhoto, type Speaker } from "@/data/conference";
+
+interface Props {
+  speaker: Speaker;
+  large?: boolean;
+}
+
+const { speaker, large = false } = Astro.props;
+const photo = speakerPhoto(speaker);
+const initials = speaker.name
+  .split(" ")
+  .slice(0, 2)
+  .map((word) => word[0])
+  .join("");
+---
+
+<div class:list={["nei-avatar", { "nei-avatar-lg": large }]}>
+  {photo ? (
+    <Image
+      src={photo}
+      alt={speaker.name}
+      width={large ? 360 : 160}
+      height={large ? 440 : 160}
+      densities={[1, 2]}
+      loading="lazy"
+    />
+  ) : (
+    initials
+  )}
+</div>

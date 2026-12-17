@@ -1,0 +1,11 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import ScheduleView from "@/views/ScheduleView.astro";
+import { useTranslations } from "@/i18n/translations";
+
+const t = useTranslations("pt");
+---
+
+<Layout lang="pt" path="/schedule" title={t("schedule_page.title")}>
+  <ScheduleView lang="pt" />
+</Layout>

@@ -28,7 +28,7 @@ NEI Talks is the website of the NEI Talks conference at ISEP. It is a static Ast
 - Ask before destructive actions, major dependency upgrades, or changes to CI or deployment configuration.
 - Run the documented checks before review. Never report a check as passing unless you ran it, and never skip or loosen tests, lint rules or CI to get a green result.
 - Keep the site static: no server adapter, no server-side code.
-- Put content in typed files that a Zod schema validates. Put text in both languages. Never hard-code content in a page.
+- Put content in `src/data/` files that a Zod schema validates, and UI text in `src/i18n/pt.json` and `en.json` with the same keys. Give every text in PT and EN. Do not hard-code content or UI text in a page.
 - Add or update a decision record in the same pull request when it settles a meaningful architecture or product decision. Use the `new-decision-record` skill.
 
 ## Pull request metadata

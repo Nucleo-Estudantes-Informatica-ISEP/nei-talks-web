@@ -1,0 +1,236 @@
+---
+import { conference } from "@/data/conference";
+import {
+  localizedPath,
+  localize,
+  useTranslations,
+  type Lang,
+} from "@/i18n/translations";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+const info = conference.conference;
+const dayCount = conference.days.length;
+const speakerCount = conference.speakers.length;
+const meta = [
+  localize(info.edition, lang),
+  `${dayCount} ${t("hero.days")}`,
+  `${speakerCount} ${t("hero.speakers")}`,
+  "ISEP Porto",
+].join("  ·  ");
+---
+
+<section class="hero">
+  <div class="line"></div>
+  <div class="dots" aria-hidden="true"></div>
+
+  <div class="content">
+    <p class="eyebrow in" style="--i: 0.1s">
+      {t("hero.eyebrow")} — {localize(info.dates, lang)} · {info.location}
+    </p>
+    <div class="bar in-bar" style="--i: 0.2s"></div>
+    <h1 class="title in" style="--i: 0.25s">
+      <span class="accent">NEI</span>
+      <span>TALKS</span>
+      <span class="accent">2026</span>
+    </h1>
+    <p class="meta in" style="--i: 0.55s">
+      {meta}
+    </p>
+    <div class="actions in" style="--i: 0.7s">
+      <a href={localizedPath("/schedule", lang)} class="nei-btn">
+        {t("hero.cta1")}
+      </a>
+      <a href={info.inscriptionUrl} class="nei-btn-outline">
+        {t("hero.cta2")}
+      </a>
+    </div>
+  </div>
+
+  <div class="bottom-line"></div>
+  <div class="scroll" aria-hidden="true">
+    <span class="tick"></span>
+    <span class="scroll-label">{t("hero.scroll")}</span>
+  </div>
+</section>
+
+<style>
+  .hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: calc(100vh - var(--nav-height));
+    overflow: hidden;
+    background: var(--color-ink);
+    border-bottom: 1px solid rgba(239, 7, 7, 0.3);
+  }
+
+  .line {
+    position: absolute;
+    inset: 0 auto 0 8%;
+    width: 1px;
+    background: linear-gradient(
+      to bottom,
+      transparent,
+      var(--color-primary) 20%,
+      var(--color-primary) 80%,
+      transparent
+    );
+    opacity: 0.25;
+    pointer-events: none;
+  }
+
+  .dots {
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(
+      circle,
+      rgba(239, 7, 7, 0.06) 1px,
+      transparent 1px
+    );
+    background-size: 48px 48px;
+    pointer-events: none;
+  }
+
+  .content {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: var(--content-width);
+    margin: 0 auto;
+    padding: 0 1.5rem 0 calc(8% + 2.5rem);
+  }
+
+  .eyebrow {
+    margin-bottom: 1.25rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--color-primary);
+  }
+
+  .bar {
+    width: 72px;
+    height: 3px;
+    margin-bottom: 1.5rem;
+    background: var(--color-primary);
+  }
+
+  .title {
+    margin-bottom: 0.5rem;
+    font-size: clamp(4.5rem, 14vw, 11rem);
+    line-height: 0.9;
+  }
+
+  .title span {
+    display: block;
+  }
+
+  .accent {
+    color: var(--color-primary);
+  }
+
+  .meta {
+    white-space: pre-wrap;
+    margin: 2rem 0 2.5rem;
+    font-size: clamp(0.85rem, 2vw, 1.05rem);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.5);
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .bottom-line {
+    position: absolute;
+    inset: auto 0 0 0;
+    height: 2px;
+    background: linear-gradient(
+      90deg,
+      var(--color-primary),
+      rgba(239, 7, 7, 0.1)
+    );
+  }
+
+  .scroll {
+    position: absolute;
+    right: 2rem;
+    bottom: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .tick {
+    width: 1px;
+    height: 40px;
+    background: linear-gradient(to bottom, transparent, var(--color-primary));
+  }
+
+  .scroll-label {
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    writing-mode: vertical-rl;
+    color: rgba(255, 255, 255, 0.3);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .in {
+      animation: rise 0.7s var(--ease) var(--i, 0s) backwards;
+    }
+
+    .in-bar {
+      transform-origin: left;
+      animation: grow 0.5s var(--ease) var(--i, 0s) backwards;
+    }
+
+    .bottom-line {
+      transform-origin: left;
+      animation: grow 1.2s var(--ease) 0.4s backwards;
+    }
+
+    .scroll {
+      animation: fade 0.6s ease 1.4s backwards;
+    }
+
+    .tick {
+      animation: bob 1.6s ease-in-out infinite;
+    }
+  }
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(40px);
+    }
+  }
+
+  @keyframes grow {
+    from {
+      transform: scaleX(0);
+    }
+  }
+
+  @keyframes fade {
+    from {
+      opacity: 0;
+    }
+  }
+
+  @keyframes bob {
+    50% {
+      transform: translateY(6px);
+    }
+  }
+</style>

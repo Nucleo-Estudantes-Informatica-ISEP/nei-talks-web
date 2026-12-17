@@ -38,8 +38,24 @@ export function localizedPath(path: string, lang: Lang): string {
   return lang === defaultLang ? path : `/${lang}${path === "/" ? "/" : path}`;
 }
 
+/** Text that exists in every language. */
+export type Localized = Record<Lang, string>;
+
+/** Picks the text for a language. */
+export function localize(text: Localized, lang: Lang): string {
+  return text[lang];
+}
+
+/** Translates a UI key. `{name}` placeholders take their value from `params`. */
 export function useTranslations(lang: Lang) {
-  return function t(key: TranslationKey): string {
-    return dictionaries[lang][key];
+  return function t(
+    key: TranslationKey,
+    params?: Record<string, string | number>,
+  ): string {
+    const text = dictionaries[lang][key];
+    if (!params) return text;
+    return text.replace(/\{(\w+)\}/g, (match, name: string) =>
+      name in params ? String(params[name]) : match,
+    );
   };
 }

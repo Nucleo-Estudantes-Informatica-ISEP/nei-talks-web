@@ -1,0 +1,11 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import ResourcesView from "@/views/ResourcesView.astro";
+import { useTranslations } from "@/i18n/translations";
+
+const t = useTranslations("pt");
+---
+
+<Layout lang="pt" path="/resources" title={t("resources_page.title")}>
+  <ResourcesView lang="pt" />
+</Layout>
