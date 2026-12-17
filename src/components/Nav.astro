@@ -1,0 +1,300 @@
+---
+import { Image } from "astro:assets";
+import logo from "@/assets/logo.svg";
+import {
+  langLabels,
+  languages,
+  localizedPath,
+  useTranslations,
+  type Lang,
+} from "@/i18n/translations";
+
+interface Props {
+  lang: Lang;
+  /** Path of the current page without the language prefix. */
+  path: string;
+}
+
+const { lang, path } = Astro.props;
+const t = useTranslations(lang);
+
+const items = [
+  { key: "home", href: "/", label: t("nav.home") },
+  { key: "schedule", href: "/schedule", label: t("nav.schedule") },
+  { key: "speakers", href: "/speakers", label: t("nav.speakers") },
+  { key: "resources", href: "/resources", label: t("nav.resources") },
+] as const;
+
+function isActive(href: string) {
+  return href === "/" ? path === "/" : path.startsWith(href);
+}
+---
+
+<header class="nav-bar">
+  <a href={localizedPath("/", lang)} aria-label={t("nav.logo")}>
+    <Image
+      src={logo}
+      alt="NEI Talks"
+      height={38}
+      class="logo"
+      loading="eager"
+    />
+  </a>
+
+  <nav aria-label={t("nav.label")} class="nav">
+    <ul class="links">
+      {items.map((item) => (
+        <li>
+          <a
+            href={localizedPath(item.href, lang)}
+            class:list={["link", { active: isActive(item.href) }]}
+            aria-current={isActive(item.href) ? "page" : undefined}
+          >
+            {item.label}
+          </a>
+        </li>
+      ))}
+    </ul>
+
+    <div class="lang-toggle" role="group" aria-label={t("lang.label")}>
+      {languages.map((code) => (
+        <a
+          href={localizedPath(path, code)}
+          hreflang={code}
+          lang={code}
+          class:list={["lang-btn", { active: code === lang }]}
+          aria-current={code === lang ? "true" : undefined}
+          title={langLabels[code]}
+        >
+          {code.toUpperCase()}
+        </a>
+      ))}
+    </div>
+
+    <button
+      class="burger"
+      type="button"
+      aria-expanded="false"
+      aria-controls="nav-drawer"
+      aria-label={t("nav.openMenu")}
+      data-open-label={t("nav.openMenu")}
+      data-close-label={t("nav.closeMenu")}
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+</header>
+
+<div class="drawer" id="nav-drawer" data-open="false">
+  <ul>
+    {items.map((item) => (
+      <li>
+        <a
+          href={localizedPath(item.href, lang)}
+          class:list={["drawer-link", { active: isActive(item.href) }]}
+        >
+          {item.label}
+        </a>
+      </li>
+    ))}
+  </ul>
+</div>
+
+<style>
+  .nav-bar {
+    position: fixed;
+    inset: 0 0 auto 0;
+    z-index: 1000;
+    height: var(--nav-height);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 1.5rem;
+    background: var(--color-ink);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .logo {
+    height: 38px;
+    width: auto;
+  }
+
+  .nav {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .links {
+    display: flex;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .link {
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.75);
+    transition:
+      color 150ms ease,
+      border-color 150ms ease;
+  }
+
+  .link.active {
+    color: var(--color-primary);
+    border-bottom-color: var(--color-primary);
+  }
+
+  .lang-toggle {
+    display: flex;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .lang-btn {
+    padding: 0.3rem 0.65rem;
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: rgba(255, 255, 255, 0.4);
+    transition:
+      background 150ms ease,
+      color 150ms ease;
+  }
+
+  .lang-btn.active {
+    background: var(--color-primary);
+    color: #fff;
+  }
+
+  .burger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    padding: 4px;
+    background: none;
+    border: none;
+    cursor: pointer;
+  }
+
+  .burger span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    background: #fff;
+    transition:
+      transform 250ms ease,
+      opacity 250ms ease;
+  }
+
+  .burger[aria-expanded="true"] span:nth-child(1) {
+    transform: translate(0, 7px) rotate(45deg);
+  }
+
+  .burger[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+
+  .burger[aria-expanded="true"] span:nth-child(3) {
+    transform: translate(0, -7px) rotate(-45deg);
+  }
+
+  .drawer {
+    display: none;
+    position: fixed;
+    top: var(--nav-height);
+    left: 0;
+    right: 0;
+    z-index: 999;
+    padding: 1.5rem;
+    background: var(--color-ink);
+    border-bottom: 2px solid var(--color-primary);
+    transform: translateY(-110%);
+    transition: transform 300ms ease;
+  }
+
+  .drawer[data-open="true"] {
+    transform: none;
+  }
+
+  .drawer ul {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .drawer-link {
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #fff;
+  }
+
+  .drawer-link.active {
+    color: var(--color-primary);
+  }
+
+  @media (max-width: 767px) {
+    .links {
+      display: none;
+    }
+
+    .burger {
+      display: flex;
+    }
+
+    .drawer {
+      display: block;
+    }
+  }
+
+  /* Without JavaScript the menu button does nothing, so show the links. */
+  @media (max-width: 767px) and (scripting: none) {
+    .burger {
+      display: none;
+    }
+
+    .drawer {
+      transform: none;
+      position: static;
+      margin-top: var(--nav-height);
+    }
+  }
+</style>
+
+<script>
+  const burger = document.querySelector<HTMLButtonElement>(".burger");
+  const drawer = document.querySelector<HTMLElement>("#nav-drawer");
+
+  function setOpen(open: boolean) {
+    if (!burger || !drawer) return;
+    burger.setAttribute("aria-expanded", String(open));
+    burger.setAttribute(
+      "aria-label",
+      (open ? burger.dataset.closeLabel : burger.dataset.openLabel) ?? "",
+    );
+    drawer.dataset.open = String(open);
+  }
+
+  burger?.addEventListener("click", () =>
+    setOpen(burger.getAttribute("aria-expanded") !== "true"),
+  );
+  drawer?.addEventListener("click", (event) => {
+    if ((event.target as HTMLElement).closest("a")) setOpen(false);
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") setOpen(false);
+  });
+</script>
