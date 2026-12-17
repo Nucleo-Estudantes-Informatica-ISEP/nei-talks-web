@@ -38,7 +38,11 @@ No environment variables or secrets are needed.
 
 ## Server memory
 
-NEI's server is short on memory. `pnpm build` peaked at about 380 MB of memory on a developer machine, and the running nginx container used about 12 MB. If the build on the server fails for lack of memory, build the image in GitHub Actions and make Coolify pull it, as `fallstack-app` does.
+NEI's server is short on memory. `pnpm build` peaked at about 440 MB of memory on a developer machine (it resizes the speaker photos), and the running nginx container used about 12 MB. If the build on the server fails for lack of memory, build the image in GitHub Actions and make Coolify pull it, as `fallstack-app` does.
+
+## Content Security Policy
+
+`nginx.conf` allows scripts, images, fonts and connections from the same origin only. It also allows inline styles, because Astro inlines the scoped styles of each page. Do not add an inline script or a script from another origin. `astro.config.mjs` sets `assetsInlineLimit: 0`, so that Astro writes every script as a file. A change that needs another origin must also change the policy in `nginx.conf`.
 
 ## Not done yet
 
