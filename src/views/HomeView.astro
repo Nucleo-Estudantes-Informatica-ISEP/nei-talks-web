@@ -1,0 +1,270 @@
+---
+import Countdown from "@/components/Countdown.astro";
+import Hero from "@/components/Hero.astro";
+import SpeakerCard from "@/components/SpeakerCard.astro";
+import { conference, slotsOfDay, sortedSpeakers } from "@/data/conference";
+import {
+  localizedPath,
+  localize,
+  useTranslations,
+  type Lang,
+} from "@/i18n/translations";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+
+const days = conference.days.map((day) => ({
+  ...day,
+  // Up to five distinct sessions, without breaks.
+  slots: slotsOfDay(day.day)
+    .filter((slot) => slot.type !== "break")
+    .filter(
+      (slot, index, all) =>
+        all.findIndex(
+          (other) => localize(other.title, lang) === localize(slot.title, lang),
+        ) === index,
+    )
+    .slice(0, 5),
+}));
+---
+
+<Hero lang={lang} />
+
+<section class="band">
+  <div class="nei-section">
+    <h2 class="nei-section-title" data-reveal>
+      {t("countdown.title")}
+    </h2>
+    <div data-reveal style="--reveal-delay: 0.1s">
+      <Countdown lang={lang} />
+    </div>
+  </div>
+</section>
+
+<section class="band raised">
+  <div class="nei-section">
+    <h2 class="nei-section-title" data-reveal>
+      {t("days_section.title")}
+    </h2>
+    <div class="nei-days-grid">
+      {days.map((day, index) => (
+        <div data-reveal style={`--reveal-delay: ${0.1 * index}s`}>
+          <div class="nei-card day">
+            <span class="number">0{day.day}</span>
+            <h3 class="date">{localize(day.dateLabel, lang)}</h3>
+            <p class="theme">{localize(day.theme, lang)}</p>
+            <div class="slots">
+              {day.slots.length > 0 ? (
+                day.slots.map((slot) => (
+                  <p class="slot">
+                    {localize(slot.title, lang)}
+                    <span class="time">· {slot.time}</span>
+                  </p>
+                ))
+              ) : (
+                <p class="slot soft">
+                  {t("schedule_page.programToBeAnnounced")}
+                </p>
+              )}
+            </div>
+            <a
+              href={`${localizedPath("/schedule", lang)}#day${day.day}`}
+              class="nei-btn-outline nei-btn-sm"
+            >
+              {t("days_section.view")}
+            </a>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="nei-section">
+    <div class="head" data-reveal>
+      <h2 class="nei-section-title head-title">
+        {t("speakers_section.title")}
+      </h2>
+      <a href={localizedPath("/speakers", lang)} class="all">
+        {t("speakers_section.cta")}
+      </a>
+    </div>
+    <div class="nei-speakers-grid">
+      {sortedSpeakers.map((speaker, index) => (
+        <div data-reveal style={`--reveal-delay: ${0.07 * index}s`}>
+          <SpeakerCard speaker={speaker} lang={lang} />
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="dots" aria-hidden="true"></div>
+  <div class="cta-inner" data-reveal>
+    <p class="cta-eyebrow">NEI TALKS 2026 · {conference.conference.location}</p>
+    <h2 class="cta-title">{t("cta_band.title")}</h2>
+    <p class="cta-sub">{t("cta_band.sub")}</p>
+    <a href={conference.conference.inscriptionUrl} class="cta-btn">
+      {t("cta_band.btn")}
+    </a>
+  </div>
+</section>
+
+<style>
+  .band {
+    background: var(--color-ink);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  }
+
+  .band.raised {
+    background: var(--color-ink-raised);
+  }
+
+  .day {
+    height: 100%;
+  }
+
+  .number {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: clamp(3rem, 7vw, 5rem);
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.03em;
+    color: var(--color-primary);
+  }
+
+  .date {
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+    letter-spacing: 0.1em;
+    color: rgba(255, 255, 255, 0.6);
+  }
+
+  .theme {
+    margin-bottom: 1.25rem;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-primary);
+  }
+
+  .slots {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .slot {
+    font-size: 0.82rem;
+    color: rgba(255, 255, 255, 0.65);
+  }
+
+  .slot.soft {
+    color: rgba(255, 255, 255, 0.45);
+  }
+
+  .time {
+    margin-left: 0.4rem;
+    font-size: 0.72rem;
+    color: rgba(255, 255, 255, 0.3);
+  }
+
+  .head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 1rem;
+    margin-bottom: 3rem;
+  }
+
+  .head-title {
+    margin-bottom: 0;
+  }
+
+  .all {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    color: var(--color-primary);
+  }
+
+  .cta {
+    position: relative;
+    padding: 5rem 1.5rem;
+    overflow: hidden;
+    background: var(--color-primary);
+    text-align: center;
+  }
+
+  .dots {
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(
+      circle,
+      rgba(0, 0, 0, 0.1) 1px,
+      transparent 1px
+    );
+    background-size: 36px 36px;
+    pointer-events: none;
+  }
+
+  .cta-inner {
+    position: relative;
+    z-index: 1;
+  }
+
+  .cta-eyebrow {
+    margin-bottom: 0.75rem;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.7);
+  }
+
+  .cta-title {
+    margin-bottom: 1rem;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    color: #fff;
+  }
+
+  .cta-sub {
+    margin-bottom: 2rem;
+    font-size: 0.9rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.8);
+  }
+
+  .cta-btn {
+    display: inline-block;
+    padding: 0.9rem 2.5rem;
+    background: #000;
+    border: 1px solid #000;
+    color: #fff;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    transition:
+      background 150ms ease,
+      color 150ms ease;
+  }
+
+  .cta-btn:hover {
+    background: #fff;
+    color: var(--color-primary);
+  }
+</style>
