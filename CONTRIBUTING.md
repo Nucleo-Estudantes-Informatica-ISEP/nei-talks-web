@@ -20,7 +20,7 @@ This repository uses the **dev/main** model.
 
 ## Before you open a pull request
 
-Run `pnpm lint`, `pnpm format:check`, `pnpm typecheck`, `pnpm test` and `pnpm build`. CI runs the same commands.
+Run `pnpm lint`, `pnpm format:check`, `pnpm typecheck`, `pnpm test` and `pnpm build`. The `Check` job in CI runs the same commands on every pull request into `dev` and `main`.
 
 ## Decisions
 

@@ -31,6 +31,15 @@ Open <http://localhost:4321/> for PT and <http://localhost:4321/en/> for EN.
 
 CI runs `lint`, `format:check`, `typecheck`, `test` and `build` on every pull request into `dev` and `main`.
 
+## Project layout
+
+- `src/pages/`: the routes. PT at the root and EN under `/en/`.
+- `src/views/` and `src/components/`: the page content and its parts.
+- `src/data/`: the content (`conference.json`) and its Zod schema.
+- `src/i18n/`: the PT and EN UI text and the translation helpers.
+- `src/assets/`: speaker photos and the logo. `public/`: files with a fixed URL.
+- `src/styles/`: design tokens and global styles.
+
 ## Documentation
 
 - [CONTRIBUTING](CONTRIBUTING.md): the `dev`/`main` workflow and how issues close.
