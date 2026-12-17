@@ -52,4 +52,5 @@ NEI Talks is the website of the NEI Talks conference at ISEP. It is a static Ast
 ## More detail
 
 - [README](README.md): what the project is and how to run it.
+- [CONTRIBUTING](CONTRIBUTING.md): the dev/main workflow and how issues close.
 - [Organisation guide](https://github.com/Nucleo-Estudantes-Informatica-ISEP/.github/blob/master/CONTRIBUTING.md): commit, branch, pull request, issue and agent rules. Read the local copy in `.agents/org-contributing.md` if it exists. If it is missing, open the link, or run `gh auth login` and rerun the setup script. When a rule here conflicts with the guide, this file wins.
