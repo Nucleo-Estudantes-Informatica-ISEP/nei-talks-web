@@ -2,7 +2,6 @@ dist/
 .astro/
 pnpm-lock.yaml
 
-# 2026 files kept unchanged until they are replaced or moved (agent setup, content epic).
+# 2026 files kept unchanged until they are replaced or moved (content epic).
 data/
 EVENTBRITE_UPDATES.md
-AGENTS.md
